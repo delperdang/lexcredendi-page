@@ -1108,745 +1108,440 @@
 
         /* ===== LITURGICAL CALENDAR ===== */
         :root {
-            --lc-sol-accent: #9a6d08;
-            --lc-sol-rail: #c9971c;
-            --lc-sol-bg: linear-gradient(135deg, rgba(201, 168, 68, 0.22), rgba(201, 168, 68, 0.06));
-            --lc-sol-border: rgba(181, 133, 11, 0.52);
-            --lc-sol-shadow: 0 6px 22px rgba(181, 133, 11, 0.14), inset 0 1px 0 rgba(255, 248, 220, 0.7);
-            --lc-sol-badge-bg: linear-gradient(135deg, #9a6b06, #c9971c);
-            --lc-sol-badge-text: #ffffff;
-
-            --lc-feast-accent: #9f1239;
-            --lc-feast-rail: #be123c;
-            --lc-feast-bg: linear-gradient(135deg, rgba(190, 18, 60, 0.13), rgba(190, 18, 60, 0.03));
-            --lc-feast-border: rgba(159, 18, 57, 0.42);
-            --lc-feast-shadow: 0 4px 16px rgba(159, 18, 57, 0.10);
-            --lc-feast-badge-bg: linear-gradient(135deg, #881337, #be123c);
-            --lc-feast-badge-text: #ffffff;
-
-            --lc-ob-accent: #1e40af;
-            --lc-ob-rail: #2563eb;
-            --lc-ob-bg: rgba(30, 64, 175, 0.06);
-            --lc-ob-border: rgba(30, 64, 175, 0.24);
-            --lc-ob-badge-bg: rgba(30, 64, 175, 0.12);
-            --lc-ob-badge-text: #1e3a8a;
-            --lc-ob-badge-border: rgba(30, 64, 175, 0.34);
-
-            --lc-opt-accent: #5b6475;
-            --lc-opt-rail: rgba(100, 116, 139, 0.52);
-            --lc-opt-bg: rgba(100, 116, 139, 0.03);
-            --lc-opt-border: rgba(100, 116, 139, 0.32);
-            --lc-opt-badge-bg: transparent;
-            --lc-opt-badge-text: #5b6475;
-            --lc-opt-badge-border: rgba(100, 116, 139, 0.45);
-
-            --lc-season-accent: #6b21a8;
-            --lc-season-rail: #7e22ce;
-            --lc-season-bg: rgba(126, 34, 206, 0.065);
-            --lc-season-border: rgba(126, 34, 206, 0.28);
-            --lc-season-badge-bg: rgba(126, 34, 206, 0.12);
-            --lc-season-badge-text: #581c87;
-            --lc-season-badge-border: rgba(126, 34, 206, 0.36);
+            --lc-rule: rgba(26, 26, 46, 0.09);
+            --lc-hover: rgba(26, 26, 46, 0.035);
+            --lc-selected: rgba(154, 122, 42, 0.11);
+            --lc-sol: #8a6a1f;
+            --lc-feast: #8c2f39;
         }
 
         html.dark {
-            --lc-sol-accent: #f2ca63;
-            --lc-sol-rail: #f0c75e;
-            --lc-sol-bg: linear-gradient(135deg, rgba(212, 168, 83, 0.22), rgba(212, 168, 83, 0.05));
-            --lc-sol-border: rgba(240, 199, 94, 0.50);
-            --lc-sol-shadow: 0 8px 26px rgba(212, 168, 83, 0.16), inset 0 1px 0 rgba(242, 202, 99, 0.22);
-            --lc-sol-badge-bg: linear-gradient(135deg, #c79318, #f0c75e);
-            --lc-sol-badge-text: #141003;
-
-            --lc-feast-accent: #fda4af;
-            --lc-feast-rail: #f43f5e;
-            --lc-feast-bg: linear-gradient(135deg, rgba(225, 29, 72, 0.20), rgba(225, 29, 72, 0.05));
-            --lc-feast-border: rgba(251, 113, 133, 0.44);
-            --lc-feast-shadow: 0 6px 20px rgba(225, 29, 72, 0.16);
-            --lc-feast-badge-bg: linear-gradient(135deg, #9f1239, #e11d48);
-            --lc-feast-badge-text: #ffffff;
-
-            --lc-ob-accent: #7cb3ff;
-            --lc-ob-rail: #60a5fa;
-            --lc-ob-bg: rgba(59, 130, 246, 0.09);
-            --lc-ob-border: rgba(96, 165, 250, 0.28);
-            --lc-ob-badge-bg: rgba(59, 130, 246, 0.18);
-            --lc-ob-badge-text: #bfdbfe;
-            --lc-ob-badge-border: rgba(96, 165, 250, 0.40);
-
-            --lc-opt-accent: #94a3b8;
-            --lc-opt-rail: rgba(148, 163, 184, 0.45);
-            --lc-opt-bg: rgba(148, 163, 184, 0.04);
-            --lc-opt-border: rgba(148, 163, 184, 0.24);
-            --lc-opt-badge-bg: transparent;
-            --lc-opt-badge-text: #94a3b8;
-            --lc-opt-badge-border: rgba(148, 163, 184, 0.38);
-
-            --lc-season-accent: #d8b4fe;
-            --lc-season-rail: #a855f7;
-            --lc-season-bg: rgba(168, 85, 247, 0.11);
-            --lc-season-border: rgba(192, 132, 252, 0.30);
-            --lc-season-badge-bg: rgba(168, 85, 247, 0.20);
-            --lc-season-badge-text: #e9d5ff;
-            --lc-season-badge-border: rgba(192, 132, 252, 0.40);
+            --lc-rule: rgba(255, 255, 255, 0.07);
+            --lc-hover: rgba(255, 255, 255, 0.03);
+            --lc-selected: rgba(212, 168, 83, 0.11);
+            --lc-sol: #d4a853;
+            --lc-feast: #d39694;
         }
 
-        .lc-shell.card:hover,
-        .lc-month-card.card:hover,
-        .lc-detail-card.card:hover {
+        #liturgical-calendar .card:hover {
             transform: none;
             box-shadow: var(--glass-shadow);
         }
 
-        .lc-year-btn {
-            width: 34px;
-            height: 34px;
-            border-radius: 0.6rem;
-            border: 1px solid var(--glass-border);
-            background: var(--glass-bg);
-            color: var(--text-primary);
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .lc-year-btn:hover {
-            background: var(--glass-bg-hover);
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-
-        .lc-today-btn {
+        .lc-eyebrow {
             font-family: 'Cinzel', serif;
-            font-size: 0.7rem;
-            letter-spacing: 0.08em;
+            font-size: 0.72rem;
+            letter-spacing: 0.16em;
             text-transform: uppercase;
-            padding: 0.35rem 0.75rem;
-            border-radius: 9999px;
-            border: 1px solid var(--accent);
-            background: transparent;
-            color: var(--accent);
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .lc-today-btn:hover {
-            background: rgba(201, 168, 68, 0.16);
-        }
-
-        /* Rank Filter / Legend Bar */
-        .lc-legend-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 0.65rem;
-        }
-
-        .lc-rank-filter {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 0.25rem;
-            padding: 0.7rem 0.85rem;
-            border-radius: 0.85rem;
-            border: 1px solid var(--glass-border);
-            background: var(--glass-bg);
-            color: var(--text-primary);
-            text-align: left;
-            cursor: pointer;
-            transition: all 0.22s ease;
-        }
-
-        .lc-rank-filter:hover {
-            background: var(--glass-bg-hover);
-            transform: translateY(-1px);
-        }
-
-        .lc-rank-filter[data-rank="solemnity"] {
-            border-left: 4px solid var(--lc-sol-rail);
-        }
-
-        .lc-rank-filter[data-rank="feast"] {
-            border-left: 4px solid var(--lc-feast-rail);
-        }
-
-        .lc-rank-filter[data-rank="obligatory-memorial"] {
-            border-left: 3px solid var(--lc-ob-rail);
-        }
-
-        .lc-rank-filter[data-rank="optional-memorial"] {
-            border: 1px dashed var(--lc-opt-border);
-            border-left: 2px dashed var(--lc-opt-rail);
-        }
-
-        .lc-rank-filter[data-rank="season"] {
-            border-left: 3px solid var(--lc-season-rail);
-        }
-
-        .lc-rank-filter.active {
-            box-shadow: 0 0 0 2px var(--accent), 0 6px 18px rgba(0, 0, 0, 0.10);
-            background: var(--glass-bg-hover);
-        }
-
-        .lc-rank-filter.active[data-rank="solemnity"] {
-            background: var(--lc-sol-bg);
-            box-shadow: 0 0 0 2px var(--lc-sol-rail), var(--lc-sol-shadow);
-        }
-
-        .lc-rank-filter.active[data-rank="feast"] {
-            background: var(--lc-feast-bg);
-            box-shadow: 0 0 0 2px var(--lc-feast-rail), var(--lc-feast-shadow);
-        }
-
-        .lc-rank-filter.active[data-rank="obligatory-memorial"] {
-            background: var(--lc-ob-bg);
-            box-shadow: 0 0 0 2px var(--lc-ob-rail);
-        }
-
-        .lc-rank-filter.active[data-rank="optional-memorial"] {
-            background: var(--lc-opt-bg);
-            box-shadow: 0 0 0 2px var(--lc-opt-accent);
-        }
-
-        .lc-rank-filter.active[data-rank="season"] {
-            background: var(--lc-season-bg);
-            box-shadow: 0 0 0 2px var(--lc-season-rail);
-        }
-
-        .lc-rank-sample-solemnity {
-            font-family: 'Cinzel', serif;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--lc-sol-accent);
-            font-size: 0.78rem;
-        }
-
-        .lc-rank-sample-feast {
-            font-family: 'Cinzel', serif;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            color: var(--lc-feast-accent);
-            font-size: 0.8rem;
-        }
-
-        .lc-rank-sample-obligatory {
-            font-family: 'Inter', sans-serif;
-            font-weight: 600;
-            color: var(--lc-ob-accent);
-            font-size: 0.8rem;
-        }
-
-        .lc-rank-sample-optional {
-            font-family: 'Inter', sans-serif;
-            font-style: italic;
-            font-weight: 400;
-            color: var(--lc-opt-accent);
-            font-size: 0.8rem;
-        }
-
-        .lc-rank-sample-season {
-            font-family: 'Cinzel', serif;
-            font-weight: 600;
-            letter-spacing: 0.03em;
-            color: var(--lc-season-accent);
-            font-size: 0.78rem;
-        }
-
-        /* Celebration Entries — Distinct Visual Hierarchy per Rank */
-        .lc-entry {
-            position: relative;
-            display: flex;
-            align-items: flex-start;
-            gap: 0.85rem;
-            padding: 0.85rem 1rem;
-            border-radius: 0.85rem;
-            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-        }
-
-        .lc-entry-solemnity {
-            background: var(--lc-sol-bg);
-            border: 1px solid var(--lc-sol-border);
-            border-left: 5px solid var(--lc-sol-rail);
-            box-shadow: var(--lc-sol-shadow);
-            padding: 1rem 1.1rem;
-        }
-
-        .lc-entry-feast {
-            background: var(--lc-feast-bg);
-            border: 1px solid var(--lc-feast-border);
-            border-left: 4px solid var(--lc-feast-rail);
-            box-shadow: var(--lc-feast-shadow);
-            padding: 0.95rem 1.05rem;
-        }
-
-        .lc-entry-obligatory-memorial {
-            background: var(--lc-ob-bg);
-            border: 1px solid var(--lc-ob-border);
-            border-left: 3px solid var(--lc-ob-rail);
-        }
-
-        .lc-entry-optional-memorial {
-            background: var(--lc-opt-bg);
-            border: 1px dashed var(--lc-opt-border);
-            border-left: 2px dashed var(--lc-opt-rail);
-            padding: 0.72rem 0.95rem;
-        }
-
-        .lc-entry-season {
-            background: var(--lc-season-bg);
-            border: 1px solid var(--lc-season-border);
-            border-left: 3px solid var(--lc-season-rail);
-        }
-
-        .lc-entry-today {
-            box-shadow: 0 0 0 2px var(--accent), 0 8px 24px rgba(201, 168, 68, 0.22);
-        }
-
-        /* Date Medallion */
-        .lc-date-pill {
-            flex-shrink: 0;
-            width: 54px;
-            min-height: 50px;
-            border-radius: 0.7rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            line-height: 1.1;
-            text-align: center;
-            padding: 0.3rem 0.25rem;
-        }
-
-        .lc-date-pill-solemnity {
-            background: var(--lc-sol-badge-bg);
-            color: var(--lc-sol-badge-text);
-            box-shadow: 0 3px 10px rgba(181, 133, 11, 0.32);
-        }
-
-        .lc-date-pill-feast {
-            background: var(--lc-feast-badge-bg);
-            color: var(--lc-feast-badge-text);
-            box-shadow: 0 3px 10px rgba(159, 18, 57, 0.28);
-        }
-
-        .lc-date-pill-obligatory-memorial {
-            background: var(--lc-ob-badge-bg);
-            color: var(--lc-ob-badge-text);
-            border: 1px solid var(--lc-ob-badge-border);
-        }
-
-        .lc-date-pill-optional-memorial {
-            background: transparent;
-            color: var(--lc-opt-accent);
-            border: 1px dashed var(--lc-opt-badge-border);
-        }
-
-        .lc-date-pill-season {
-            background: var(--lc-season-badge-bg);
-            color: var(--lc-season-badge-text);
-            border: 1px solid var(--lc-season-badge-border);
-        }
-
-        .lc-date-month {
-            font-size: 0.6rem;
-            font-weight: 700;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            opacity: 0.88;
-        }
-
-        .lc-date-day {
-            font-family: 'Cinzel', serif;
-            font-size: 1.15rem;
-            font-weight: 700;
-            margin-top: 1px;
-        }
-
-        .lc-date-dow {
-            font-size: 0.58rem;
-            letter-spacing: 0.04em;
-            opacity: 0.8;
-            margin-top: 1px;
-        }
-
-        /* Celebration Typography by Rank (faithful to USCCB Key) */
-        .lc-title-solemnity {
-            font-family: 'Cinzel', serif;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.055em;
-            font-size: 0.98rem;
-            line-height: 1.35;
-            color: var(--lc-sol-accent);
-        }
-
-        .lc-title-feast {
-            font-family: 'Cinzel', serif;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            font-size: 0.98rem;
-            line-height: 1.35;
-            color: var(--lc-feast-accent);
-        }
-
-        .lc-title-obligatory-memorial {
-            font-family: 'Inter', sans-serif;
-            font-weight: 600;
-            font-style: normal;
-            font-size: 0.93rem;
-            line-height: 1.4;
-            color: var(--text-primary);
-        }
-
-        .lc-title-optional-memorial {
-            font-family: 'Inter', sans-serif;
-            font-weight: 400;
-            font-style: italic;
-            font-size: 0.9rem;
-            line-height: 1.4;
             color: var(--text-secondary);
         }
 
-        .lc-title-season {
+        /* Today */
+        .lc-today-title {
             font-family: 'Cinzel', serif;
             font-weight: 600;
-            letter-spacing: 0.03em;
-            font-size: 0.93rem;
-            line-height: 1.38;
-            color: var(--lc-season-accent);
+            font-size: clamp(1.45rem, 3.4vw, 2rem);
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin: 0.6rem 0 0.35rem;
         }
 
-        /* Rank Badges */
-        .lc-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            padding: 0.18rem 0.55rem;
-            border-radius: 9999px;
-            font-size: 0.64rem;
-            font-weight: 700;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
-            white-space: nowrap;
-        }
-
-        .lc-badge-solemnity {
-            background: var(--lc-sol-badge-bg);
-            color: var(--lc-sol-badge-text);
-            box-shadow: 0 2px 8px rgba(181, 133, 11, 0.25);
-        }
-
-        .lc-badge-feast {
-            background: var(--lc-feast-badge-bg);
-            color: var(--lc-feast-badge-text);
-            box-shadow: 0 2px 8px rgba(159, 18, 57, 0.22);
-        }
-
-        .lc-badge-obligatory-memorial {
-            background: var(--lc-ob-badge-bg);
-            color: var(--lc-ob-badge-text);
-            border: 1px solid var(--lc-ob-badge-border);
-        }
-
-        .lc-badge-optional-memorial {
-            background: var(--lc-opt-badge-bg);
-            color: var(--lc-opt-badge-text);
-            border: 1px dashed var(--lc-opt-badge-border);
-            font-weight: 600;
-        }
-
-        .lc-badge-season {
-            background: var(--lc-season-badge-bg);
-            color: var(--lc-season-badge-text);
-            border: 1px solid var(--lc-season-badge-border);
-        }
-
-        .lc-tag-subtle {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.25rem;
-            padding: 0.14rem 0.5rem;
-            border-radius: 9999px;
-            font-size: 0.64rem;
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            background: rgba(201, 168, 68, 0.14);
-            color: var(--accent);
-            border: 1px solid rgba(201, 168, 68, 0.30);
-        }
-
-        .lc-tag-usa {
-            display: inline-flex;
-            align-items: center;
-            padding: 0.14rem 0.45rem;
-            border-radius: 9999px;
-            font-size: 0.62rem;
-            font-weight: 700;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
-            background: rgba(30, 58, 138, 0.12);
-            color: var(--lc-ob-accent);
-            border: 1px solid var(--lc-ob-badge-border);
-        }
-
-        .lc-tag-hdo {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.25rem;
-            padding: 0.14rem 0.5rem;
-            border-radius: 9999px;
-            font-size: 0.62rem;
-            font-weight: 700;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            background: rgba(201, 168, 68, 0.20);
-            color: var(--lc-sol-accent);
-            border: 1px solid var(--lc-sol-border);
-        }
-
-        /* Vestment Color Swatch */
-        .lc-vestment {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            font-size: 0.65rem;
-            font-weight: 500;
+        .lc-today-meta {
+            font-style: italic;
+            font-size: 0.95rem;
             color: var(--text-secondary);
-            padding: 0.12rem 0.45rem;
-            border-radius: 9999px;
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
         }
 
-        .lc-swatch {
-            width: 8px;
-            height: 8px;
+        .lc-season {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .lc-color-dot {
+            width: 0.55rem;
+            height: 0.55rem;
             border-radius: 9999px;
             display: inline-block;
             flex-shrink: 0;
+            box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18);
         }
 
-        .lc-swatch-white {
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
+        html.dark .lc-color-dot {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
         }
 
-        .lc-swatch-red {
-            background: #dc2626;
-        }
+        .lc-color-white { background: #f4efe2; }
+        .lc-color-red { background: #9e2a2b; }
+        .lc-color-violet { background: #5e3b7d; }
+        .lc-color-rose { background: #c98ba4; }
+        .lc-color-green { background: #3e6b4b; }
+        .lc-color-black { background: #2b2b2b; }
 
-        .lc-swatch-violet {
-            background: #7c3aed;
-        }
+        /* Rank typography (shared) */
+        .rank-solemnity.lc-t { color: var(--lc-sol); }
+        .rank-feast.lc-t { color: var(--lc-feast); }
 
-        .lc-swatch-rose {
-            background: #ec4899;
-        }
-
-        .lc-swatch-green {
-            background: #16a34a;
-        }
-
-        .lc-swatch-black {
-            background: #1f2937;
-            border: 1px solid #6b7280;
-        }
-
-        /* Month Strip & Filter Pills */
-        .lc-month-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.35rem;
-            align-items: center;
-        }
-
-        .lc-month-pill {
-            font-family: 'Cinzel', serif;
-            font-size: 0.72rem;
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            padding: 0.36rem 0.72rem;
-            border-radius: 9999px;
-            border: 1px solid var(--glass-border);
-            background: var(--glass-bg);
-            color: var(--text-secondary);
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .lc-month-pill:hover {
-            background: var(--glass-bg-hover);
-            color: var(--text-primary);
-            border-color: var(--accent);
-        }
-
-        .lc-month-pill.active {
-            background: linear-gradient(135deg, var(--accent-dim), var(--accent));
-            color: #ffffff;
-            border-color: var(--accent);
-            box-shadow: 0 2px 10px rgba(201, 168, 68, 0.32);
-        }
-
-        .lc-usa-toggle {
-            font-family: 'Cinzel', serif;
-            font-size: 0.72rem;
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            padding: 0.45rem 0.9rem;
-            border-radius: 0.7rem;
-            border: 1px solid var(--glass-border);
-            background: var(--glass-bg);
-            color: var(--text-secondary);
-            cursor: pointer;
-            transition: all 0.2s ease;
-            white-space: nowrap;
-        }
-
-        .lc-usa-toggle:hover {
-            background: var(--glass-bg-hover);
-            border-color: var(--accent);
-            color: var(--text-primary);
-        }
-
-        .lc-usa-toggle.active {
-            background: var(--lc-ob-badge-bg);
-            color: var(--lc-ob-badge-text);
-            border-color: var(--lc-ob-rail);
-            box-shadow: 0 0 0 1px var(--lc-ob-rail);
-        }
-
-        /* 12-Month Calendar Grid */
-        .lc-year-grid {
+        /* Layout */
+        .lc-layout {
             display: grid;
-            grid-template-columns: repeat(1, minmax(0, 1fr));
-            gap: 1.15rem;
-        }
-
-        @media (min-width: 640px) {
-            .lc-year-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
+            gap: 1.5rem;
         }
 
         @media (min-width: 1024px) {
-            .lc-year-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
+            .lc-layout {
+                grid-template-columns: minmax(0, 1fr) 320px;
+                align-items: start;
             }
         }
 
-        .lc-mini-month {
-            padding: 1rem 1.05rem;
+        .lc-calendar {
+            padding: 1.25rem;
         }
 
-        .lc-dow-row,
-        .lc-days-grid {
-            display: grid;
-            grid-template-columns: repeat(7, minmax(0, 1fr));
-            gap: 0.22rem;
-            text-align: center;
+        @media (min-width: 640px) {
+            .lc-calendar {
+                padding: 1.75rem;
+            }
         }
 
-        .lc-dow-cell {
-            font-size: 0.62rem;
+        .lc-cal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .lc-month-label {
+            font-family: 'Cinzel', serif;
+            font-size: 1.35rem;
             font-weight: 600;
             letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: var(--text-secondary);
-            opacity: 0.72;
-            padding-bottom: 0.3rem;
+            color: var(--text-primary);
         }
 
-        .lc-day-cell {
+        .lc-month-seasons {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: var(--text-secondary);
+            margin-top: 0.2rem;
+        }
+
+        .lc-nav-btn {
+            width: 2.5rem;
+            height: 2.5rem;
+            flex-shrink: 0;
+            border-radius: 9999px;
+            border: 1px solid var(--lc-rule);
+            background: transparent;
+            color: var(--text-secondary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .lc-nav-btn:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .lc-nav-btn:focus-visible,
+        .lc-cell:focus-visible,
+        .lc-text-btn:focus-visible,
+        .lc-ml-item:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        /* Month grid */
+        .lc-weekdays,
+        .lc-grid {
+            display: grid;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+        }
+
+        .lc-weekdays div {
+            font-family: 'Cinzel', serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            text-align: center;
+            padding-bottom: 0.65rem;
+        }
+
+        .lc-cell {
             position: relative;
-            aspect-ratio: 1 / 1;
-            min-height: 32px;
-            border-radius: 0.5rem;
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
-            font-size: 0.76rem;
-            color: var(--text-secondary);
-            border: 1px solid transparent;
+            gap: 0.25rem;
+            min-height: 3.1rem;
+            padding: 0.45rem 0.15rem;
+            border: 0;
+            border-top: 1px solid var(--lc-rule);
+            border-radius: 0;
             background: transparent;
-            transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-        }
-
-        .lc-day-cell.lc-day-clickable {
+            color: var(--text-primary);
+            font: inherit;
+            text-align: center;
             cursor: pointer;
-            font-weight: 700;
+            transition: background 0.15s ease;
         }
 
-        .lc-day-cell.lc-day-clickable:hover {
-            transform: scale(1.1);
-            z-index: 2;
+        .lc-cell:hover {
+            background: var(--lc-hover);
         }
 
-        .lc-day-cell.lc-day-selected {
-            outline: 2px solid var(--text-primary);
-            outline-offset: 1px;
-            z-index: 3;
+        .lc-cell.is-empty {
+            cursor: default;
         }
 
-        .lc-day-cell.lc-day-today {
-            box-shadow: inset 0 0 0 1.5px var(--accent);
-            color: var(--accent);
-            font-weight: 700;
+        .lc-cell.is-empty:hover {
+            background: transparent;
         }
 
-        .lc-day-rank-solemnity {
-            background: var(--lc-sol-badge-bg);
-            color: var(--lc-sol-badge-text) !important;
-            box-shadow: 0 3px 10px rgba(181, 133, 11, 0.36);
-            font-family: 'Cinzel', serif;
+        .lc-cell.is-selected {
+            background: var(--lc-selected);
         }
 
-        .lc-day-rank-feast {
-            background: var(--lc-feast-badge-bg);
-            color: var(--lc-feast-badge-text) !important;
-            box-shadow: 0 3px 10px rgba(159, 18, 57, 0.30);
-            font-family: 'Cinzel', serif;
-        }
-
-        .lc-day-rank-obligatory-memorial {
-            background: var(--lc-ob-badge-bg);
-            color: var(--lc-ob-badge-text) !important;
-            border-color: var(--lc-ob-rail);
-        }
-
-        .lc-day-rank-optional-memorial {
-            background: var(--lc-opt-bg);
-            color: var(--lc-opt-accent) !important;
-            border: 1px dashed var(--lc-opt-badge-border);
-            font-style: italic;
-        }
-
-        .lc-day-rank-season {
-            background: var(--lc-season-badge-bg);
-            color: var(--lc-season-badge-text) !important;
-            border-color: var(--lc-season-rail);
-        }
-
-        .lc-day-symbol {
-            font-size: 0.45rem;
+        .lc-num {
+            width: 1.85rem;
+            height: 1.85rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9999px;
+            font-size: 0.88rem;
             line-height: 1;
-            margin-top: -1px;
-            opacity: 0.9;
+            font-variant-numeric: tabular-nums;
+            color: var(--text-primary);
+            opacity: 0.8;
         }
 
-        .lc-day-multi {
-            position: absolute;
-            top: 2px;
-            right: 3px;
+        .lc-cell.is-sunday .lc-num {
+            font-weight: 600;
+            opacity: 1;
+        }
+
+        .lc-cell.rank-solemnity .lc-num,
+        .lc-cell.rank-feast .lc-num {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            opacity: 1;
+        }
+
+        .lc-cell.rank-solemnity .lc-num { color: var(--lc-sol); }
+        .lc-cell.rank-feast .lc-num { color: var(--lc-feast); }
+
+        .lc-cell.is-today .lc-num {
+            box-shadow: inset 0 0 0 1.5px var(--accent);
+        }
+
+        .lc-dot {
             width: 4px;
             height: 4px;
             border-radius: 9999px;
-            background: currentColor;
-            opacity: 0.85;
+            background: var(--text-secondary);
+            opacity: 0.75;
+        }
+
+        .lc-cell-name {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .lc-cell {
+                min-height: 5.5rem;
+                align-items: flex-start;
+                text-align: left;
+                padding: 0.45rem 0.5rem;
+            }
+
+            .lc-num {
+                margin-left: -0.3rem;
+            }
+
+            .lc-dot {
+                margin-left: 0.55rem;
+            }
+
+            .lc-cell-name {
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                font-family: 'Cinzel', serif;
+                font-size: 0.66rem;
+                line-height: 1.35;
+                letter-spacing: 0.02em;
+                color: var(--text-secondary);
+            }
+
+            .lc-cell.rank-solemnity .lc-cell-name { color: var(--lc-sol); }
+            .lc-cell.rank-feast .lc-cell-name { color: var(--lc-feast); }
+        }
+
+        .lc-cal-foot {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1.5rem;
+            margin-top: 0.25rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--lc-rule);
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .lc-key {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .lc-key-num {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+        }
+
+        .lc-text-btn {
+            background: none;
+            border: 0;
+            padding: 0.25rem 0;
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            cursor: pointer;
+        }
+
+        .lc-text-btn:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* Day detail */
+        .lc-detail {
+            padding: 1.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .lc-detail {
+                position: sticky;
+                top: 6.5rem;
+            }
+        }
+
+        .lc-divider {
+            height: 1px;
+            background: var(--lc-rule);
+            margin: 1.15rem 0;
+        }
+
+        .lc-rank {
+            font-family: 'Cinzel', serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-bottom: 0.35rem;
+        }
+
+        .lc-title {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 1.12rem;
+            line-height: 1.4;
+            color: var(--text-primary);
+        }
+
+        .lc-title.rank-obligatory-memorial {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 1.02rem;
+        }
+
+        .lc-title.rank-optional-memorial {
+            font-family: 'Inter', sans-serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .lc-note {
+            font-size: 0.82rem;
+            line-height: 1.55;
+            color: var(--text-secondary);
+            margin-top: 0.4rem;
+        }
+
+        .lc-opt-list li {
+            font-style: italic;
+            font-size: 0.92rem;
+            line-height: 1.5;
+            color: var(--text-secondary);
+            padding: 0.2rem 0;
+        }
+
+        /* Principal celebrations list (small screens) */
+        .lc-ml-item {
+            display: grid;
+            grid-template-columns: 2.75rem minmax(0, 1fr);
+            gap: 0.85rem;
+            width: 100%;
+            align-items: baseline;
+            padding: 0.85rem 0.25rem;
+            border: 0;
+            border-top: 1px solid var(--lc-rule);
+            background: transparent;
+            color: inherit;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .lc-ml-date {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        .lc-ml-date small {
+            display: block;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 0.62rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-top: 0.15rem;
+        }
+
+        .lc-ml-title {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.92rem;
+            line-height: 1.4;
+            color: var(--text-primary);
+        }
+
+        .lc-ml-rank {
+            display: block;
+            font-size: 0.72rem;
+            font-style: italic;
+            color: var(--text-secondary);
+            margin-top: 0.15rem;
         }
     </style>
 </head>
@@ -2110,68 +1805,56 @@
                 <div class="section-ornament">
                     <div class="section-ornament-dot"></div>
                 </div>
-                <p id="lc-subtitle" class="text-center text-sm text-theme-secondary max-w-2xl mx-auto -mt-6 mb-8 leading-relaxed"></p>
 
-                <!-- Spotlight & Controls -->
-                <div class="lc-shell card card-theme-bg p-5 sm:p-6 mb-6">
-                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
-                        <div id="lc-spotlight" class="flex-1 min-w-0"></div>
-                        <div class="flex flex-wrap items-center gap-3 lg:justify-end flex-shrink-0">
-                            <span id="lc-cycle-badge" class="lc-tag-subtle"></span>
-                            <div class="flex items-center gap-2" role="group" aria-label="Select liturgical year">
-                                <button id="lc-prev-year" type="button" class="lc-year-btn" aria-label="Previous year">&lsaquo;</button>
-                                <span id="lc-year-label" class="font-cinzel text-lg font-bold text-theme-primary min-w-[4.2rem] text-center tracking-wider"></span>
-                                <button id="lc-next-year" type="button" class="lc-year-btn" aria-label="Next year">&rsaquo;</button>
+                <!-- Today -->
+                <div id="lc-today" class="text-center max-w-2xl mx-auto mb-12" aria-live="polite"></div>
+
+                <div class="lc-layout">
+                    <!-- Month -->
+                    <div class="lc-calendar card card-theme-bg">
+                        <div class="lc-cal-head">
+                            <button id="lc-prev" type="button" class="lc-nav-btn" aria-label="Previous month">
+                                <i class="fas fa-chevron-left text-xs" aria-hidden="true"></i>
+                            </button>
+                            <div class="text-center min-w-0">
+                                <h3 id="lc-month-label" class="lc-month-label" aria-live="polite"></h3>
+                                <p id="lc-month-seasons" class="lc-month-seasons"></p>
                             </div>
-                            <button id="lc-today-year" type="button" class="lc-today-btn hidden">This Year</button>
-                            <div class="pill-toggle" role="group" aria-label="Calendar view">
-                                <button id="lc-view-timeline" type="button" class="active" aria-pressed="true">Timeline</button>
-                                <button id="lc-view-grid" type="button" aria-pressed="false">Year Grid</button>
+                            <button id="lc-next" type="button" class="lc-nav-btn" aria-label="Next month">
+                                <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="lc-weekdays" aria-hidden="true">
+                            <div><span class="md:hidden">S</span><span class="hidden md:inline">Sun</span></div>
+                            <div><span class="md:hidden">M</span><span class="hidden md:inline">Mon</span></div>
+                            <div><span class="md:hidden">T</span><span class="hidden md:inline">Tue</span></div>
+                            <div><span class="md:hidden">W</span><span class="hidden md:inline">Wed</span></div>
+                            <div><span class="md:hidden">T</span><span class="hidden md:inline">Thu</span></div>
+                            <div><span class="md:hidden">F</span><span class="hidden md:inline">Fri</span></div>
+                            <div><span class="md:hidden">S</span><span class="hidden md:inline">Sat</span></div>
+                        </div>
+                        <div id="lc-grid" class="lc-grid" role="group"
+                            aria-label="Days of the month. Use the arrow keys to move between days."></div>
+
+                        <div class="lc-cal-foot">
+                            <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+                                <span class="lc-key"><span class="lc-key-num" style="color:var(--lc-sol);">8</span>Solemnity</span>
+                                <span class="lc-key"><span class="lc-key-num" style="color:var(--lc-feast);">12</span>Feast</span>
+                                <span class="lc-key"><span class="lc-dot" style="margin:0;"></span>Memorial</span>
                             </div>
+                            <button id="lc-today-btn" type="button" class="lc-text-btn">Today</button>
                         </div>
                     </div>
 
-                    <!-- Interactive Rank Key / Filter -->
-                    <div class="mt-6 pt-5" style="border-top: 1px solid var(--glass-border);">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <span class="font-cinzel text-xs uppercase tracking-widest" style="color:var(--accent);">Rank Key &amp; Filter</span>
-                            <span class="text-xs text-theme-secondary">Select a rank to filter celebrations</span>
-                        </div>
-                        <div id="lc-rank-filters" class="lc-legend-grid" role="group" aria-label="Filter by liturgical rank"></div>
-                    </div>
-
-                    <!-- Search & Scope Toolbar -->
-                    <div class="mt-5 pt-4 flex flex-col sm:flex-row sm:items-center gap-3" style="border-top: 1px solid var(--glass-border);">
-                        <div class="relative flex-1">
-                            <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-theme-secondary pointer-events-none"></i>
-                            <input id="lc-search" type="search" placeholder="Search saints, feasts, doctors, apostles, or USA..."
-                                class="search-input-theme w-full pl-9 pr-3 py-2 text-sm rounded-xl border focus:outline-none focus:ring-2"
-                                style="--tw-ring-color:var(--accent);" aria-label="Search liturgical calendar">
-                        </div>
-                        <button id="lc-usa-toggle" type="button" class="lc-usa-toggle" aria-pressed="false">
-                            <i class="fas fa-flag text-[10px] mr-1.5 opacity-75"></i>USA Proper Only
-                        </button>
-                    </div>
+                    <!-- Selected day -->
+                    <aside id="lc-detail" class="lc-detail card card-theme-bg" aria-live="polite"></aside>
                 </div>
 
-                <!-- Timeline View -->
-                <div id="lc-timeline-view" class="space-y-6">
-                    <div class="flex flex-wrap items-center justify-between gap-3">
-                        <div id="lc-month-bar" class="lc-month-bar" role="group" aria-label="Jump to month"></div>
-                        <span id="lc-results-summary" class="text-xs text-theme-secondary"></span>
-                    </div>
+                <!-- Principal celebrations (small screens, where day names are hidden in the grid) -->
+                <div id="lc-month-list" class="md:hidden mt-8"></div>
 
-                    <div id="lc-months-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6"></div>
-                </div>
-
-                <!-- 12-Month Calendar Grid View -->
-                <div id="lc-grid-view" class="hidden space-y-6">
-                    <div id="lc-grid-detail" class="lc-detail-card card card-theme-bg p-5"></div>
-                    <div id="lc-year-grid" class="lc-year-grid"></div>
-                </div>
-
-                <!-- Official Source Attribution -->
-                <p id="lc-source-footer" class="text-center text-xs text-theme-secondary mt-8 leading-relaxed"></p>
+                <p id="lc-source-footer" class="text-center text-xs text-theme-secondary mt-10 leading-relaxed"></p>
             </div>
         </section>
 
@@ -4658,19 +4341,16 @@
             const MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
             const DOW_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
             const DOW_LETTERS = ["S", "M", "T", "W", "T", "F", "S"];
-            const RANK_ORDER = ["solemnity", "feast", "obligatory-memorial", "optional-memorial", "season"];
+            const MONTH_FULL_DOW = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            const DAY_MS = 86400000;
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
             const now = new Date();
-            const currentYear = now.getFullYear();
-            const currentMonth = now.getMonth() + 1;
+            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 
-            let selectedYear = currentYear;
-            let selectedMonth = currentMonth; // 1..12 or "all"
-            let activeRankFilter = "all";
-            let usaOnly = false;
-            let searchQuery = "";
-            let activeView = "timeline";
-            let selectedGridKey = null;
+            let viewYear = today.getFullYear();
+            let viewMonth = today.getMonth(); // 0..11
+            let selectedDate = today;
 
             function escapeHtml(str) {
                 return String(str)
@@ -5000,462 +4680,418 @@
                 return result;
             }
 
-            function renderVestmentPill(colorStr) {
-                if (!colorStr) return "";
-                const lower = colorStr.toLowerCase();
-                const swatches = [];
-                if (lower.includes("violet")) swatches.push('<span class="lc-swatch lc-swatch-violet"></span>');
-                if (lower.includes("rose")) swatches.push('<span class="lc-swatch lc-swatch-rose"></span>');
-                if (lower.includes("white")) swatches.push('<span class="lc-swatch lc-swatch-white"></span>');
-                if (lower.includes("red")) swatches.push('<span class="lc-swatch lc-swatch-red"></span>');
-                if (lower.includes("black")) swatches.push('<span class="lc-swatch lc-swatch-black"></span>');
-                if (lower.includes("green")) swatches.push('<span class="lc-swatch lc-swatch-green"></span>');
-                const label = colorStr.replace(/\bor\b/g, "/").replace(/\b\w/g, ch => ch.toUpperCase());
-                return `<span class="lc-vestment" title="Liturgical color: ${escapeHtml(colorStr)}">${swatches.join("")}<span>${escapeHtml(label)}</span></span>`;
+            // ---------- Presentation helpers ----------
+            const RANK_LABELS = {
+                "solemnity": "Solemnity",
+                "feast": "Feast",
+                "obligatory-memorial": "Memorial",
+                "optional-memorial": "Optional Memorial",
+                "season": null
+            };
+            const SEASONS = {
+                advent: { label: "Advent", color: "violet" },
+                christmas: { label: "Christmas Time", color: "white" },
+                lent: { label: "Lent", color: "violet" },
+                triduum: { label: "Sacred Paschal Triduum", color: "red" },
+                easter: { label: "Easter Time", color: "white" },
+                ordinary: { label: "Ordinary Time", color: "green" }
+            };
+            const SHORT_NAMES = {
+                "easter": "Easter Sunday",
+                "divine-mercy": "Divine Mercy Sunday",
+                "holy-saturday": "Holy Saturday",
+                "palm-sunday": "Palm Sunday",
+                "christ-the-king": "Christ the King",
+                "holy-family": "Holy Family",
+                "corpus-christi": "Corpus Christi",
+                "sacred-heart": "Sacred Heart of Jesus",
+                "most-holy-trinity": "Most Holy Trinity",
+                "ascension": "Ascension of the Lord",
+                "baptism-of-lord": "Baptism of the Lord"
+            };
+            const SMALL_WORDS = new Set(["of", "the", "and", "a", "an", "in", "on", "to", "for", "at", "by"]);
+            const ORD_ONES = ["", "First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth"];
+            const ORD_TEENS = ["Tenth", "Eleventh", "Twelfth", "Thirteenth", "Fourteenth", "Fifteenth", "Sixteenth", "Seventeenth", "Eighteenth", "Nineteenth"];
+            const ORD_TENS_EXACT = { 20: "Twentieth", 30: "Thirtieth" };
+            const ORD_TENS = { 2: "Twenty", 3: "Thirty" };
+
+            function ordinalWord(n) {
+                if (n < 10) return ORD_ONES[n];
+                if (n < 20) return ORD_TEENS[n - 10];
+                if (ORD_TENS_EXACT[n]) return ORD_TENS_EXACT[n];
+                return ORD_TENS[Math.floor(n / 10)] + "-" + ORD_ONES[n % 10];
             }
 
-            function renderRankBadge(rankKey) {
-                const rank = liturgicalCalendarConfig.ranks[rankKey];
-                return `<span class="lc-badge lc-badge-${rankKey}"><span aria-hidden="true">${rank.symbol}</span><span>${escapeHtml(rank.label)}</span></span>`;
+            function daysBetween(a, b) {
+                return Math.round((b - a) / DAY_MS);
             }
 
-            function renderEntryCard(ev) {
-                const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
-                const isToday = ev.key === todayKey;
-                const mShort = MONTH_SHORT[ev.month - 1];
-                const dow = DOW_SHORT[ev.date.getDay()];
-
-                const metaBits = [];
-                if (ev.usaProper) {
-                    metaBits.push(`<span class="lc-tag-usa">USA</span>`);
-                }
-                if (ev.holyDayStatus === "obligated") {
-                    metaBits.push(`<span class="lc-tag-hdo">Holyday of Obligation</span>`);
-                } else if (ev.holyDayStatus === "abrogated") {
-                    metaBits.push(`<span class="lc-tag-subtle">Obligation Abrogated (Sat/Mon)</span>`);
-                }
-                if (ev.color) {
-                    metaBits.push(renderVestmentPill(ev.color));
-                }
-                if (ev.transferNote) {
-                    metaBits.push(`<span class="lc-tag-subtle">${escapeHtml(ev.transferNote)}</span>`);
-                }
-                if (isToday) {
-                    metaBits.push(`<span class="lc-tag-hdo">Today</span>`);
-                }
-
-                const noteLines = [];
-                if (ev.ruleLabel) noteLines.push(ev.ruleLabel);
-                if (ev.note) noteLines.push(ev.note);
-                if (ev.conflictNote) noteLines.push(ev.conflictNote);
-
-                return `
-                    <article class="lc-entry lc-entry-${ev.rank} ${isToday ? "lc-entry-today" : ""}">
-                        <div class="lc-date-pill lc-date-pill-${ev.rank}" aria-label="${escapeHtml(formatFullDate(ev.date))}">
-                            <span class="lc-date-month">${mShort}</span>
-                            <span class="lc-date-day">${ev.day}</span>
-                            <span class="lc-date-dow">${dow}</span>
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
-                                ${renderRankBadge(ev.rank)}
-                                ${metaBits.join("")}
-                            </div>
-                            <h4 class="lc-title-${ev.rank}">${escapeHtml(ev.title)}</h4>
-                            ${noteLines.length ? `<p class="text-xs text-theme-secondary mt-1 leading-relaxed">${noteLines.map(escapeHtml).join(" · ")}</p>` : ""}
-                        </div>
-                    </article>
-                `;
+            function sameDay(a, b) {
+                return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
             }
 
-            function renderSpotlight() {
-                const spotlightEl = document.getElementById("lc-spotlight");
-                const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-                const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
-
-                const thisYearEvents = getResolvedEventsForYear(currentYear).all;
-                const todaysEvents = thisYearEvents.filter(e => e.key === todayKey);
-
-                if (todaysEvents.length > 0) {
-                    const top = todaysEvents[0];
-                    const extra = todaysEvents.length > 1
-                        ? `<p class="text-xs text-theme-secondary mt-1.5">Also today: ${todaysEvents.slice(1).map(e => escapeHtml(e.title)).join("; ")}</p>`
-                        : "";
-                    spotlightEl.innerHTML = `
-                        <p class="font-cinzel text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">Celebrated Today · ${escapeHtml(formatFullDate(todayStart))}</p>
-                        <div class="flex flex-wrap items-center gap-2 mb-1">
-                            ${renderRankBadge(top.rank)}
-                            ${top.color ? renderVestmentPill(top.color) : ""}
-                            ${top.holyDayStatus === "obligated" ? '<span class="lc-tag-hdo">Holyday of Obligation</span>' : ""}
-                        </div>
-                        <p class="lc-title-${top.rank} text-base sm:text-lg">${escapeHtml(top.title)}</p>
-                        ${extra}
-                    `;
-                    return;
-                }
-
-                const upcomingThisYear = thisYearEvents.filter(e => e.date > todayStart);
-                const nextEvent = upcomingThisYear.length > 0
-                    ? upcomingThisYear[0]
-                    : getResolvedEventsForYear(currentYear + 1).all[0];
-
-                const daysUntil = Math.round((nextEvent.date - todayStart) / (1000 * 60 * 60 * 24));
-                const countdown = daysUntil === 1 ? "Tomorrow" : `In ${daysUntil} days`;
-
-                spotlightEl.innerHTML = `
-                    <p class="font-cinzel text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">Next Liturgical Observance · ${countdown}</p>
-                    <div class="flex flex-wrap items-center gap-2 mb-1">
-                        ${renderRankBadge(nextEvent.rank)}
-                        ${nextEvent.color ? renderVestmentPill(nextEvent.color) : ""}
-                        <span class="text-xs font-medium text-theme-secondary">${escapeHtml(formatFullDate(nextEvent.date))}</span>
-                    </div>
-                    <p class="lc-title-${nextEvent.rank}">${escapeHtml(nextEvent.title)}</p>
-                `;
+            function displayTitle(title) {
+                if (title !== title.toUpperCase()) return title;
+                return title.toLowerCase().split(" ").map((w, i) => {
+                    if (i > 0 && SMALL_WORDS.has(w)) return w;
+                    return w.replace(/^([("'‘’]*)(\p{L})/u, (m, p, c) => p + c.toUpperCase());
+                }).join(" ");
             }
 
-            function applyFilters(allEvents) {
-                const q = searchQuery.trim().toLowerCase();
-                return allEvents.filter(ev => {
-                    if (usaOnly && !ev.usaProper) return false;
-                    if (activeRankFilter !== "all" && ev.rank !== activeRankFilter) return false;
-                    if (q) {
-                        const haystack = [
-                            ev.title,
-                            ev.note || "",
-                            ev.ruleLabel || "",
-                            ev.conflictNote || "",
-                            ev.color || "",
-                            ev.usaProper ? "usa proper united states" : "",
-                            liturgicalCalendarConfig.ranks[ev.rank].label,
-                            MONTH_NAMES[ev.month - 1]
-                        ].join(" ").toLowerCase();
-                        if (!haystack.includes(q)) return false;
-                    }
-                    return true;
+            function shortName(ev) {
+                if (ev.id && SHORT_NAMES[ev.id]) return SHORT_NAMES[ev.id];
+                let t = displayTitle(ev.title);
+                if (/Holy Mother of God/i.test(t)) return "Mary, Mother of God";
+                if (/^The Immaculate Conception/i.test(t)) return "Immaculate Conception";
+                const paren = t.match(/\(([^)]+)\)\s*$/);
+                if (paren) return paren[1];
+                return t
+                    .replace(/^The /, "")
+                    .replace(/ of the Blessed Virgin Mary/, " of Mary")
+                    .replace(/^Saints /, "Sts. ")
+                    .replace(/^Saint /, "St. ")
+                    .replace(/ Saint /g, " St. ")
+                    .replace(/, Spouse of .*$/, "")
+                    .replace(/, (Apostles?|Evangelist|Apostle and Evangelist|The First Martyr|Martyrs|Archangels|Deacon and Martyr)$/, "");
+            }
+
+            function colorKey(colorStr) {
+                const first = String(colorStr || "").split(/\s+or\s+|\//)[0].trim().toLowerCase();
+                return ["white", "red", "violet", "rose", "green", "black"].includes(first) ? first : "white";
+            }
+
+            function colorLabel(colorStr) {
+                return String(colorStr).replace(/\b\w/g, ch => ch.toUpperCase()).replace(/\bOr\b/g, "or");
+            }
+
+            function isSuppressed(ev) {
+                return !!ev.conflictNote && /Superseded|Omitted/.test(ev.conflictNote);
+            }
+
+            function formatLongDate(date) {
+                return `${MONTH_FULL_DOW[date.getDay()]} · ${MONTH_NAMES[date.getMonth()]} ${date.getDate()}, ${date.getFullYear()}`;
+            }
+
+            // ---------- Liturgical day analysis ----------
+            const dayMapCache = new Map();
+
+            function getDayMap(year) {
+                if (dayMapCache.has(year)) return dayMapCache.get(year);
+                const map = new Map();
+                getResolvedEventsForYear(year).all.forEach(ev => {
+                    if (!map.has(ev.key)) map.set(ev.key, []);
+                    map.get(ev.key).push(ev);
                 });
+                dayMapCache.set(year, map);
+                return map;
             }
 
-            function renderRankFilters(scopedEvents) {
-                const container = document.getElementById("lc-rank-filters");
-                const counts = { all: scopedEvents.length };
-                RANK_ORDER.forEach(r => { counts[r] = scopedEvents.filter(e => e.rank === r).length; });
+            function getSeasonKey(date, anchors) {
+                const { easter, epiphany, advent1 } = anchors;
+                const m = date.getMonth();
+                const d = date.getDate();
+                if (m === 11 && d >= 25) return "christmas";
+                if (date >= advent1) return "advent";
+                const baptism = epiphany.getDate() >= 7 ? addDays(epiphany, 1) : addDays(epiphany, 7);
+                if (date <= baptism) return "christmas";
+                const ashWed = addDays(easter, -46);
+                const holyThu = addDays(easter, -3);
+                const pentecost = addDays(easter, 49);
+                if (date >= ashWed && date < holyThu) return "lent";
+                if (date >= holyThu && date < easter) return "triduum";
+                if (date >= easter && date <= pentecost) return "easter";
+                return "ordinary";
+            }
 
-                let html = `
-                    <button type="button" class="lc-rank-filter ${activeRankFilter === "all" ? "active" : ""}" data-rank="all" aria-pressed="${activeRankFilter === "all"}">
-                        <div class="flex items-center justify-between w-full gap-2">
-                            <span class="font-cinzel text-xs font-bold uppercase tracking-wider text-theme-primary">All</span>
-                            <span class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:var(--glass-bg-hover);color:var(--accent);">${counts.all}</span>
-                        </div>
-                        <span class="text-[11px] text-theme-secondary">${usaOnly ? "U.S. Proper Calendar" : "Full Liturgical Year"}</span>
-                    </button>
+            function genericDayName(date, seasonKey, anchors) {
+                const dow = date.getDay();
+                const dowName = MONTH_FULL_DOW[dow];
+                const { easter, epiphany, advent1 } = anchors;
+                switch (seasonKey) {
+                    case "advent":
+                        return dow === 0 ? "Sunday of Advent" : "Advent Weekday";
+                    case "christmas": {
+                        const d = date.getDate();
+                        if (date.getMonth() === 11 && d >= 29) {
+                            return `${["Fifth", "Sixth", "Seventh"][d - 29]} Day within the Octave of the Nativity of the Lord`;
+                        }
+                        return dow === 0 ? "Sunday of Christmas Time" : "Christmas Weekday";
+                    }
+                    case "lent": {
+                        if (date >= addDays(easter, -7)) return `${dowName} of Holy Week`;
+                        if (date < addDays(easter, -42)) return `${dowName} after Ash Wednesday`;
+                        return "Lenten Weekday";
+                    }
+                    case "triduum":
+                        return "Sacred Paschal Triduum";
+                    case "easter": {
+                        const diff = daysBetween(easter, date);
+                        if (diff <= 7) return `${dowName} within the Octave of Easter`;
+                        if (dow === 0) return `${ordinalWord(Math.floor(diff / 7) + 1)} Sunday of Easter`;
+                        return "Easter Weekday";
+                    }
+                    default: {
+                        if (dow !== 0) return "Weekday in Ordinary Time";
+                        let n;
+                        if (date < addDays(easter, -46)) {
+                            n = 2 + Math.round(daysBetween(addDays(epiphany, 7), date) / 7);
+                        } else {
+                            n = 34 - Math.round(daysBetween(date, addDays(advent1, -7)) / 7);
+                        }
+                        return n >= 2 && n <= 34 ? `${ordinalWord(n)} Sunday in Ordinary Time` : "Sunday in Ordinary Time";
+                    }
+                }
+            }
+
+            function lectionaryCycleFor(date, anchors) {
+                const litYear = date >= anchors.advent1 ? date.getFullYear() + 1 : date.getFullYear();
+                const sunday = ["C", "A", "B"][litYear % 3];
+                const weekday = litYear % 2 === 0 ? "II" : "I";
+                return `Sunday Cycle ${sunday} · Weekday Cycle ${weekday}`;
+            }
+
+            function analyzeDay(date) {
+                const year = date.getFullYear();
+                const data = getResolvedEventsForYear(year);
+                const events = getDayMap(year).get(dateKey(year, date.getMonth() + 1, date.getDate())) || [];
+                const ranks = liturgicalCalendarConfig.ranks;
+                const observed = events
+                    .filter(ev => !isSuppressed(ev))
+                    .sort((a, b) => ranks[b.rank].priority - ranks[a.rank].priority);
+                const principal = observed.find(ev => ev.rank !== "optional-memorial") || null;
+                const optionals = observed.filter(ev => ev.rank === "optional-memorial");
+                const suppressed = events.filter(isSuppressed);
+                const seasonKey = getSeasonKey(date, data.anchors);
+                const season = SEASONS[seasonKey];
+                return {
+                    date,
+                    principal,
+                    optionals,
+                    suppressed,
+                    season,
+                    rank: principal ? principal.rank : "none",
+                    name: principal ? displayTitle(principal.title) : genericDayName(date, seasonKey, data.anchors),
+                    color: principal && principal.color ? principal.color : season.color,
+                    cycle: lectionaryCycleFor(date, data.anchors)
+                };
+            }
+
+            function principalNotes(ev) {
+                const notes = [];
+                if (ev.holyDayStatus === "obligated") notes.push("Holyday of Obligation");
+                if (ev.holyDayStatus === "abrogated") notes.push("The obligation to attend Mass is abrogated this year because the day falls on a Saturday or Monday.");
+                if (ev.transferNote) notes.push(ev.transferNote + ".");
+                if (ev.note) notes.push(ev.note.endsWith(".") ? ev.note : ev.note + ".");
+                if (ev.conflictNote) notes.push(ev.conflictNote + ".");
+                if (ev.usaProper) notes.push("Proper to the dioceses of the United States.");
+                return notes;
+            }
+
+            function suppressedReason(ev) {
+                const n = ev.conflictNote || "";
+                if (/Mother of the Church/.test(n)) return "the Memorial of the Blessed Virgin Mary, Mother of the Church takes precedence";
+                if (/Holy Week|Octave/.test(n)) return "it falls during Holy Week or the Octave of Easter";
+                if (/Sunday/.test(n)) return "it falls on a Sunday";
+                return n.toLowerCase();
+            }
+
+            function seasonLine(info) {
+                return `<span class="lc-season"><span class="lc-color-dot lc-color-${colorKey(info.color)}" aria-hidden="true"></span>${escapeHtml(info.season.label)} · ${escapeHtml(colorLabel(info.color))}</span>`;
+            }
+
+            // ---------- Renderers ----------
+            function renderToday() {
+                const info = analyzeDay(today);
+                let meta = "";
+                if (info.principal) {
+                    const bits = [];
+                    if (RANK_LABELS[info.rank]) bits.push(RANK_LABELS[info.rank]);
+                    if (info.principal.holyDayStatus === "obligated") bits.push("Holyday of Obligation");
+                    meta = bits.join(" · ");
+                } else if (info.optionals.length) {
+                    meta = (info.optionals.length === 1 ? "Optional memorial of " : "Optional memorials: ") +
+                        info.optionals.map(ev => displayTitle(ev.title)).join("; ");
+                }
+                document.getElementById("lc-today").innerHTML = `
+                    <p class="lc-eyebrow">Today · ${escapeHtml(formatLongDate(today))}</p>
+                    <h3 class="lc-today-title lc-t rank-${info.rank}">${escapeHtml(info.name)}</h3>
+                    ${meta ? `<p class="lc-today-meta">${escapeHtml(meta)}</p>` : ""}
+                    <div class="mt-4">${seasonLine(info)}</div>
                 `;
+            }
 
-                RANK_ORDER.forEach(rankKey => {
-                    const r = liturgicalCalendarConfig.ranks[rankKey];
-                    const isActive = activeRankFilter === rankKey;
+            function renderMonthHeader() {
+                document.getElementById("lc-month-label").textContent = `${MONTH_NAMES[viewMonth]} ${viewYear}`;
+                const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+                const anchors = getResolvedEventsForYear(viewYear).anchors;
+                const labels = [];
+                for (let d = 1; d <= daysInMonth; d++) {
+                    const label = SEASONS[getSeasonKey(new Date(viewYear, viewMonth, d), anchors)].label;
+                    if (labels[labels.length - 1] !== label) labels.push(label);
+                }
+                document.getElementById("lc-month-seasons").textContent = labels.filter((l, i) => labels.indexOf(l) === i).join(" · ");
+                document.getElementById("lc-today-btn").classList.toggle("invisible", sameDay(selectedDate, today) && viewMonth === today.getMonth() && viewYear === today.getFullYear());
+            }
+
+            function renderGrid() {
+                const grid = document.getElementById("lc-grid");
+                const firstDow = new Date(viewYear, viewMonth, 1).getDay();
+                const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+                let html = "";
+                for (let i = 0; i < firstDow; i++) html += `<div class="lc-cell is-empty" aria-hidden="true"></div>`;
+
+                for (let d = 1; d <= daysInMonth; d++) {
+                    const date = new Date(viewYear, viewMonth, d);
+                    const info = analyzeDay(date);
+                    const isToday = sameDay(date, today);
+                    const isSelected = sameDay(date, selectedDate);
+                    const showName = info.principal && ["solemnity", "feast", "season"].includes(info.rank);
+                    const classes = [
+                        "lc-cell",
+                        `rank-${info.rank}`,
+                        date.getDay() === 0 ? "is-sunday" : "",
+                        isToday ? "is-today" : "",
+                        isSelected ? "is-selected" : ""
+                    ].join(" ");
+                    const rankLabel = RANK_LABELS[info.rank];
+                    const aria = `${MONTH_FULL_DOW[date.getDay()]}, ${MONTH_NAMES[viewMonth]} ${d}: ${info.name}${rankLabel ? ", " + rankLabel : ""}`;
                     html += `
-                        <button type="button" class="lc-rank-filter ${isActive ? "active" : ""}" data-rank="${rankKey}" aria-pressed="${isActive}">
-                            <div class="flex items-center justify-between w-full gap-2">
-                                <span class="${r.sampleClass}"><span aria-hidden="true">${r.symbol}</span> ${escapeHtml(r.label)}</span>
-                                <span class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:var(--glass-bg-hover);color:var(--text-secondary);">${counts[rankKey]}</span>
-                            </div>
-                            <span class="text-[11px] text-theme-secondary">${escapeHtml(r.keyStyle)}</span>
+                        <button type="button" class="${classes}" data-day="${d}"
+                            tabindex="${isSelected ? 0 : -1}" aria-pressed="${isSelected}"
+                            ${isToday ? 'aria-current="date"' : ""} aria-label="${escapeHtml(aria)}">
+                            <span class="lc-num">${d}</span>
+                            ${info.rank === "obligatory-memorial" ? '<span class="lc-dot" aria-hidden="true"></span>' : ""}
+                            ${showName ? `<span class="lc-cell-name" aria-hidden="true">${escapeHtml(shortName(info.principal))}</span>` : ""}
                         </button>
                     `;
-                });
-
-                container.innerHTML = html;
-                container.querySelectorAll(".lc-rank-filter").forEach(btn => {
-                    btn.addEventListener("click", () => {
-                        const rank = btn.dataset.rank;
-                        activeRankFilter = (activeRankFilter === rank && rank !== "all") ? "all" : rank;
-                        // When focusing on a specific rank, show all months so none are hidden
-                        if (activeRankFilter !== "all") selectedMonth = "all";
-                        renderCalendar();
-                    });
-                });
+                }
+                grid.innerHTML = html;
             }
 
-            function renderMonthBar() {
-                const bar = document.getElementById("lc-month-bar");
-                let html = `<button type="button" class="lc-month-pill ${selectedMonth === "all" ? "active" : ""}" data-month="all" aria-pressed="${selectedMonth === "all"}">Full Year</button>`;
-                for (let m = 1; m <= 12; m++) {
-                    const isActive = selectedMonth === m;
-                    html += `<button type="button" class="lc-month-pill ${isActive ? "active" : ""}" data-month="${m}" aria-pressed="${isActive}">${MONTH_SHORT[m - 1]}</button>`;
-                }
-                bar.innerHTML = html;
-                bar.querySelectorAll(".lc-month-pill").forEach(btn => {
-                    btn.addEventListener("click", () => {
-                        selectedMonth = btn.dataset.month === "all" ? "all" : Number(btn.dataset.month);
-                        renderCalendar();
-                    });
-                });
-            }
-
-            function renderTimeline(filteredEvents) {
-                renderMonthBar();
-                const monthsGrid = document.getElementById("lc-months-grid");
-                const summaryEl = document.getElementById("lc-results-summary");
-
-                const forceFullYear = searchQuery.trim().length > 0;
-                const effectiveMonth = forceFullYear ? "all" : selectedMonth;
-
-                const visibleEvents = effectiveMonth === "all"
-                    ? filteredEvents
-                    : filteredEvents.filter(ev => ev.month === effectiveMonth);
-
-                summaryEl.textContent = effectiveMonth === "all"
-                    ? `Showing ${visibleEvents.length} celebration${visibleEvents.length === 1 ? "" : "s"} in ${selectedYear}`
-                    : `Showing ${visibleEvents.length} celebration${visibleEvents.length === 1 ? "" : "s"} in ${MONTH_NAMES[effectiveMonth - 1]} ${selectedYear}`;
-
-                const byMonth = new Map();
-                visibleEvents.forEach(ev => {
-                    if (!byMonth.has(ev.month)) byMonth.set(ev.month, []);
-                    byMonth.get(ev.month).push(ev);
-                });
-
-                const sortedMonths = Array.from(byMonth.keys()).sort((a, b) => a - b);
-                if (sortedMonths.length === 0) {
-                    monthsGrid.className = "grid grid-cols-1 gap-6";
-                    monthsGrid.innerHTML = `
-                        <div class="card card-theme-bg p-8 text-center">
-                            <p class="font-cinzel text-base text-theme-primary mb-1">No matching celebrations</p>
-                            <p class="text-xs text-theme-secondary">Try selecting Full Year, switching ranks, or clearing your search.</p>
-                        </div>
-                    `;
-                    return;
-                }
-
-                // Single month view spans comfortably across full width with a 2-col internal entry grid on desktop!
-                if (sortedMonths.length === 1) {
-                    monthsGrid.className = "grid grid-cols-1 gap-6";
-                    const m = sortedMonths[0];
-                    const events = byMonth.get(m);
-                    const countLabel = events.length === 1 ? "1 observance" : `${events.length} observances`;
-                    monthsGrid.innerHTML = `
-                        <div class="lc-month-card card card-theme-bg p-5 sm:p-6">
-                            <div class="flex items-baseline justify-between gap-2 pb-3 mb-4" style="border-bottom: 1px solid var(--glass-border);">
-                                <h3 class="font-cinzel text-2xl font-bold text-theme-primary tracking-wide">${MONTH_NAMES[m - 1]} ${selectedYear}</h3>
-                                <span class="text-xs font-medium text-theme-secondary">${countLabel}</span>
-                            </div>
-                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
-                                ${events.map(ev => renderEntryCard(ev)).join("")}
-                            </div>
-                        </div>
-                    `;
-                    return;
-                }
-
-                monthsGrid.className = "grid grid-cols-1 lg:grid-cols-2 gap-6";
-                monthsGrid.innerHTML = sortedMonths.map(m => {
-                    const events = byMonth.get(m);
-                    const countLabel = events.length === 1 ? "1 observance" : `${events.length} observances`;
-                    return `
-                        <div class="lc-month-card card card-theme-bg p-5 flex flex-col">
-                            <div class="flex items-baseline justify-between gap-2 pb-3 mb-4" style="border-bottom: 1px solid var(--glass-border);">
-                                <h3 class="font-cinzel text-xl font-bold text-theme-primary tracking-wide">${MONTH_NAMES[m - 1]}</h3>
-                                <span class="text-xs font-medium text-theme-secondary">${countLabel}</span>
-                            </div>
-                            <div class="space-y-3">
-                                ${events.map(ev => renderEntryCard(ev)).join("")}
-                            </div>
-                        </div>
-                    `;
-                }).join("");
-            }
-
-            function renderGridDetail(eventsByKey, filteredAll) {
-                const detailEl = document.getElementById("lc-grid-detail");
-                if (!selectedGridKey || !eventsByKey.has(selectedGridKey)) {
-                    const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
-                    if (eventsByKey.has(todayKey)) {
-                        selectedGridKey = todayKey;
-                    } else if (filteredAll.length > 0) {
-                        const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-                        const upcoming = filteredAll.find(e => e.date >= todayStart);
-                        selectedGridKey = (upcoming || filteredAll[0]).key;
-                    } else {
-                        selectedGridKey = null;
-                    }
-                }
-
-                if (!selectedGridKey || !eventsByKey.has(selectedGridKey)) {
-                    detailEl.innerHTML = `<p class="text-sm text-theme-secondary text-center">No matching celebrations for this filter.</p>`;
-                    return;
-                }
-
-                const dayEvents = eventsByKey.get(selectedGridKey);
-                const headingDate = formatFullDate(dayEvents[0].date);
-
-                detailEl.innerHTML = `
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span class="font-cinzel text-sm font-bold tracking-wide text-theme-primary">${escapeHtml(headingDate)}</span>
-                        <span class="text-xs text-theme-secondary">Click any highlighted date below to inspect</span>
-                    </div>
-                    <div class="space-y-3">
-                        ${dayEvents.map(ev => renderEntryCard(ev)).join("")}
-                    </div>
+            function renderDetail() {
+                const info = analyzeDay(selectedDate);
+                let html = `
+                    <p class="lc-eyebrow">${escapeHtml(formatLongDate(selectedDate))}</p>
+                    <div class="mt-2">${seasonLine(info)}</div>
+                    <div class="lc-divider"></div>
                 `;
-            }
 
-            function renderYearGrid(filteredAll) {
-                const gridEl = document.getElementById("lc-year-grid");
-                const eventsByKey = new Map();
-                filteredAll.forEach(ev => {
-                    if (!eventsByKey.has(ev.key)) eventsByKey.set(ev.key, []);
-                    eventsByKey.get(ev.key).push(ev);
-                });
+                if (info.principal) {
+                    const rankLabel = RANK_LABELS[info.rank];
+                    html += `
+                        ${rankLabel ? `<p class="lc-rank lc-t rank-${info.rank}">${rankLabel}</p>` : ""}
+                        <h4 class="lc-title lc-t rank-${info.rank}">${escapeHtml(info.name)}</h4>
+                        ${principalNotes(info.principal).map(n => `<p class="lc-note">${escapeHtml(n)}</p>`).join("")}
+                    `;
+                } else {
+                    html += `<h4 class="lc-title">${escapeHtml(info.name)}</h4>`;
+                }
 
-                renderGridDetail(eventsByKey, filteredAll);
-
-                const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
-                let monthsHtml = "";
-
-                for (let m = 0; m < 12; m++) {
-                    const firstDayOfWeek = new Date(selectedYear, m, 1).getDay();
-                    const daysInMonth = new Date(selectedYear, m + 1, 0).getDate();
-                    let monthEventCount = 0;
-                    let cellsHtml = "";
-
-                    for (let blank = 0; blank < firstDayOfWeek; blank++) {
-                        cellsHtml += `<div aria-hidden="true"></div>`;
-                    }
-
-                    for (let d = 1; d <= daysInMonth; d++) {
-                        const key = dateKey(selectedYear, m + 1, d);
-                        const dayEvents = eventsByKey.get(key);
-                        const isToday = key === todayKey;
-                        const isSelected = key === selectedGridKey;
-
-                        if (dayEvents && dayEvents.length > 0) {
-                            monthEventCount += dayEvents.length;
-                            const topRank = dayEvents[0].rank;
-                            const symbol = liturgicalCalendarConfig.ranks[topRank].symbol;
-                            const titleAttr = dayEvents.map(e => `${liturgicalCalendarConfig.ranks[e.rank].label}: ${e.title}`).join(" | ");
-                            cellsHtml += `
-                                <button type="button"
-                                    class="lc-day-cell lc-day-clickable lc-day-rank-${topRank} ${isToday ? "lc-day-today" : ""} ${isSelected ? "lc-day-selected" : ""}"
-                                    data-date-key="${key}"
-                                    title="${escapeHtml(titleAttr)}"
-                                    aria-label="${escapeHtml(MONTH_NAMES[m] + " " + d + ", " + selectedYear + " — " + titleAttr)}">
-                                    <span>${d}</span>
-                                    <span class="lc-day-symbol" aria-hidden="true">${symbol}</span>
-                                    ${dayEvents.length > 1 ? `<span class="lc-day-multi" aria-hidden="true"></span>` : ""}
-                                </button>
-                            `;
-                        } else {
-                            cellsHtml += `
-                                <div class="lc-day-cell ${isToday ? "lc-day-today" : ""}" aria-label="${MONTH_NAMES[m]} ${d}">${d}</div>
-                            `;
-                        }
-                    }
-
-                    monthsHtml += `
-                        <div class="lc-month-card lc-mini-month card card-theme-bg">
-                            <div class="flex items-baseline justify-between mb-2.5 pb-1.5" style="border-bottom: 1px solid var(--glass-border);">
-                                <h3 class="font-cinzel text-sm font-bold tracking-wider uppercase text-theme-primary">${MONTH_NAMES[m]}</h3>
-                                ${monthEventCount > 0 ? `<span class="text-[11px] font-medium" style="color:var(--accent);">${monthEventCount}</span>` : `<span class="text-[11px] text-theme-secondary opacity-40">—</span>`}
-                            </div>
-                            <div class="lc-dow-row" aria-hidden="true">
-                                ${DOW_LETTERS.map(l => `<div class="lc-dow-cell">${l}</div>`).join("")}
-                            </div>
-                            <div class="lc-days-grid">
-                                ${cellsHtml}
-                            </div>
-                        </div>
+                if (info.optionals.length) {
+                    html += `
+                        <div class="lc-divider"></div>
+                        <p class="lc-rank">${info.optionals.length === 1 ? "Optional Memorial" : "Optional Memorials"}</p>
+                        <ul class="lc-opt-list">
+                            ${info.optionals.map(ev => `<li>${escapeHtml(displayTitle(ev.title))}${ev.usaProper ? ' <span class="not-italic text-xs">(U.S.)</span>' : ""}</li>`).join("")}
+                        </ul>
                     `;
                 }
 
-                gridEl.innerHTML = monthsHtml;
-                gridEl.querySelectorAll(".lc-day-clickable").forEach(btn => {
-                    btn.addEventListener("click", () => {
-                        selectedGridKey = btn.dataset.dateKey;
-                        renderYearGrid(filteredAll);
-                        document.getElementById("lc-grid-detail").scrollIntoView({ behavior: "smooth", block: "nearest" });
-                    });
-                });
+                if (info.suppressed.length) {
+                    html += info.suppressed.map(ev => `
+                        <p class="lc-note mt-4"><em>Not celebrated this year:</em> ${escapeHtml(displayTitle(ev.title))} — ${escapeHtml(suppressedReason(ev))}.</p>
+                    `).join("");
+                }
+
+                html += `<div class="lc-divider"></div><p class="text-[11px] text-theme-secondary tracking-wide">${escapeHtml(info.cycle)}</p>`;
+                document.getElementById("lc-detail").innerHTML = html;
             }
 
-            function renderCalendar() {
-                document.getElementById("lc-year-label").textContent = String(selectedYear);
-                document.getElementById("lc-cycle-badge").textContent = getLectionaryCycle(selectedYear);
-                const todayBtn = document.getElementById("lc-today-year");
-                todayBtn.classList.toggle("hidden", selectedYear === currentYear);
+            function renderMonthList() {
+                const list = document.getElementById("lc-month-list");
+                const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+                const items = [];
+                for (let d = 1; d <= daysInMonth; d++) {
+                    const date = new Date(viewYear, viewMonth, d);
+                    const info = analyzeDay(date);
+                    if (!info.principal || !["solemnity", "feast", "season"].includes(info.rank)) continue;
+                    items.push(`
+                        <button type="button" class="lc-ml-item" data-day="${d}">
+                            <span class="lc-ml-date">${d}<small>${DOW_SHORT[date.getDay()]}</small></span>
+                            <span>
+                                <span class="lc-ml-title lc-t rank-${info.rank}">${escapeHtml(info.name)}</span>
+                                ${RANK_LABELS[info.rank] ? `<span class="lc-ml-rank">${RANK_LABELS[info.rank]}</span>` : ""}
+                            </span>
+                        </button>
+                    `);
+                }
+                list.innerHTML = items.length
+                    ? `<p class="lc-eyebrow mb-2 text-center">Principal Celebrations in ${MONTH_NAMES[viewMonth]}</p>${items.join("")}`
+                    : "";
+            }
 
-                const data = getResolvedEventsForYear(selectedYear);
-                const usaScoped = usaOnly ? data.all.filter(e => e.usaProper) : data.all;
-                renderRankFilters(usaScoped);
+            function renderAll() {
+                renderMonthHeader();
+                renderGrid();
+                renderDetail();
+                renderMonthList();
+            }
 
-                const filteredEvents = applyFilters(data.all);
-                const timelineEl = document.getElementById("lc-timeline-view");
-                const gridEl = document.getElementById("lc-grid-view");
-                if (activeView === "timeline") {
-                    timelineEl.classList.remove("hidden");
-                    gridEl.classList.add("hidden");
-                    renderTimeline(filteredEvents);
-                } else {
-                    timelineEl.classList.add("hidden");
-                    gridEl.classList.remove("hidden");
-                    renderYearGrid(filteredEvents);
+            function selectDate(date, opts = {}) {
+                selectedDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+                viewYear = selectedDate.getFullYear();
+                viewMonth = selectedDate.getMonth();
+                renderAll();
+                if (opts.focus) {
+                    const btn = document.querySelector(`#lc-grid .lc-cell[data-day="${selectedDate.getDate()}"]`);
+                    if (btn) btn.focus();
+                }
+                if (opts.reveal && window.innerWidth < 1024) {
+                    document.getElementById("lc-detail").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "nearest" });
                 }
             }
 
-            // Static header & source attribution from config
-            document.getElementById("lc-subtitle").textContent = liturgicalCalendarConfig.subtitle;
-            document.getElementById("lc-source-footer").innerHTML =
-                `${escapeHtml(liturgicalCalendarConfig.approvalNote)} &middot; ` +
-                `<a href="${escapeHtml(liturgicalCalendarConfig.sourceUrl)}" target="_blank" rel="noopener noreferrer">USCCB Liturgical Calendar <i class="fas fa-external-link-alt text-[10px]"></i></a>`;
-
-            // Controls
-            document.getElementById("lc-prev-year").addEventListener("click", () => {
-                selectedYear--;
-                selectedGridKey = null;
-                renderCalendar();
-            });
-            document.getElementById("lc-next-year").addEventListener("click", () => {
-                selectedYear++;
-                selectedGridKey = null;
-                renderCalendar();
-            });
-            document.getElementById("lc-today-year").addEventListener("click", () => {
-                selectedYear = currentYear;
-                selectedMonth = currentMonth;
-                selectedGridKey = null;
-                renderCalendar();
-            });
-
-            const searchInput = document.getElementById("lc-search");
-            searchInput.addEventListener("input", () => {
-                searchQuery = searchInput.value;
-                selectedGridKey = null;
-                renderCalendar();
-            });
-
-            const usaToggleBtn = document.getElementById("lc-usa-toggle");
-            usaToggleBtn.addEventListener("click", () => {
-                usaOnly = !usaOnly;
-                usaToggleBtn.classList.toggle("active", usaOnly);
-                usaToggleBtn.setAttribute("aria-pressed", String(usaOnly));
-                if (usaOnly) selectedMonth = "all";
-                selectedGridKey = null;
-                renderCalendar();
-            });
-
-            const btnTimeline = document.getElementById("lc-view-timeline");
-            const btnGrid = document.getElementById("lc-view-grid");
-            function setView(view) {
-                activeView = view;
-                btnTimeline.classList.toggle("active", view === "timeline");
-                btnTimeline.setAttribute("aria-pressed", String(view === "timeline"));
-                btnGrid.classList.toggle("active", view === "grid");
-                btnGrid.setAttribute("aria-pressed", String(view === "grid"));
-                renderCalendar();
+            function changeMonth(delta) {
+                const target = new Date(viewYear, viewMonth + delta, 1);
+                const inTodayMonth = target.getFullYear() === today.getFullYear() && target.getMonth() === today.getMonth();
+                selectDate(inTodayMonth ? today : target);
             }
-            btnTimeline.addEventListener("click", () => setView("timeline"));
-            btnGrid.addEventListener("click", () => setView("grid"));
 
-            renderSpotlight();
-            renderCalendar();
+            // ---------- Events ----------
+            const gridEl = document.getElementById("lc-grid");
+            gridEl.addEventListener("click", e => {
+                const btn = e.target.closest(".lc-cell[data-day]");
+                if (!btn) return;
+                selectDate(new Date(viewYear, viewMonth, Number(btn.dataset.day)), { reveal: true, focus: true });
+            });
+            gridEl.addEventListener("keydown", e => {
+                const moves = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 };
+                if (moves[e.key] !== undefined) {
+                    e.preventDefault();
+                    selectDate(addDays(selectedDate, moves[e.key]), { focus: true });
+                } else if (e.key === "PageUp" || e.key === "PageDown") {
+                    e.preventDefault();
+                    const t = new Date(selectedDate.getFullYear(), selectedDate.getMonth() + (e.key === "PageUp" ? -1 : 1), 1);
+                    const day = Math.min(selectedDate.getDate(), new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate());
+                    selectDate(new Date(t.getFullYear(), t.getMonth(), day), { focus: true });
+                }
+            });
+            document.getElementById("lc-month-list").addEventListener("click", e => {
+                const btn = e.target.closest(".lc-ml-item");
+                if (!btn) return;
+                selectDate(new Date(viewYear, viewMonth, Number(btn.dataset.day)));
+                document.getElementById("lc-detail").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "center" });
+            });
+            document.getElementById("lc-prev").addEventListener("click", () => changeMonth(-1));
+            document.getElementById("lc-next").addEventListener("click", () => changeMonth(1));
+            document.getElementById("lc-today-btn").addEventListener("click", () => selectDate(today));
+
+            document.getElementById("lc-source-footer").innerHTML =
+                `Based on the General Roman Calendar and the Proper Calendar for the Dioceses of the United States of America. ` +
+                `<a href="${escapeHtml(liturgicalCalendarConfig.sourceUrl)}" target="_blank" rel="noopener noreferrer">USCCB</a>`;
+
+            renderToday();
+            renderAll();
         })();
     </script>
 </body>
