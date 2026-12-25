@@ -1139,6 +1139,14 @@
             --lc-opt-badge-bg: transparent;
             --lc-opt-badge-text: #5b6475;
             --lc-opt-badge-border: rgba(100, 116, 139, 0.45);
+
+            --lc-season-accent: #6b21a8;
+            --lc-season-rail: #7e22ce;
+            --lc-season-bg: rgba(126, 34, 206, 0.065);
+            --lc-season-border: rgba(126, 34, 206, 0.28);
+            --lc-season-badge-bg: rgba(126, 34, 206, 0.12);
+            --lc-season-badge-text: #581c87;
+            --lc-season-badge-border: rgba(126, 34, 206, 0.36);
         }
 
         html.dark {
@@ -1173,6 +1181,14 @@
             --lc-opt-badge-bg: transparent;
             --lc-opt-badge-text: #94a3b8;
             --lc-opt-badge-border: rgba(148, 163, 184, 0.38);
+
+            --lc-season-accent: #d8b4fe;
+            --lc-season-rail: #a855f7;
+            --lc-season-bg: rgba(168, 85, 247, 0.11);
+            --lc-season-border: rgba(192, 132, 252, 0.30);
+            --lc-season-badge-bg: rgba(168, 85, 247, 0.20);
+            --lc-season-badge-text: #e9d5ff;
+            --lc-season-badge-border: rgba(192, 132, 252, 0.40);
         }
 
         .lc-shell.card:hover,
@@ -1266,6 +1282,10 @@
             border-left: 2px dashed var(--lc-opt-rail);
         }
 
+        .lc-rank-filter[data-rank="season"] {
+            border-left: 3px solid var(--lc-season-rail);
+        }
+
         .lc-rank-filter.active {
             box-shadow: 0 0 0 2px var(--accent), 0 6px 18px rgba(0, 0, 0, 0.10);
             background: var(--glass-bg-hover);
@@ -1289,6 +1309,11 @@
         .lc-rank-filter.active[data-rank="optional-memorial"] {
             background: var(--lc-opt-bg);
             box-shadow: 0 0 0 2px var(--lc-opt-accent);
+        }
+
+        .lc-rank-filter.active[data-rank="season"] {
+            background: var(--lc-season-bg);
+            box-shadow: 0 0 0 2px var(--lc-season-rail);
         }
 
         .lc-rank-sample-solemnity {
@@ -1321,6 +1346,14 @@
             font-weight: 400;
             color: var(--lc-opt-accent);
             font-size: 0.8rem;
+        }
+
+        .lc-rank-sample-season {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            color: var(--lc-season-accent);
+            font-size: 0.78rem;
         }
 
         /* Celebration Entries — Distinct Visual Hierarchy per Rank */
@@ -1361,6 +1394,12 @@
             border: 1px dashed var(--lc-opt-border);
             border-left: 2px dashed var(--lc-opt-rail);
             padding: 0.72rem 0.95rem;
+        }
+
+        .lc-entry-season {
+            background: var(--lc-season-bg);
+            border: 1px solid var(--lc-season-border);
+            border-left: 3px solid var(--lc-season-rail);
         }
 
         .lc-entry-today {
@@ -1404,6 +1443,12 @@
             background: transparent;
             color: var(--lc-opt-accent);
             border: 1px dashed var(--lc-opt-badge-border);
+        }
+
+        .lc-date-pill-season {
+            background: var(--lc-season-badge-bg);
+            color: var(--lc-season-badge-text);
+            border: 1px solid var(--lc-season-badge-border);
         }
 
         .lc-date-month {
@@ -1466,6 +1511,15 @@
             color: var(--text-secondary);
         }
 
+        .lc-title-season {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            font-size: 0.93rem;
+            line-height: 1.38;
+            color: var(--lc-season-accent);
+        }
+
         /* Rank Badges */
         .lc-badge {
             display: inline-flex;
@@ -1505,6 +1559,12 @@
             font-weight: 600;
         }
 
+        .lc-badge-season {
+            background: var(--lc-season-badge-bg);
+            color: var(--lc-season-badge-text);
+            border: 1px solid var(--lc-season-badge-border);
+        }
+
         .lc-tag-subtle {
             display: inline-flex;
             align-items: center;
@@ -1517,6 +1577,146 @@
             background: rgba(201, 168, 68, 0.14);
             color: var(--accent);
             border: 1px solid rgba(201, 168, 68, 0.30);
+        }
+
+        .lc-tag-usa {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.14rem 0.45rem;
+            border-radius: 9999px;
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            background: rgba(30, 58, 138, 0.12);
+            color: var(--lc-ob-accent);
+            border: 1px solid var(--lc-ob-badge-border);
+        }
+
+        .lc-tag-hdo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.14rem 0.5rem;
+            border-radius: 9999px;
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            background: rgba(201, 168, 68, 0.20);
+            color: var(--lc-sol-accent);
+            border: 1px solid var(--lc-sol-border);
+        }
+
+        /* Vestment Color Swatch */
+        .lc-vestment {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            padding: 0.12rem 0.45rem;
+            border-radius: 9999px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+        }
+
+        .lc-swatch {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .lc-swatch-white {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+        }
+
+        .lc-swatch-red {
+            background: #dc2626;
+        }
+
+        .lc-swatch-violet {
+            background: #7c3aed;
+        }
+
+        .lc-swatch-rose {
+            background: #ec4899;
+        }
+
+        .lc-swatch-green {
+            background: #16a34a;
+        }
+
+        .lc-swatch-black {
+            background: #1f2937;
+            border: 1px solid #6b7280;
+        }
+
+        /* Month Strip & Filter Pills */
+        .lc-month-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            align-items: center;
+        }
+
+        .lc-month-pill {
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            padding: 0.36rem 0.72rem;
+            border-radius: 9999px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lc-month-pill:hover {
+            background: var(--glass-bg-hover);
+            color: var(--text-primary);
+            border-color: var(--accent);
+        }
+
+        .lc-month-pill.active {
+            background: linear-gradient(135deg, var(--accent-dim), var(--accent));
+            color: #ffffff;
+            border-color: var(--accent);
+            box-shadow: 0 2px 10px rgba(201, 168, 68, 0.32);
+        }
+
+        .lc-usa-toggle {
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            padding: 0.45rem 0.9rem;
+            border-radius: 0.7rem;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .lc-usa-toggle:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--accent);
+            color: var(--text-primary);
+        }
+
+        .lc-usa-toggle.active {
+            background: var(--lc-ob-badge-bg);
+            color: var(--lc-ob-badge-text);
+            border-color: var(--lc-ob-rail);
+            box-shadow: 0 0 0 1px var(--lc-ob-rail);
         }
 
         /* 12-Month Calendar Grid */
@@ -1623,6 +1823,12 @@
             color: var(--lc-opt-accent) !important;
             border: 1px dashed var(--lc-opt-badge-border);
             font-style: italic;
+        }
+
+        .lc-day-rank-season {
+            background: var(--lc-season-badge-bg);
+            color: var(--lc-season-badge-text) !important;
+            border-color: var(--lc-season-rail);
         }
 
         .lc-day-symbol {
@@ -1911,6 +2117,7 @@
                     <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
                         <div id="lc-spotlight" class="flex-1 min-w-0"></div>
                         <div class="flex flex-wrap items-center gap-3 lg:justify-end flex-shrink-0">
+                            <span id="lc-cycle-badge" class="lc-tag-subtle"></span>
                             <div class="flex items-center gap-2" role="group" aria-label="Select liturgical year">
                                 <button id="lc-prev-year" type="button" class="lc-year-btn" aria-label="Previous year">&lsaquo;</button>
                                 <span id="lc-year-label" class="font-cinzel text-lg font-bold text-theme-primary min-w-[4.2rem] text-center tracking-wider"></span>
@@ -1932,16 +2139,26 @@
                         </div>
                         <div id="lc-rank-filters" class="lc-legend-grid" role="group" aria-label="Filter by liturgical rank"></div>
                     </div>
+
+                    <!-- Search & Scope Toolbar -->
+                    <div class="mt-5 pt-4 flex flex-col sm:flex-row sm:items-center gap-3" style="border-top: 1px solid var(--glass-border);">
+                        <div class="relative flex-1">
+                            <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-theme-secondary pointer-events-none"></i>
+                            <input id="lc-search" type="search" placeholder="Search saints, feasts, doctors, apostles, or USA..."
+                                class="search-input-theme w-full pl-9 pr-3 py-2 text-sm rounded-xl border focus:outline-none focus:ring-2"
+                                style="--tw-ring-color:var(--accent);" aria-label="Search liturgical calendar">
+                        </div>
+                        <button id="lc-usa-toggle" type="button" class="lc-usa-toggle" aria-pressed="false">
+                            <i class="fas fa-flag text-[10px] mr-1.5 opacity-75"></i>USA Proper Only
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Timeline View -->
-                <div id="lc-timeline-view" class="space-y-8">
-                    <div id="lc-proper-of-time-wrap">
-                        <div class="flex items-center gap-3 mb-4">
-                            <span class="font-cinzel text-sm font-bold uppercase tracking-widest" style="color:var(--lc-sol-accent);">✦ In the Proper of Time</span>
-                            <span class="h-px flex-1" style="background:linear-gradient(90deg, var(--lc-sol-border), transparent);"></span>
-                        </div>
-                        <div id="lc-proper-of-time-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                <div id="lc-timeline-view" class="space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div id="lc-month-bar" class="lc-month-bar" role="group" aria-label="Jump to month"></div>
+                        <span id="lc-results-summary" class="text-xs text-theme-secondary"></span>
                     </div>
 
                     <div id="lc-months-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6"></div>
@@ -4089,18 +4306,20 @@
         })();
 
         // ===== LITURGICAL CALENDAR CONFIG & LOGIC =====
-        // Populated from: https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/proper-calendar
+        // Full Liturgical Calendar for the Dioceses of the United States of America
+        // Populated from the General Roman Calendar (Roman Missal, Third Edition, with 2025/2026 emendations),
+        // Proper Calendar for the Dioceses of the United States of America, and USCCB 2026–2028 Liturgical Calendars.
         const liturgicalCalendarConfig = {
-            title: "Proper Calendar for the Dioceses of the United States of America",
-            approvalNote: "Approved by the United States Conference of Catholic Bishops and Confirmed by the Apostolic See",
-            lastUpdated: "September 23, 2015",
+            title: "Liturgical Calendar for the Dioceses of the United States of America",
+            subtitle: "General Roman Calendar & U.S. Proper Calendar (Roman Missal, Third Edition · Updated with 2025–2026 USCCB Emendations)",
+            approvalNote: "Based on the General Roman Calendar and the Proper Calendar for the Dioceses of the United States of America (USCCB Committee on Divine Worship, 2026–2028)",
             sourceUrl: "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/proper-calendar",
             ranks: {
                 "solemnity": {
                     label: "Solemnity",
                     shortLabel: "Solemnity",
                     symbol: "✦",
-                    priority: 4,
+                    priority: 5,
                     keyStyle: "ALL CAPS, BOLD",
                     sampleClass: "lc-rank-sample-solemnity"
                 },
@@ -4108,7 +4327,7 @@
                     label: "Feast",
                     shortLabel: "Feast",
                     symbol: "◆",
-                    priority: 3,
+                    priority: 4,
                     keyStyle: "Bold Regular",
                     sampleClass: "lc-rank-sample-feast"
                 },
@@ -4116,7 +4335,7 @@
                     label: "Obligatory Memorial",
                     shortLabel: "Obligatory",
                     symbol: "●",
-                    priority: 2,
+                    priority: 3,
                     keyStyle: "Regular Type",
                     sampleClass: "lc-rank-sample-obligatory"
                 },
@@ -4127,85 +4346,307 @@
                     priority: 1,
                     keyStyle: "Italics",
                     sampleClass: "lc-rank-sample-optional"
+                },
+                "season": {
+                    label: "Seasons & Triduum",
+                    shortLabel: "Season",
+                    symbol: "✝",
+                    priority: 3.5,
+                    keyStyle: "Advent · Lent · Triduum · All Souls",
+                    sampleClass: "lc-rank-sample-season"
                 }
             },
             properOfTime: [
-                {
-                    id: "epiphany",
-                    title: "THE EPIPHANY OF THE LORD",
-                    rank: "solemnity",
-                    rule: "epiphany-us",
-                    ruleLabel: "Sunday between January 2 and 8"
-                },
-                {
-                    id: "corpus-christi",
-                    title: "THE MOST HOLY BODY AND BLOOD OF CHRIST",
-                    rank: "solemnity",
-                    rule: "corpus-christi-us",
-                    ruleLabel: "Sunday after the Most Holy Trinity"
-                }
+                { id: "epiphany", title: "THE EPIPHANY OF THE LORD", rank: "solemnity", color: "white", usaProper: true, rule: "epiphany-us", ruleLabel: "Sunday between January 2 and 8" },
+                { id: "baptism-of-lord", title: "The Baptism of the Lord", rank: "feast", color: "white", rule: "baptism-of-lord", ruleLabel: "Sunday after Epiphany (or Monday if Epiphany is Jan 7–8)" },
+                { id: "ash-wednesday", title: "Ash Wednesday", rank: "season", color: "violet", rule: "ash-wednesday", ruleLabel: "Beginning of Lent (46 days before Easter)" },
+                { id: "lent-1", title: "First Sunday of Lent", rank: "season", color: "violet", rule: "lent-1" },
+                { id: "lent-2", title: "Second Sunday of Lent", rank: "season", color: "violet", rule: "lent-2" },
+                { id: "lent-3", title: "Third Sunday of Lent", rank: "season", color: "violet", rule: "lent-3" },
+                { id: "lent-4", title: "Fourth Sunday of Lent (Laetare Sunday)", rank: "season", color: "violet or rose", rule: "lent-4" },
+                { id: "lent-5", title: "Fifth Sunday of Lent", rank: "season", color: "violet", rule: "lent-5" },
+                { id: "palm-sunday", title: "Palm Sunday of the Passion of the Lord", rank: "season", color: "red", rule: "palm-sunday", ruleLabel: "Beginning of Holy Week" },
+                { id: "holy-thursday", title: "Thursday of Holy Week (Holy Thursday)", rank: "season", color: "white", rule: "holy-thursday", ruleLabel: "Evening Mass of the Lord's Supper · Sacred Paschal Triduum" },
+                { id: "good-friday", title: "Friday of the Passion of the Lord (Good Friday)", rank: "season", color: "red", rule: "good-friday", ruleLabel: "Sacred Paschal Triduum" },
+                { id: "holy-saturday", title: "Holy Saturday (Easter Vigil)", rank: "season", color: "white", rule: "holy-saturday", ruleLabel: "Sacred Paschal Triduum" },
+                { id: "easter", title: "EASTER SUNDAY OF THE RESURRECTION OF THE LORD", rank: "solemnity", color: "white", rule: "easter", ruleLabel: "Principal Solemnity of the Liturgical Year" },
+                { id: "divine-mercy", title: "SECOND SUNDAY OF EASTER (SUNDAY OF DIVINE MERCY)", rank: "solemnity", color: "white", rule: "divine-mercy", ruleLabel: "Octave Day of Easter · Celebrated as a Solemnity of the Lord" },
+                { id: "ascension", title: "THE ASCENSION OF THE LORD", rank: "solemnity", color: "white", rule: "ascension-us", holyDay: "ascension" },
+                { id: "pentecost", title: "PENTECOST SUNDAY", rank: "solemnity", color: "red", rule: "pentecost", ruleLabel: "50th day of Easter" },
+                { id: "mother-of-church", title: "The Blessed Virgin Mary, Mother of the Church", rank: "obligatory-memorial", color: "white", rule: "mother-of-church", ruleLabel: "Monday after Pentecost" },
+                { id: "most-holy-trinity", title: "THE MOST HOLY TRINITY", rank: "solemnity", color: "white", rule: "trinity", ruleLabel: "Sunday after Pentecost" },
+                { id: "corpus-christi", title: "THE MOST HOLY BODY AND BLOOD OF CHRIST (Corpus Christi)", rank: "solemnity", color: "white", usaProper: true, rule: "corpus-christi-us", ruleLabel: "Sunday after the Most Holy Trinity" },
+                { id: "sacred-heart", title: "THE MOST SACRED HEART OF JESUS", rank: "solemnity", color: "white", rule: "sacred-heart", ruleLabel: "Friday after the Second Sunday after Pentecost" },
+                { id: "immaculate-heart", title: "The Immaculate Heart of the Blessed Virgin Mary", rank: "obligatory-memorial", color: "white", rule: "immaculate-heart", ruleLabel: "Saturday after the Most Sacred Heart of Jesus" },
+                { id: "christ-the-king", title: "OUR LORD JESUS CHRIST, KING OF THE UNIVERSE", rank: "solemnity", color: "white", rule: "christ-the-king", ruleLabel: "Last Sunday in Ordinary Time" },
+                { id: "advent-1", title: "First Sunday of Advent", rank: "season", color: "violet", rule: "advent-1", ruleLabel: "Beginning of the New Liturgical Year" },
+                { id: "advent-2", title: "Second Sunday of Advent", rank: "season", color: "violet", rule: "advent-2" },
+                { id: "advent-3", title: "Third Sunday of Advent (Gaudete Sunday)", rank: "season", color: "violet or rose", rule: "advent-3" },
+                { id: "advent-4", title: "Fourth Sunday of Advent", rank: "season", color: "violet", rule: "advent-4" },
+                { id: "holy-family", title: "The Holy Family of Jesus, Mary and Joseph", rank: "feast", color: "white", rule: "holy-family", ruleLabel: "Sunday within the Octave of Christmas (or Dec 30 if Christmas is Sunday)" }
             ],
             celebrations: [
-                // January
-                { month: 1, day: 4, title: "Saint Elizabeth Ann Seton, Religious", rank: "obligatory-memorial" },
-                { month: 1, day: 5, title: "Saint John Neumann, Bishop", rank: "obligatory-memorial" },
-                { month: 1, day: 6, title: "Saint André Bessette, Religious", rank: "optional-memorial" },
-                {
-                    month: 1,
-                    day: 22,
-                    title: "Day of Prayer for the Legal Protection of Unborn Children",
-                    rank: "obligatory-memorial",
-                    rule: "jan22-or-23-if-sunday",
-                    note: "January 23, when January 22 falls on a Sunday"
-                },
-                { month: 1, day: 23, title: "Saint Vincent, Deacon and Martyr", rank: "optional-memorial" },
-                { month: 1, day: 23, title: "Saint Marianne Cope, Virgin", rank: "optional-memorial" },
+                // ===== JANUARY =====
+                { month: 1, day: 1, title: "SOLEMNITY OF MARY, THE HOLY MOTHER OF GOD", rank: "solemnity", color: "white", holyDay: "abrogatedSatMon", note: "The Octave Day of the Nativity of the Lord" },
+                { month: 1, day: 2, title: "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 1, day: 3, title: "The Most Holy Name of Jesus", rank: "optional-memorial", color: "white" },
+                { month: 1, day: 4, title: "Saint Elizabeth Ann Seton, Religious", rank: "obligatory-memorial", color: "white", usaProper: true },
+                { month: 1, day: 5, title: "Saint John Neumann, Bishop", rank: "obligatory-memorial", color: "white", usaProper: true },
+                { month: 1, day: 6, title: "Saint André Bessette, Religious", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 1, day: 7, title: "Saint Raymond of Penyafort, Priest", rank: "optional-memorial", color: "white" },
+                { month: 1, day: 13, title: "Saint Hilary, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 1, day: 17, title: "Saint Anthony, Abbot", rank: "obligatory-memorial", color: "white" },
+                { month: 1, day: 20, title: "Saint Fabian, Pope and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 1, day: 20, title: "Saint Sebastian, Martyr", rank: "optional-memorial", color: "red" },
+                { month: 1, day: 21, title: "Saint Agnes, Virgin and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 1, day: 22, title: "Day of Prayer for the Legal Protection of Unborn Children", rank: "obligatory-memorial", color: "white or violet", usaProper: true, rule: "jan22-or-23-if-sunday", note: "Observed January 23 when January 22 falls on a Sunday" },
+                { month: 1, day: 23, title: "Saint Vincent, Deacon and Martyr", rank: "optional-memorial", color: "red", usaProper: true },
+                { month: 1, day: 23, title: "Saint Marianne Cope, Virgin", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 1, day: 24, title: "Saint Francis de Sales, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 1, day: 25, title: "The Conversion of Saint Paul the Apostle", rank: "feast", color: "white" },
+                { month: 1, day: 26, title: "Saints Timothy and Titus, Bishops", rank: "obligatory-memorial", color: "white" },
+                { month: 1, day: 27, title: "Saint Angela Merici, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 1, day: 28, title: "Saint Thomas Aquinas, Priest and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 1, day: 31, title: "Saint John Bosco, Priest", rank: "obligatory-memorial", color: "white" },
 
-                // March
-                { month: 3, day: 3, title: "Saint Katharine Drexel, Virgin", rank: "optional-memorial" },
+                // ===== FEBRUARY =====
+                { month: 2, day: 2, title: "The Presentation of the Lord", rank: "feast", color: "white", feastOfLord: true },
+                { month: 2, day: 3, title: "Saint Blaise, Bishop and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 2, day: 3, title: "Saint Ansgar, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 5, title: "Saint Agatha, Virgin and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 2, day: 6, title: "Saint Paul Miki and Companions, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 2, day: 8, title: "Saint Jerome Emiliani", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 8, title: "Saint Josephine Bakhita, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 10, title: "Saint Scholastica, Virgin", rank: "obligatory-memorial", color: "white" },
+                { month: 2, day: 11, title: "Our Lady of Lourdes", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 14, title: "Saints Cyril, Monk, and Methodius, Bishop", rank: "obligatory-memorial", color: "white" },
+                { month: 2, day: 17, title: "The Seven Holy Founders of the Servite Order", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 21, title: "Saint Peter Damian, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 2, day: 22, title: "The Chair of Saint Peter the Apostle", rank: "feast", color: "white" },
+                { month: 2, day: 23, title: "Saint Polycarp, Bishop and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 2, day: 27, title: "Saint Gregory of Narek, Abbot and Doctor of the Church", rank: "optional-memorial", color: "white" },
 
-                // May
-                { month: 5, day: 10, title: "Saint Damien de Veuster, Priest", rank: "optional-memorial" },
-                { month: 5, day: 15, title: "Saint Isidore", rank: "optional-memorial" },
+                // ===== MARCH =====
+                { month: 3, day: 3, title: "Saint Katharine Drexel, Virgin", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 3, day: 4, title: "Saint Casimir", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 7, title: "Saints Perpetua and Felicity, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 3, day: 8, title: "Saint John of God, Religious", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 9, title: "Saint Frances of Rome, Religious", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 17, title: "Saint Patrick, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 18, title: "Saint Cyril of Jerusalem, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 19, title: "SAINT JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY", rank: "solemnity", color: "white", rule: "st-joseph" },
+                { month: 3, day: 23, title: "Saint Turibius of Mogrovejo, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 3, day: 25, title: "THE ANNUNCIATION OF THE LORD", rank: "solemnity", color: "white", rule: "annunciation" },
 
-                // July
-                { month: 7, day: 1, title: "Saint Junípero Serra, Priest", rank: "optional-memorial" },
-                { month: 7, day: 4, title: "Independence Day", rank: "optional-memorial" },
-                { month: 7, day: 5, title: "Saint Elizabeth of Portugal", rank: "optional-memorial" },
-                { month: 7, day: 14, title: "Saint Kateri Tekakwitha, Virgin", rank: "obligatory-memorial" },
-                { month: 7, day: 18, title: "Saint Camillus de Lellis, Priest", rank: "optional-memorial" },
+                // ===== APRIL =====
+                { month: 4, day: 2, title: "Saint Francis of Paola, Hermit", rank: "optional-memorial", color: "white" },
+                { month: 4, day: 4, title: "Saint Isidore, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 4, day: 5, title: "Saint Vincent Ferrer, Priest", rank: "optional-memorial", color: "white" },
+                { month: 4, day: 7, title: "Saint John Baptist de la Salle, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 4, day: 11, title: "Saint Stanislaus, Bishop and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 4, day: 13, title: "Saint Martin I, Pope and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 4, day: 21, title: "Saint Anselm, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 4, day: 23, title: "Saint George, Martyr", rank: "optional-memorial", color: "red" },
+                { month: 4, day: 23, title: "Saint Adalbert, Bishop and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 4, day: 24, title: "Saint Fidelis of Sigmaringen, Priest and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 4, day: 25, title: "Saint Mark, Evangelist", rank: "feast", color: "red" },
+                { month: 4, day: 28, title: "Saint Peter Chanel, Priest and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 4, day: 28, title: "Saint Louis Grignion de Montfort, Priest", rank: "optional-memorial", color: "white" },
+                { month: 4, day: 29, title: "Saint Catherine of Siena, Virgin and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 4, day: 30, title: "Saint Pius V, Pope", rank: "optional-memorial", color: "white" },
 
-                // September
-                { month: 9, day: 9, title: "Saint Peter Claver, Priest", rank: "obligatory-memorial" },
+                // ===== MAY =====
+                { month: 5, day: 1, title: "Saint Joseph the Worker", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 2, title: "Saint Athanasius, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 5, day: 3, title: "Saints Philip and James, Apostles", rank: "feast", color: "red" },
+                { month: 5, day: 10, title: "Saint John De Avila, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 10, title: "Saint Damien de Veuster, Priest", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 5, day: 12, title: "Saints Nereus and Achilleus, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 5, day: 12, title: "Saint Pancras, Martyr", rank: "optional-memorial", color: "red" },
+                { month: 5, day: 13, title: "Our Lady of Fatima", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 14, title: "Saint Matthias, Apostle", rank: "feast", color: "red" },
+                { month: 5, day: 15, title: "Saint Isidore", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 5, day: 18, title: "Saint John I, Pope and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 5, day: 20, title: "Saint Bernardine of Siena, Priest", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 21, title: "Saint Christopher Magallanes, Priest, and Companions, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 5, day: 22, title: "Saint Rita of Cascia, Religious", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 25, title: "Saint Bede the Venerable, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 25, title: "Saint Gregory VII, Pope", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 25, title: "Saint Mary Magdalene de’ Pazzi, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 26, title: "Saint Philip Neri, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 5, day: 27, title: "Saint Augustine of Canterbury, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 29, title: "Saint Paul VI, Pope", rank: "optional-memorial", color: "white" },
+                { month: 5, day: 31, title: "The Visitation of the Blessed Virgin Mary", rank: "feast", color: "white" },
 
-                // October
-                { month: 10, day: 5, title: "Blessed Francis Xavier Seelos, Priest", rank: "optional-memorial" },
-                { month: 10, day: 6, title: "Blessed Marie Rose Durocher, Virgin", rank: "optional-memorial" },
-                { month: 10, day: 19, title: "Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs", rank: "obligatory-memorial" },
-                { month: 10, day: 20, title: "Saint Paul of the Cross, Priest", rank: "optional-memorial" },
+                // ===== JUNE =====
+                { month: 6, day: 1, title: "Saint Justin, Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 6, day: 2, title: "Saints Marcellinus and Peter, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 6, day: 3, title: "Saint Charles Lwanga and Companions, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 6, day: 5, title: "Saint Boniface, Bishop and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 6, day: 6, title: "Saint Norbert, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 6, day: 9, title: "Saint Ephrem, Deacon and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 6, day: 11, title: "Saint Barnabas, Apostle", rank: "obligatory-memorial", color: "red" },
+                { month: 6, day: 13, title: "Saint Anthony of Padua, Priest and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 6, day: 19, title: "Saint Romuald, Abbot", rank: "optional-memorial", color: "white" },
+                { month: 6, day: 21, title: "Saint Aloysius Gonzaga, Religious", rank: "obligatory-memorial", color: "white" },
+                { month: 6, day: 22, title: "Saint Paulinus of Nola, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 6, day: 22, title: "Saints John Fisher, Bishop, and Thomas More, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 6, day: 24, title: "THE NATIVITY OF SAINT JOHN THE BAPTIST", rank: "solemnity", color: "white" },
+                { month: 6, day: 27, title: "Saint Cyril of Alexandria, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 6, day: 28, title: "Saint Irenaeus, Bishop, Martyr, and Doctor of the Church", rank: "obligatory-memorial", color: "red" },
+                { month: 6, day: 29, title: "SAINTS PETER AND PAUL, APOSTLES", rank: "solemnity", color: "red" },
+                { month: 6, day: 30, title: "The First Martyrs of the Holy Roman Church", rank: "optional-memorial", color: "red" },
 
-                // November
-                { month: 11, day: 13, title: "Saint Frances Xavier Cabrini, Virgin", rank: "obligatory-memorial" },
-                { month: 11, day: 18, title: "Saint Rose Philippine Duchesne, Virgin", rank: "optional-memorial" },
-                { month: 11, day: 23, title: "Blessed Miguel Agustín Pro, Priest and Martyr", rank: "optional-memorial" },
-                {
-                    month: 11,
-                    day: null,
-                    title: "Thanksgiving Day",
-                    rank: "optional-memorial",
-                    rule: "fourth-thursday-nov",
-                    ruleLabel: "Fourth Thursday in November"
-                },
+                // ===== JULY =====
+                { month: 7, day: 1, title: "Saint Junípero Serra, Priest", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 7, day: 3, title: "Saint Thomas, Apostle", rank: "feast", color: "red" },
+                { month: 7, day: 4, title: "Independence Day", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 7, day: 5, title: "Saint Anthony Zaccaria, Priest", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 5, title: "Saint Elizabeth of Portugal", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 7, day: 6, title: "Saint Maria Goretti, Virgin and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 7, day: 9, title: "Saint Augustine Zhao Rong, Priest, and Companions, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 7, day: 11, title: "Saint Benedict, Abbot", rank: "obligatory-memorial", color: "white" },
+                { month: 7, day: 13, title: "Saint Henry", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 14, title: "Saint Kateri Tekakwitha, Virgin", rank: "obligatory-memorial", color: "white", usaProper: true },
+                { month: 7, day: 15, title: "Saint Bonaventure, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 7, day: 16, title: "Our Lady of Mount Carmel", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 18, title: "Saint Camillus de Lellis, Priest", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 7, day: 20, title: "Saint Apollinaris, Bishop and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 7, day: 21, title: "Saint Lawrence of Brindisi, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 22, title: "Saint Mary Magdalene", rank: "feast", color: "white" },
+                { month: 7, day: 23, title: "Saint Bridget, Religious", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 24, title: "Saint Sharbel Makhlūf, Priest", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 25, title: "Saint James, Apostle", rank: "feast", color: "red" },
+                { month: 7, day: 26, title: "Saints Joachim and Anne, Parents of the Blessed Virgin Mary", rank: "obligatory-memorial", color: "white" },
+                { month: 7, day: 29, title: "Saints Martha, Mary, and Lazarus", rank: "obligatory-memorial", color: "white" },
+                { month: 7, day: 30, title: "Saint Peter Chrysologus, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 7, day: 31, title: "Saint Ignatius of Loyola, Priest", rank: "obligatory-memorial", color: "white" },
 
-                // December
-                {
-                    month: 12,
-                    day: 8,
-                    title: "IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY",
-                    rank: "solemnity",
-                    note: "Patronal Feastday of the United States of America"
-                },
-                { month: 12, day: 12, title: "Our Lady of Guadalupe", rank: "feast" }
+                // ===== AUGUST =====
+                { month: 8, day: 1, title: "Saint Alphonsus Liguori, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 2, title: "Saint Eusebius of Vercelli, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 2, title: "Saint Peter Julian Eymard, Priest", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 4, title: "Saint John Vianney, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 5, title: "The Dedication of the Basilica of Saint Mary Major", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 6, title: "The Transfiguration of the Lord", rank: "feast", color: "white", feastOfLord: true },
+                { month: 8, day: 7, title: "Saint Sixtus II, Pope, and Companions, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 8, day: 7, title: "Saint Cajetan, Priest", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 8, title: "Saint Dominic, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 9, title: "Saint Teresa Benedicta of the Cross, Virgin and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 8, day: 10, title: "Saint Lawrence, Deacon and Martyr", rank: "feast", color: "red" },
+                { month: 8, day: 11, title: "Saint Clare, Virgin", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 12, title: "Saint Jane Frances de Chantal, Religious", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 13, title: "Saints Pontian, Pope, and Hippolytus, Priest, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 8, day: 14, title: "Saint Maximilian Kolbe, Priest and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 8, day: 15, title: "THE ASSUMPTION OF THE BLESSED VIRGIN MARY", rank: "solemnity", color: "white", holyDay: "abrogatedSatMon" },
+                { month: 8, day: 16, title: "Saint Stephen of Hungary", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 19, title: "Saint John Eudes, Priest", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 20, title: "Saint Bernard, Abbot and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 21, title: "Saint Pius X, Pope", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 22, title: "The Queenship of the Blessed Virgin Mary", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 23, title: "Saint Rose of Lima, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 24, title: "Saint Bartholomew, Apostle", rank: "feast", color: "red" },
+                { month: 8, day: 25, title: "Saint Louis", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 25, title: "Saint Joseph Calasanz, Priest", rank: "optional-memorial", color: "white" },
+                { month: 8, day: 27, title: "Saint Monica", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 28, title: "Saint Augustine, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 8, day: 29, title: "The Passion of Saint John the Baptist", rank: "obligatory-memorial", color: "red" },
+
+                // ===== SEPTEMBER =====
+                { month: 9, day: 3, title: "Saint Gregory the Great, Pope and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 9, day: 5, title: "Saint Teresa of Calcutta, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 9, day: 8, title: "The Nativity of the Blessed Virgin Mary", rank: "feast", color: "white" },
+                { month: 9, day: 9, title: "Saint Peter Claver, Priest", rank: "obligatory-memorial", color: "white", usaProper: true },
+                { month: 9, day: 12, title: "The Most Holy Name of Mary", rank: "optional-memorial", color: "white" },
+                { month: 9, day: 13, title: "Saint John Chrysostom, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 9, day: 14, title: "The Exaltation of the Holy Cross", rank: "feast", color: "red", feastOfLord: true },
+                { month: 9, day: 15, title: "Our Lady of Sorrows", rank: "obligatory-memorial", color: "white" },
+                { month: 9, day: 16, title: "Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 9, day: 17, title: "Saint Robert Bellarmine, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 9, day: 17, title: "Saint Hildegard of Bingen, Virgin and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 9, day: 19, title: "Saint Januarius, Bishop and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 9, day: 20, title: "Saints Andrew Kim Tae-gŏn, Priest, and Paul Chŏng Ha-sang, and Companions, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 9, day: 21, title: "Saint Matthew, Apostle and Evangelist", rank: "feast", color: "red" },
+                { month: 9, day: 23, title: "Saint Pius of Pietrelcina, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 9, day: 26, title: "Saints Cosmas and Damian, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 9, day: 27, title: "Saint Vincent de Paul, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 9, day: 28, title: "Saint Wenceslaus, Martyr", rank: "optional-memorial", color: "red" },
+                { month: 9, day: 28, title: "Saint Lawrence Ruiz and Companions, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 9, day: 29, title: "Saints Michael, Gabriel and Raphael, Archangels", rank: "feast", color: "white" },
+                { month: 9, day: 30, title: "Saint Jerome, Priest and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+
+                // ===== OCTOBER =====
+                { month: 10, day: 1, title: "Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 10, day: 2, title: "The Holy Guardian Angels", rank: "obligatory-memorial", color: "white" },
+                { month: 10, day: 4, title: "Saint Francis of Assisi", rank: "obligatory-memorial", color: "white" },
+                { month: 10, day: 5, title: "Saint Faustina Kowalska, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 5, title: "Blessed Francis Xavier Seelos, Priest", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 10, day: 6, title: "Saint Bruno, Priest", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 6, title: "Blessed Marie Rose Durocher, Virgin", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 10, day: 7, title: "Our Lady of the Rosary", rank: "obligatory-memorial", color: "white" },
+                { month: 10, day: 9, title: "Saint Denis, Bishop, and Companions, Martyrs", rank: "optional-memorial", color: "red" },
+                { month: 10, day: 9, title: "Saint John Leonardi, Priest", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 9, title: "Saint John Henry Newman, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 11, title: "Saint John XXIII, Pope", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 14, title: "Saint Callistus I, Pope and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 10, day: 15, title: "Saint Teresa of Jesus, Virgin and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 10, day: 16, title: "Saint Hedwig, Religious", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 16, title: "Saint Margaret Mary Alacoque, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 17, title: "Saint Ignatius of Antioch, Bishop and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 10, day: 18, title: "Saint Luke, Evangelist", rank: "feast", color: "red" },
+                { month: 10, day: 19, title: "Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs", rank: "obligatory-memorial", color: "red", usaProper: true },
+                { month: 10, day: 20, title: "Saint Paul of the Cross, Priest", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 10, day: 22, title: "Saint John Paul II, Pope", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 23, title: "Saint John of Capistrano, Priest", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 24, title: "Saint Anthony Mary Claret, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 10, day: 28, title: "Saints Simon and Jude, Apostles", rank: "feast", color: "red" },
+
+                // ===== NOVEMBER =====
+                { month: 11, day: 1, title: "ALL SAINTS", rank: "solemnity", color: "white", holyDay: "abrogatedSatMon" },
+                { month: 11, day: 2, title: "The Commemoration of All the Faithful Departed (All Souls’ Day)", rank: "season", color: "violet or white or black", feastOfLord: true, note: "Takes precedence over Sundays in Ordinary Time" },
+                { month: 11, day: 3, title: "Saint Martin de Porres, Religious", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 4, title: "Saint Charles Borromeo, Bishop", rank: "obligatory-memorial", color: "white" },
+                { month: 11, day: 9, title: "The Dedication of the Lateran Basilica", rank: "feast", color: "white", feastOfLord: true },
+                { month: 11, day: 10, title: "Saint Leo the Great, Pope and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 11, day: 11, title: "Saint Martin of Tours, Bishop", rank: "obligatory-memorial", color: "white" },
+                { month: 11, day: 12, title: "Saint Josaphat, Bishop and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 11, day: 13, title: "Saint Frances Xavier Cabrini, Virgin", rank: "obligatory-memorial", color: "white", usaProper: true },
+                { month: 11, day: 15, title: "Saint Albert the Great, Bishop and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 16, title: "Saint Margaret of Scotland", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 16, title: "Saint Gertrude, Virgin", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 17, title: "Saint Elizabeth of Hungary, Religious", rank: "obligatory-memorial", color: "white" },
+                { month: 11, day: 18, title: "The Dedication of the Basilicas of Saints Peter and Paul, Apostles", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 18, title: "Saint Rose Philippine Duchesne, Virgin", rank: "optional-memorial", color: "white", usaProper: true },
+                { month: 11, day: 21, title: "The Presentation of the Blessed Virgin Mary", rank: "obligatory-memorial", color: "white" },
+                { month: 11, day: 22, title: "Saint Cecilia, Virgin and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 11, day: 23, title: "Saint Clement I, Pope and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 11, day: 23, title: "Saint Columban, Abbot", rank: "optional-memorial", color: "white" },
+                { month: 11, day: 23, title: "Blessed Miguel Agustín Pro, Priest and Martyr", rank: "optional-memorial", color: "red", usaProper: true },
+                { month: 11, day: 24, title: "Saint Andrew Dũng-Lạc, Priest, and Companions, Martyrs", rank: "obligatory-memorial", color: "red" },
+                { month: 11, day: 25, title: "Saint Catherine of Alexandria, Virgin and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 11, day: 30, title: "Saint Andrew, Apostle", rank: "feast", color: "red" },
+                { month: 11, day: null, title: "Thanksgiving Day", rank: "optional-memorial", color: "white", usaProper: true, rule: "fourth-thursday-nov", ruleLabel: "Fourth Thursday in November" },
+
+                // ===== DECEMBER =====
+                { month: 12, day: 3, title: "Saint Francis Xavier, Priest", rank: "obligatory-memorial", color: "white" },
+                { month: 12, day: 4, title: "Saint John Damascene, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 6, title: "Saint Nicholas, Bishop", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 7, title: "Saint Ambrose, Bishop and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 12, day: 8, title: "THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY", rank: "solemnity", color: "white", usaProper: true, holyDay: "always", rule: "immaculate-conception", note: "Patronal Feastday of the United States of America" },
+                { month: 12, day: 9, title: "Saint Juan Diego Cuauhtlatoatzin", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 10, title: "Our Lady of Loreto", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 11, title: "Saint Damasus I, Pope", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 12, title: "Our Lady of Guadalupe", rank: "feast", color: "white", usaProper: true },
+                { month: 12, day: 13, title: "Saint Lucy, Virgin and Martyr", rank: "obligatory-memorial", color: "red" },
+                { month: 12, day: 14, title: "Saint John of the Cross, Priest and Doctor of the Church", rank: "obligatory-memorial", color: "white" },
+                { month: 12, day: 21, title: "Saint Peter Canisius, Priest and Doctor of the Church", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 23, title: "Saint John of Kanty, Priest", rank: "optional-memorial", color: "white" },
+                { month: 12, day: 25, title: "THE NATIVITY OF THE LORD (Christmas)", rank: "solemnity", color: "white", holyDay: "always" },
+                { month: 12, day: 26, title: "Saint Stephen, The First Martyr", rank: "feast", color: "red" },
+                { month: 12, day: 27, title: "Saint John, Apostle and Evangelist", rank: "feast", color: "white" },
+                { month: 12, day: 28, title: "The Holy Innocents, Martyrs", rank: "feast", color: "red" },
+                { month: 12, day: 29, title: "Saint Thomas Becket, Bishop and Martyr", rank: "optional-memorial", color: "red" },
+                { month: 12, day: 31, title: "Saint Sylvester I, Pope", rank: "optional-memorial", color: "white" }
             ]
         };
 
@@ -4217,12 +4658,17 @@
             const MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
             const DOW_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
             const DOW_LETTERS = ["S", "M", "T", "W", "T", "F", "S"];
-            const RANK_ORDER = ["solemnity", "feast", "obligatory-memorial", "optional-memorial"];
+            const RANK_ORDER = ["solemnity", "feast", "obligatory-memorial", "optional-memorial", "season"];
 
             const now = new Date();
             const currentYear = now.getFullYear();
+            const currentMonth = now.getMonth() + 1;
+
             let selectedYear = currentYear;
+            let selectedMonth = currentMonth; // 1..12 or "all"
             let activeRankFilter = "all";
+            let usaOnly = false;
+            let searchQuery = "";
             let activeView = "timeline";
             let selectedGridKey = null;
 
@@ -4259,70 +4705,34 @@
                 return d;
             }
 
+            function getFirstSundayOfAdvent(year) {
+                // 4th Sunday of Advent is the Sunday on or before Dec 24; 1st Sunday is 21 days earlier (Nov 27–Dec 3)
+                const dec25 = new Date(year, 11, 25);
+                const dow = dec25.getDay(); // 0=Sun..6=Sat
+                const daysBackToAdvent4 = dow === 0 ? 7 : dow;
+                return addDays(dec25, -(daysBackToAdvent4 + 21));
+            }
+
+            function getEpiphanyDate(year) {
+                for (let d = 2; d <= 8; d++) {
+                    const candidate = new Date(year, 0, d);
+                    if (candidate.getDay() === 0) return candidate;
+                }
+                return new Date(year, 0, 6);
+            }
+
+            function getLectionaryCycle(year) {
+                const sundayCycle = ["Year C", "Year A", "Year B"][year % 3];
+                const weekdayCycle = year % 2 === 0 ? "Weekdays II" : "Weekdays I";
+                return `${sundayCycle} · ${weekdayCycle}`;
+            }
+
             function dateKey(year, month, day) {
                 return year + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
             }
 
-            function resolveEntryDate(entry, year) {
-                if (entry.rule === "epiphany-us") {
-                    for (let d = 2; d <= 8; d++) {
-                        const candidate = new Date(year, 0, d);
-                        if (candidate.getDay() === 0) return { date: candidate, transferred: false };
-                    }
-                }
-                if (entry.rule === "corpus-christi-us") {
-                    // Easter + 49 = Pentecost, +56 = Most Holy Trinity, +63 = Corpus Christi (US)
-                    return { date: addDays(getEasterSunday(year), 63), transferred: false };
-                }
-                if (entry.rule === "fourth-thursday-nov") {
-                    const nov1 = new Date(year, 10, 1);
-                    const offset = (4 - nov1.getDay() + 7) % 7;
-                    return { date: new Date(year, 10, 1 + offset + 21), transferred: false };
-                }
-                if (entry.rule === "jan22-or-23-if-sunday") {
-                    const jan22 = new Date(year, 0, 22);
-                    if (jan22.getDay() === 0) {
-                        return { date: new Date(year, 0, 23), transferred: true };
-                    }
-                    return { date: jan22, transferred: false };
-                }
-                return { date: new Date(year, entry.month - 1, entry.day), transferred: false };
-            }
-
-            function getResolvedEventsForYear(year) {
-                const properOfTime = liturgicalCalendarConfig.properOfTime.map(item => {
-                    const { date } = resolveEntryDate(item, year);
-                    return {
-                        ...item,
-                        isProperOfTime: true,
-                        date,
-                        month: date.getMonth() + 1,
-                        day: date.getDate(),
-                        key: dateKey(year, date.getMonth() + 1, date.getDate()),
-                        transferred: false
-                    };
-                });
-
-                const fixedAndMovable = liturgicalCalendarConfig.celebrations.map(item => {
-                    const { date, transferred } = resolveEntryDate(item, year);
-                    return {
-                        ...item,
-                        isProperOfTime: false,
-                        date,
-                        month: date.getMonth() + 1,
-                        day: date.getDate(),
-                        key: dateKey(year, date.getMonth() + 1, date.getDate()),
-                        transferred
-                    };
-                });
-
-                const all = [...properOfTime, ...fixedAndMovable].sort((a, b) => {
-                    const diff = a.date - b.date;
-                    if (diff !== 0) return diff;
-                    return liturgicalCalendarConfig.ranks[b.rank].priority - liturgicalCalendarConfig.ranks[a.rank].priority;
-                });
-
-                return { properOfTime, fixedAndMovable, all };
+            function formatShortDate(date) {
+                return `${MONTH_SHORT[date.getMonth()]} ${date.getDate()}`;
             }
 
             function formatFullDate(date) {
@@ -4334,31 +4744,310 @@
                 });
             }
 
+            function resolveEntry(entry, year, anchors) {
+                const { easter, epiphany, advent1, palmSunday, octaveEnd } = anchors;
+                let date;
+                let transferNote = null;
+                let extraNote = entry.note || null;
+
+                switch (entry.rule) {
+                    case "epiphany-us":
+                        date = epiphany;
+                        break;
+                    case "baptism-of-lord":
+                        date = epiphany.getDate() >= 7 ? addDays(epiphany, 1) : addDays(epiphany, 7);
+                        break;
+                    case "ash-wednesday":
+                        date = addDays(easter, -46);
+                        break;
+                    case "lent-1":
+                        date = addDays(easter, -42);
+                        break;
+                    case "lent-2":
+                        date = addDays(easter, -35);
+                        break;
+                    case "lent-3":
+                        date = addDays(easter, -28);
+                        break;
+                    case "lent-4":
+                        date = addDays(easter, -21);
+                        break;
+                    case "lent-5":
+                        date = addDays(easter, -14);
+                        break;
+                    case "palm-sunday":
+                        date = palmSunday;
+                        break;
+                    case "holy-thursday":
+                        date = addDays(easter, -3);
+                        break;
+                    case "good-friday":
+                        date = addDays(easter, -2);
+                        break;
+                    case "holy-saturday":
+                        date = addDays(easter, -1);
+                        break;
+                    case "easter":
+                        date = easter;
+                        break;
+                    case "divine-mercy":
+                        date = octaveEnd;
+                        break;
+                    case "ascension-us": {
+                        const thu = addDays(easter, 39);
+                        const sun = addDays(easter, 42);
+                        date = sun;
+                        extraNote = `Ascension Thursday (${formatShortDate(thu)}, Holyday of Obligation) in provinces of Boston, Hartford, New York, Omaha, and Philadelphia; transferred to Sunday, ${formatShortDate(sun)} in all other U.S. provinces`;
+                        break;
+                    }
+                    case "pentecost":
+                        date = addDays(easter, 49);
+                        break;
+                    case "mother-of-church":
+                        date = addDays(easter, 50);
+                        break;
+                    case "trinity":
+                        date = addDays(easter, 56);
+                        break;
+                    case "corpus-christi-us":
+                        date = addDays(easter, 63);
+                        break;
+                    case "sacred-heart":
+                        date = addDays(easter, 68);
+                        break;
+                    case "immaculate-heart":
+                        date = addDays(easter, 69);
+                        break;
+                    case "christ-the-king":
+                        date = addDays(advent1, -7);
+                        break;
+                    case "advent-1":
+                        date = advent1;
+                        break;
+                    case "advent-2":
+                        date = addDays(advent1, 7);
+                        break;
+                    case "advent-3":
+                        date = addDays(advent1, 14);
+                        break;
+                    case "advent-4":
+                        date = addDays(advent1, 21);
+                        break;
+                    case "holy-family": {
+                        const dec25 = new Date(year, 11, 25);
+                        if (dec25.getDay() === 0) {
+                            date = new Date(year, 11, 30);
+                        } else {
+                            date = addDays(dec25, 7 - dec25.getDay());
+                        }
+                        break;
+                    }
+                    case "fourth-thursday-nov": {
+                        const nov1 = new Date(year, 10, 1);
+                        const offset = (4 - nov1.getDay() + 7) % 7;
+                        date = new Date(year, 10, 1 + offset + 21);
+                        break;
+                    }
+                    case "jan22-or-23-if-sunday": {
+                        const jan22 = new Date(year, 0, 22);
+                        if (jan22.getDay() === 0) {
+                            date = new Date(year, 0, 23);
+                            transferNote = "Transferred from Jan 22 (Sunday)";
+                        } else {
+                            date = jan22;
+                        }
+                        break;
+                    }
+                    case "st-joseph": {
+                        const mar19 = new Date(year, 2, 19);
+                        if (mar19 >= palmSunday && mar19 <= addDays(easter, -1)) {
+                            date = addDays(palmSunday, -1);
+                            transferNote = "Transferred from Mar 19 (Holy Week)";
+                        } else if (mar19.getDay() === 0) {
+                            date = new Date(year, 2, 20);
+                            transferNote = "Transferred from Mar 19 (Sunday of Lent)";
+                        } else {
+                            date = mar19;
+                        }
+                        break;
+                    }
+                    case "annunciation": {
+                        const mar25 = new Date(year, 2, 25);
+                        if (mar25 >= palmSunday && mar25 <= octaveEnd) {
+                            date = addDays(octaveEnd, 1);
+                            transferNote = "Transferred from Mar 25 (Holy Week / Easter Octave)";
+                        } else if (mar25.getDay() === 0) {
+                            date = new Date(year, 2, 26);
+                            transferNote = "Transferred from Mar 25 (Sunday of Lent)";
+                        } else {
+                            date = mar25;
+                        }
+                        break;
+                    }
+                    case "immaculate-conception": {
+                        const dec8 = new Date(year, 11, 8);
+                        if (dec8.getDay() === 0) {
+                            date = new Date(year, 11, 9);
+                            transferNote = "Transferred from Dec 8 (Sunday of Advent)";
+                        } else {
+                            date = dec8;
+                        }
+                        break;
+                    }
+                    default:
+                        date = new Date(year, entry.month - 1, entry.day);
+                        break;
+                }
+
+                // Holyday of Obligation status for U.S. dioceses
+                let holyDayStatus = null; // "obligated" | "abrogated" | "province"
+                if (entry.holyDay === "always") {
+                    holyDayStatus = "obligated";
+                } else if (entry.holyDay === "abrogatedSatMon") {
+                    const dow = date.getDay();
+                    holyDayStatus = (dow === 6 || dow === 1) ? "abrogated" : "obligated";
+                } else if (entry.holyDay === "ascension") {
+                    holyDayStatus = "province";
+                }
+
+                return {
+                    ...entry,
+                    date,
+                    month: date.getMonth() + 1,
+                    day: date.getDate(),
+                    key: dateKey(date.getFullYear(), date.getMonth() + 1, date.getDate()),
+                    transferNote,
+                    note: extraNote,
+                    holyDayStatus
+                };
+            }
+
+            const yearCache = new Map();
+
+            function getResolvedEventsForYear(year) {
+                if (yearCache.has(year)) return yearCache.get(year);
+
+                const easter = getEasterSunday(year);
+                const anchors = {
+                    easter,
+                    ashWed: addDays(easter, -46),
+                    palmSunday: addDays(easter, -7),
+                    octaveEnd: addDays(easter, 7),
+                    epiphany: getEpiphanyDate(year),
+                    advent1: getFirstSundayOfAdvent(year)
+                };
+
+                const properOfTime = liturgicalCalendarConfig.properOfTime.map(item => ({
+                    ...resolveEntry(item, year, anchors),
+                    isProperOfTime: true
+                }));
+
+                const fixedAndMovable = liturgicalCalendarConfig.celebrations.map(item => ({
+                    ...resolveEntry(item, year, anchors),
+                    isProperOfTime: false
+                }));
+
+                // Apply official USCCB liturgical precedence & Lenten commemoration rules:
+                const motherOfChurchKey = properOfTime.find(e => e.id === "mother-of-church").key;
+                const immaculateHeartEv = properOfTime.find(e => e.id === "immaculate-heart");
+
+                // 1) Immaculate Heart (CDWDS Dec 8, 1998): becomes Optional Memorial if coinciding with another Obligatory Memorial
+                const coincidingObWithIH = fixedAndMovable.filter(
+                    e => e.key === immaculateHeartEv.key && e.rank === "obligatory-memorial"
+                );
+                if (coincidingObWithIH.length > 0) {
+                    immaculateHeartEv.rank = "optional-memorial";
+                    immaculateHeartEv.conflictNote = "Observed as Optional Memorial this year (coincides with another Obligatory Memorial)";
+                    coincidingObWithIH.forEach(e => {
+                        e.rank = "optional-memorial";
+                        e.conflictNote = "Observed as Optional Memorial this year (coincides with Immaculate Heart of Mary)";
+                    });
+                }
+
+                // 2) Mother of the Church (CDWDS Mar 24, 2018): takes precedence over another coinciding Obligatory Memorial
+                fixedAndMovable.forEach(e => {
+                    if (e.key === motherOfChurchKey && e.rank === "obligatory-memorial") {
+                        e.conflictNote = "Omitted this year (precedence of Mary, Mother of the Church)";
+                    }
+                });
+
+                // 3) Lenten Weekday Commemorations (Ash Wed to Palm Sun - 1): Obligatory Memorials become optional commemorations in Lent
+                fixedAndMovable.forEach(e => {
+                    if (e.rank === "obligatory-memorial" && e.date >= anchors.ashWed && e.date < anchors.palmSunday) {
+                        e.rank = "optional-memorial";
+                        e.conflictNote = "Obligatory Memorial observed as optional commemoration during Lent";
+                    }
+                });
+
+                // 4) Sunday / Holy Week / Easter Octave precedence note for non-Solemnity, non-Feast-of-the-Lord entries
+                fixedAndMovable.forEach(e => {
+                    if (e.rank === "solemnity" || e.feastOfLord) return;
+                    if (e.date >= anchors.palmSunday && e.date <= anchors.octaveEnd) {
+                        e.conflictNote = e.conflictNote || "Superseded by Holy Week / Octave of Easter";
+                    } else if (e.date.getDay() === 0) {
+                        e.conflictNote = e.conflictNote || "Superseded by Sunday liturgy";
+                    }
+                });
+
+                const all = [...properOfTime, ...fixedAndMovable].sort((a, b) => {
+                    const diff = a.date - b.date;
+                    if (diff !== 0) return diff;
+                    return liturgicalCalendarConfig.ranks[b.rank].priority - liturgicalCalendarConfig.ranks[a.rank].priority;
+                });
+
+                const result = { properOfTime, fixedAndMovable, all, anchors };
+                yearCache.set(year, result);
+                return result;
+            }
+
+            function renderVestmentPill(colorStr) {
+                if (!colorStr) return "";
+                const lower = colorStr.toLowerCase();
+                const swatches = [];
+                if (lower.includes("violet")) swatches.push('<span class="lc-swatch lc-swatch-violet"></span>');
+                if (lower.includes("rose")) swatches.push('<span class="lc-swatch lc-swatch-rose"></span>');
+                if (lower.includes("white")) swatches.push('<span class="lc-swatch lc-swatch-white"></span>');
+                if (lower.includes("red")) swatches.push('<span class="lc-swatch lc-swatch-red"></span>');
+                if (lower.includes("black")) swatches.push('<span class="lc-swatch lc-swatch-black"></span>');
+                if (lower.includes("green")) swatches.push('<span class="lc-swatch lc-swatch-green"></span>');
+                const label = colorStr.replace(/\bor\b/g, "/").replace(/\b\w/g, ch => ch.toUpperCase());
+                return `<span class="lc-vestment" title="Liturgical color: ${escapeHtml(colorStr)}">${swatches.join("")}<span>${escapeHtml(label)}</span></span>`;
+            }
+
             function renderRankBadge(rankKey) {
                 const rank = liturgicalCalendarConfig.ranks[rankKey];
                 return `<span class="lc-badge lc-badge-${rankKey}"><span aria-hidden="true">${rank.symbol}</span><span>${escapeHtml(rank.label)}</span></span>`;
             }
 
-            function renderEntryCard(ev, options = {}) {
+            function renderEntryCard(ev) {
                 const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
                 const isToday = ev.key === todayKey;
                 const mShort = MONTH_SHORT[ev.month - 1];
                 const dow = DOW_SHORT[ev.date.getDay()];
 
-                let metaBits = [];
-                if (ev.isProperOfTime && options.showProperTag) {
-                    metaBits.push(`<span class="lc-tag-subtle">Proper of Time</span>`);
+                const metaBits = [];
+                if (ev.usaProper) {
+                    metaBits.push(`<span class="lc-tag-usa">USA</span>`);
                 }
-                if (ev.transferred) {
-                    metaBits.push(`<span class="lc-tag-subtle">Transferred from Jan 22 (Sunday)</span>`);
+                if (ev.holyDayStatus === "obligated") {
+                    metaBits.push(`<span class="lc-tag-hdo">Holyday of Obligation</span>`);
+                } else if (ev.holyDayStatus === "abrogated") {
+                    metaBits.push(`<span class="lc-tag-subtle">Obligation Abrogated (Sat/Mon)</span>`);
+                }
+                if (ev.color) {
+                    metaBits.push(renderVestmentPill(ev.color));
+                }
+                if (ev.transferNote) {
+                    metaBits.push(`<span class="lc-tag-subtle">${escapeHtml(ev.transferNote)}</span>`);
                 }
                 if (isToday) {
-                    metaBits.push(`<span class="lc-tag-subtle">Today</span>`);
+                    metaBits.push(`<span class="lc-tag-hdo">Today</span>`);
                 }
 
                 const noteLines = [];
                 if (ev.ruleLabel) noteLines.push(ev.ruleLabel);
                 if (ev.note) noteLines.push(ev.note);
+                if (ev.conflictNote) noteLines.push(ev.conflictNote);
 
                 return `
                     <article class="lc-entry lc-entry-${ev.rank} ${isToday ? "lc-entry-today" : ""}">
@@ -4396,6 +5085,8 @@
                         <p class="font-cinzel text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">Celebrated Today · ${escapeHtml(formatFullDate(todayStart))}</p>
                         <div class="flex flex-wrap items-center gap-2 mb-1">
                             ${renderRankBadge(top.rank)}
+                            ${top.color ? renderVestmentPill(top.color) : ""}
+                            ${top.holyDayStatus === "obligated" ? '<span class="lc-tag-hdo">Holyday of Obligation</span>' : ""}
                         </div>
                         <p class="lc-title-${top.rank} text-base sm:text-lg">${escapeHtml(top.title)}</p>
                         ${extra}
@@ -4403,7 +5094,6 @@
                     return;
                 }
 
-                // Find next upcoming celebration (look into next year if past Dec 12)
                 const upcomingThisYear = thisYearEvents.filter(e => e.date > todayStart);
                 const nextEvent = upcomingThisYear.length > 0
                     ? upcomingThisYear[0]
@@ -4413,27 +5103,50 @@
                 const countdown = daysUntil === 1 ? "Tomorrow" : `In ${daysUntil} days`;
 
                 spotlightEl.innerHTML = `
-                    <p class="font-cinzel text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">Next Proper Celebration · ${countdown}</p>
+                    <p class="font-cinzel text-xs uppercase tracking-widest mb-1" style="color:var(--accent);">Next Liturgical Observance · ${countdown}</p>
                     <div class="flex flex-wrap items-center gap-2 mb-1">
                         ${renderRankBadge(nextEvent.rank)}
+                        ${nextEvent.color ? renderVestmentPill(nextEvent.color) : ""}
                         <span class="text-xs font-medium text-theme-secondary">${escapeHtml(formatFullDate(nextEvent.date))}</span>
                     </div>
                     <p class="lc-title-${nextEvent.rank}">${escapeHtml(nextEvent.title)}</p>
                 `;
             }
 
-            function renderRankFilters(allEvents) {
+            function applyFilters(allEvents) {
+                const q = searchQuery.trim().toLowerCase();
+                return allEvents.filter(ev => {
+                    if (usaOnly && !ev.usaProper) return false;
+                    if (activeRankFilter !== "all" && ev.rank !== activeRankFilter) return false;
+                    if (q) {
+                        const haystack = [
+                            ev.title,
+                            ev.note || "",
+                            ev.ruleLabel || "",
+                            ev.conflictNote || "",
+                            ev.color || "",
+                            ev.usaProper ? "usa proper united states" : "",
+                            liturgicalCalendarConfig.ranks[ev.rank].label,
+                            MONTH_NAMES[ev.month - 1]
+                        ].join(" ").toLowerCase();
+                        if (!haystack.includes(q)) return false;
+                    }
+                    return true;
+                });
+            }
+
+            function renderRankFilters(scopedEvents) {
                 const container = document.getElementById("lc-rank-filters");
-                const counts = { all: allEvents.length };
-                RANK_ORDER.forEach(r => { counts[r] = allEvents.filter(e => e.rank === r).length; });
+                const counts = { all: scopedEvents.length };
+                RANK_ORDER.forEach(r => { counts[r] = scopedEvents.filter(e => e.rank === r).length; });
 
                 let html = `
                     <button type="button" class="lc-rank-filter ${activeRankFilter === "all" ? "active" : ""}" data-rank="all" aria-pressed="${activeRankFilter === "all"}">
                         <div class="flex items-center justify-between w-full gap-2">
-                            <span class="font-cinzel text-xs font-bold uppercase tracking-wider text-theme-primary">All Celebrations</span>
+                            <span class="font-cinzel text-xs font-bold uppercase tracking-wider text-theme-primary">All</span>
                             <span class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:var(--glass-bg-hover);color:var(--accent);">${counts.all}</span>
                         </div>
-                        <span class="text-xs text-theme-secondary">Complete U.S. Proper Calendar</span>
+                        <span class="text-[11px] text-theme-secondary">${usaOnly ? "U.S. Proper Calendar" : "Full Liturgical Year"}</span>
                     </button>
                 `;
 
@@ -4456,49 +5169,86 @@
                     btn.addEventListener("click", () => {
                         const rank = btn.dataset.rank;
                         activeRankFilter = (activeRankFilter === rank && rank !== "all") ? "all" : rank;
+                        // When focusing on a specific rank, show all months so none are hidden
+                        if (activeRankFilter !== "all") selectedMonth = "all";
                         renderCalendar();
                     });
                 });
             }
 
-            function renderTimeline(data) {
-                const potWrap = document.getElementById("lc-proper-of-time-wrap");
-                const potList = document.getElementById("lc-proper-of-time-list");
-                const monthsGrid = document.getElementById("lc-months-grid");
-
-                const filteredPot = activeRankFilter === "all"
-                    ? data.properOfTime
-                    : data.properOfTime.filter(e => e.rank === activeRankFilter);
-
-                if (filteredPot.length > 0) {
-                    potWrap.classList.remove("hidden");
-                    potList.innerHTML = filteredPot.map(ev => renderEntryCard(ev)).join("");
-                } else {
-                    potWrap.classList.add("hidden");
-                    potList.innerHTML = "";
+            function renderMonthBar() {
+                const bar = document.getElementById("lc-month-bar");
+                let html = `<button type="button" class="lc-month-pill ${selectedMonth === "all" ? "active" : ""}" data-month="all" aria-pressed="${selectedMonth === "all"}">Full Year</button>`;
+                for (let m = 1; m <= 12; m++) {
+                    const isActive = selectedMonth === m;
+                    html += `<button type="button" class="lc-month-pill ${isActive ? "active" : ""}" data-month="${m}" aria-pressed="${isActive}">${MONTH_SHORT[m - 1]}</button>`;
                 }
+                bar.innerHTML = html;
+                bar.querySelectorAll(".lc-month-pill").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        selectedMonth = btn.dataset.month === "all" ? "all" : Number(btn.dataset.month);
+                        renderCalendar();
+                    });
+                });
+            }
 
-                const filteredFixed = activeRankFilter === "all"
-                    ? data.fixedAndMovable
-                    : data.fixedAndMovable.filter(e => e.rank === activeRankFilter);
+            function renderTimeline(filteredEvents) {
+                renderMonthBar();
+                const monthsGrid = document.getElementById("lc-months-grid");
+                const summaryEl = document.getElementById("lc-results-summary");
+
+                const forceFullYear = searchQuery.trim().length > 0;
+                const effectiveMonth = forceFullYear ? "all" : selectedMonth;
+
+                const visibleEvents = effectiveMonth === "all"
+                    ? filteredEvents
+                    : filteredEvents.filter(ev => ev.month === effectiveMonth);
+
+                summaryEl.textContent = effectiveMonth === "all"
+                    ? `Showing ${visibleEvents.length} celebration${visibleEvents.length === 1 ? "" : "s"} in ${selectedYear}`
+                    : `Showing ${visibleEvents.length} celebration${visibleEvents.length === 1 ? "" : "s"} in ${MONTH_NAMES[effectiveMonth - 1]} ${selectedYear}`;
 
                 const byMonth = new Map();
-                filteredFixed.forEach(ev => {
+                visibleEvents.forEach(ev => {
                     if (!byMonth.has(ev.month)) byMonth.set(ev.month, []);
                     byMonth.get(ev.month).push(ev);
                 });
 
                 const sortedMonths = Array.from(byMonth.keys()).sort((a, b) => a - b);
                 if (sortedMonths.length === 0) {
-                    monthsGrid.innerHTML = "";
+                    monthsGrid.className = "grid grid-cols-1 gap-6";
+                    monthsGrid.innerHTML = `
+                        <div class="card card-theme-bg p-8 text-center">
+                            <p class="font-cinzel text-base text-theme-primary mb-1">No matching celebrations</p>
+                            <p class="text-xs text-theme-secondary">Try selecting Full Year, switching ranks, or clearing your search.</p>
+                        </div>
+                    `;
                     return;
                 }
 
+                // Single month view spans comfortably across full width with a 2-col internal entry grid on desktop!
+                if (sortedMonths.length === 1) {
+                    monthsGrid.className = "grid grid-cols-1 gap-6";
+                    const m = sortedMonths[0];
+                    const events = byMonth.get(m);
+                    const countLabel = events.length === 1 ? "1 observance" : `${events.length} observances`;
+                    monthsGrid.innerHTML = `
+                        <div class="lc-month-card card card-theme-bg p-5 sm:p-6">
+                            <div class="flex items-baseline justify-between gap-2 pb-3 mb-4" style="border-bottom: 1px solid var(--glass-border);">
+                                <h3 class="font-cinzel text-2xl font-bold text-theme-primary tracking-wide">${MONTH_NAMES[m - 1]} ${selectedYear}</h3>
+                                <span class="text-xs font-medium text-theme-secondary">${countLabel}</span>
+                            </div>
+                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
+                                ${events.map(ev => renderEntryCard(ev)).join("")}
+                            </div>
+                        </div>
+                    `;
+                    return;
+                }
+
+                monthsGrid.className = "grid grid-cols-1 lg:grid-cols-2 gap-6";
                 monthsGrid.innerHTML = sortedMonths.map(m => {
-                    const events = byMonth.get(m).sort((a, b) => {
-                        if (a.day !== b.day) return a.day - b.day;
-                        return liturgicalCalendarConfig.ranks[b.rank].priority - liturgicalCalendarConfig.ranks[a.rank].priority;
-                    });
+                    const events = byMonth.get(m);
                     const countLabel = events.length === 1 ? "1 observance" : `${events.length} observances`;
                     return `
                         <div class="lc-month-card card card-theme-bg p-5 flex flex-col">
@@ -4517,7 +5267,6 @@
             function renderGridDetail(eventsByKey, filteredAll) {
                 const detailEl = document.getElementById("lc-grid-detail");
                 if (!selectedGridKey || !eventsByKey.has(selectedGridKey)) {
-                    // Pick today if highlighted, else next upcoming in selectedYear, else first celebration
                     const todayKey = dateKey(now.getFullYear(), now.getMonth() + 1, now.getDate());
                     if (eventsByKey.has(todayKey)) {
                         selectedGridKey = todayKey;
@@ -4537,7 +5286,6 @@
 
                 const dayEvents = eventsByKey.get(selectedGridKey);
                 const headingDate = formatFullDate(dayEvents[0].date);
-                const hasConflict = dayEvents.some(e => e.isProperOfTime) && dayEvents.some(e => !e.isProperOfTime);
 
                 detailEl.innerHTML = `
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -4545,18 +5293,13 @@
                         <span class="text-xs text-theme-secondary">Click any highlighted date below to inspect</span>
                     </div>
                     <div class="space-y-3">
-                        ${dayEvents.map(ev => renderEntryCard(ev, { showProperTag: true })).join("")}
+                        ${dayEvents.map(ev => renderEntryCard(ev)).join("")}
                     </div>
-                    ${hasConflict ? `<p class="text-xs text-theme-secondary mt-3 italic">Note: When a Sunday Solemnity in the Proper of Time coincides with a Memorial, the Solemnity takes liturgical precedence.</p>` : ""}
                 `;
             }
 
-            function renderYearGrid(data) {
+            function renderYearGrid(filteredAll) {
                 const gridEl = document.getElementById("lc-year-grid");
-                const filteredAll = activeRankFilter === "all"
-                    ? data.all
-                    : data.all.filter(e => e.rank === activeRankFilter);
-
                 const eventsByKey = new Map();
                 filteredAll.forEach(ev => {
                     if (!eventsByKey.has(ev.key)) eventsByKey.set(ev.key, []);
@@ -4627,7 +5370,7 @@
                 gridEl.querySelectorAll(".lc-day-clickable").forEach(btn => {
                     btn.addEventListener("click", () => {
                         selectedGridKey = btn.dataset.dateKey;
-                        renderYearGrid(data);
+                        renderYearGrid(filteredAll);
                         document.getElementById("lc-grid-detail").scrollIntoView({ behavior: "smooth", block: "nearest" });
                     });
                 });
@@ -4635,30 +5378,33 @@
 
             function renderCalendar() {
                 document.getElementById("lc-year-label").textContent = String(selectedYear);
+                document.getElementById("lc-cycle-badge").textContent = getLectionaryCycle(selectedYear);
                 const todayBtn = document.getElementById("lc-today-year");
                 todayBtn.classList.toggle("hidden", selectedYear === currentYear);
 
                 const data = getResolvedEventsForYear(selectedYear);
-                renderRankFilters(data.all);
+                const usaScoped = usaOnly ? data.all.filter(e => e.usaProper) : data.all;
+                renderRankFilters(usaScoped);
 
+                const filteredEvents = applyFilters(data.all);
                 const timelineEl = document.getElementById("lc-timeline-view");
                 const gridEl = document.getElementById("lc-grid-view");
                 if (activeView === "timeline") {
                     timelineEl.classList.remove("hidden");
                     gridEl.classList.add("hidden");
-                    renderTimeline(data);
+                    renderTimeline(filteredEvents);
                 } else {
                     timelineEl.classList.add("hidden");
                     gridEl.classList.remove("hidden");
-                    renderYearGrid(data);
+                    renderYearGrid(filteredEvents);
                 }
             }
 
             // Static header & source attribution from config
-            document.getElementById("lc-subtitle").textContent = liturgicalCalendarConfig.title;
+            document.getElementById("lc-subtitle").textContent = liturgicalCalendarConfig.subtitle;
             document.getElementById("lc-source-footer").innerHTML =
-                `${escapeHtml(liturgicalCalendarConfig.approvalNote)} (last updated: ${escapeHtml(liturgicalCalendarConfig.lastUpdated)}) &middot; ` +
-                `<a href="${escapeHtml(liturgicalCalendarConfig.sourceUrl)}" target="_blank" rel="noopener noreferrer">Official USCCB Proper Calendar <i class="fas fa-external-link-alt text-[10px]"></i></a>`;
+                `${escapeHtml(liturgicalCalendarConfig.approvalNote)} &middot; ` +
+                `<a href="${escapeHtml(liturgicalCalendarConfig.sourceUrl)}" target="_blank" rel="noopener noreferrer">USCCB Liturgical Calendar <i class="fas fa-external-link-alt text-[10px]"></i></a>`;
 
             // Controls
             document.getElementById("lc-prev-year").addEventListener("click", () => {
@@ -4673,6 +5419,24 @@
             });
             document.getElementById("lc-today-year").addEventListener("click", () => {
                 selectedYear = currentYear;
+                selectedMonth = currentMonth;
+                selectedGridKey = null;
+                renderCalendar();
+            });
+
+            const searchInput = document.getElementById("lc-search");
+            searchInput.addEventListener("input", () => {
+                searchQuery = searchInput.value;
+                selectedGridKey = null;
+                renderCalendar();
+            });
+
+            const usaToggleBtn = document.getElementById("lc-usa-toggle");
+            usaToggleBtn.addEventListener("click", () => {
+                usaOnly = !usaOnly;
+                usaToggleBtn.classList.toggle("active", usaOnly);
+                usaToggleBtn.setAttribute("aria-pressed", String(usaOnly));
+                if (usaOnly) selectedMonth = "all";
                 selectedGridKey = null;
                 renderCalendar();
             });
