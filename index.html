@@ -1428,16 +1428,38 @@
             text-underline-offset: 3px;
         }
 
-        /* Day detail */
-        .lc-detail {
-            padding: 1.5rem;
+        /* Day detail & sidebar */
+        .lc-side {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
         }
 
         @media (min-width: 1024px) {
-            .lc-detail {
+            .lc-side {
                 position: sticky;
                 top: 6.5rem;
             }
+        }
+
+        .lc-detail,
+        .lc-intention {
+            padding: 1.5rem;
+        }
+
+        .lc-intention-title {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.98rem;
+            line-height: 1.45;
+            color: var(--text-primary);
+        }
+
+        .lc-intention-text {
+            font-size: 0.85rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
         }
 
         .lc-divider {
@@ -1847,8 +1869,11 @@
                         </div>
                     </div>
 
-                    <!-- Selected day -->
-                    <aside id="lc-detail" class="lc-detail card card-theme-bg" aria-live="polite"></aside>
+                    <!-- Selected day & monthly intention -->
+                    <div class="lc-side">
+                        <aside id="lc-detail" class="lc-detail card card-theme-bg" aria-live="polite"></aside>
+                        <aside id="lc-intention" class="lc-intention card card-theme-bg hidden" aria-live="polite"></aside>
+                    </div>
                 </div>
 
                 <!-- Principal celebrations (small screens, where day names are hidden in the grid) -->
@@ -3515,7 +3540,6 @@
         const links = [
             { text: "Daily Readings", url: "https://bible.usccb.org/daily-bible-reading" },
             { text: "Find Mass Times", url: "https://www.usccb.org/mass-times" },
-            { text: "Papal Intentions 2026", url: "https://www.usccb.org/prayers/popes-monthly-intentions-2026" },
         ];
 
         links.forEach(link => {
@@ -4333,6 +4357,117 @@
             ]
         };
 
+        // ===== PAPAL MONTHLY INTENTIONS CONFIG =====
+        // To add future years (e.g. 2028), add a new year entry with months 1–12.
+        const papalIntentionsConfig = {
+            2026: {
+                heading: "Pope’s Intention",
+                months: {
+                    1: {
+                        title: "For prayer with the Word of God",
+                        text: "Let us pray that praying with the Word of God be nourishment for our lives and a source of hope in our communities, helping us to build a more fraternal and missionary Church."
+                    },
+                    2: {
+                        title: "For children with incurable diseases",
+                        text: "Let us pray that children suffering from incurable diseases and their families receive the necessary medical care and support, never losing strength and hope."
+                    },
+                    3: {
+                        title: "For disarmament and peace",
+                        text: "Let us pray that nations move toward effective disarmament, particularly nuclear disarmament, and that world leaders choose the path of dialogue and diplomacy instead of violence."
+                    },
+                    4: {
+                        title: "For priests in crisis",
+                        text: "Let us pray for priests going through moments of crisis in their vocation, that they may find the accompaniment they need and that communities may support them with understanding and prayer."
+                    },
+                    5: {
+                        title: "That everyone might have food",
+                        text: "Let us pray that everyone, from large producers to small consumers, be committed to avoid wasting food, and to ensure that everyone has access to quality food."
+                    },
+                    6: {
+                        title: "For the values of sports",
+                        text: "Let us pray that sports be an instrument of peace, encounter, and dialogue among cultures and nations, and that they promote values such as respect, solidarity, and personal growth."
+                    },
+                    7: {
+                        title: "For respect for human life",
+                        text: "Let us pray for the respect and protection of human life in all its stages, recognizing it as a gift from God."
+                    },
+                    8: {
+                        title: "For evangelization in the city",
+                        text: "Let us pray that in large cities often marked by anonymity and loneliness we find new ways to proclaim the Gospel, discovering creative paths to build community."
+                    },
+                    9: {
+                        title: "For the care of water",
+                        text: "Let us pray for a just and sustainable management of water, a vital resource, so that everyone may have equal access to it."
+                    },
+                    10: {
+                        title: "For mental health ministry",
+                        text: "Let us pray that the mental health ministry be established throughout the Church, helping to overcome the stigma and discrimination of persons with mental illnesses."
+                    },
+                    11: {
+                        title: "For the proper use of wealth",
+                        text: "Let us pray for the proper use of wealth, that not succumbing to the temptation of selfishness, it may always be put at the service of the common good and solidarity of those who have less."
+                    },
+                    12: {
+                        title: "For single-parent families",
+                        text: "Let us pray for families experiencing the absence of a mother or father, that they may find support and accompaniment in the Church, and help and strength in the Faith during difficult times."
+                    }
+                }
+            },
+            2027: {
+                heading: "Pope Leo’s Intention",
+                months: {
+                    1: {
+                        title: "That the power of prayer might be discovered",
+                        text: "Let us pray that everyone in the Church might discover the power of prayer as a personal encounter with the Lord that transforms our hearts and the world."
+                    },
+                    2: {
+                        title: "That those who care for others might receive care",
+                        text: "Let us pray that those who care for the holistic health of others might receive the support they need, and that with patience, wisdom, and fortitude, they might open avenues of inner healing and hope."
+                    },
+                    3: {
+                        title: "That the dignity of human life might be respected",
+                        text: "Let us pray that in a culture focused on productivity and instant results, we might be capable of discovering and appreciating the unique dignity of each person, both our own and that of others."
+                    },
+                    4: {
+                        title: "That art might be a gift that humanizes",
+                        text: "Let us pray that art might be perceived as a true gift that humanizes us, lifts up the spirit, and helps us contemplate God’s beauty in creation."
+                    },
+                    5: {
+                        title: "That there be job opportunities for everyone",
+                        text: "Let us pray that technological development might open dignified work opportunities, and that intergenerational collaboration might bring a future in which every person can put their talents at the service of the common good."
+                    },
+                    6: {
+                        title: "For the good use of artificial intelligence",
+                        text: "Let us pray that artificial intelligence might always be developed to serve human dignity and that we might know how to use it wisely."
+                    },
+                    7: {
+                        title: "For grandparents and the elderly",
+                        text: "Let us pray that members of the Church might always appreciate the treasure of faith and wisdom offered to us by grandparents and the elderly, and be willing to learn from their experience."
+                    },
+                    8: {
+                        title: "For the vocation of young people",
+                        text: "Let us pray that young people in search of their own vocation might recognize in Jesus Christ a companion on the way to whom they can open their hearts."
+                    },
+                    9: {
+                        title: "For integral ecological conversion",
+                        text: "Let us pray that we might learn how to live in a new relationship with creation, protecting it with justice, and that, in contemplating creation, we might find the path toward a more harmonious and grateful existence."
+                    },
+                    10: {
+                        title: "For Christian communities",
+                        text: "Let us pray that each parish, community, or Christian group might be a center of missionary outreach that forms new disciples at the service of the Gospel."
+                    },
+                    11: {
+                        title: "For the integration of migrants",
+                        text: "Let us pray that, accompanied and comforted by the Holy Family on their own journey of being uprooted, migrants and displaced persons might find communities that welcome them with dignity, solidarity, and true integration."
+                    },
+                    12: {
+                        title: "For the Christian vocation of the family",
+                        text: "Let us pray that Christian families might be living witnesses of the Gospel in society, and that they might learn more and more how to be hearths where faith, hope, and love are cultivated."
+                    }
+                }
+            }
+        };
+
         (function initLiturgicalCalendar() {
             const MONTH_NAMES = [
                 "January", "February", "March", "April", "May", "June",
@@ -5030,10 +5165,30 @@
                     : "";
             }
 
+            function renderIntention() {
+                const el = document.getElementById("lc-intention");
+                const yearCfg = papalIntentionsConfig[viewYear];
+                const item = yearCfg && yearCfg.months && yearCfg.months[viewMonth + 1];
+                if (!item) {
+                    el.classList.add("hidden");
+                    el.innerHTML = "";
+                    return;
+                }
+                const heading = yearCfg.heading || "Pope’s Intention";
+                el.classList.remove("hidden");
+                el.innerHTML = `
+                    <p class="lc-eyebrow">${escapeHtml(heading)} · ${escapeHtml(MONTH_NAMES[viewMonth])} ${viewYear}</p>
+                    <div class="lc-divider"></div>
+                    <h4 class="lc-intention-title">${escapeHtml(item.title)}</h4>
+                    <p class="lc-intention-text">${escapeHtml(item.text)}</p>
+                `;
+            }
+
             function renderAll() {
                 renderMonthHeader();
                 renderGrid();
                 renderDetail();
+                renderIntention();
                 renderMonthList();
             }
 
