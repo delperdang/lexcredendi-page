@@ -1565,6 +1565,244 @@
             color: var(--text-secondary);
             margin-top: 0.15rem;
         }
+
+        /* ===== READINGS SECTION ===== */
+        #reading-plans .card:hover {
+            transform: none;
+            box-shadow: var(--glass-shadow);
+        }
+
+        .dr-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.25rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .dr-date-wrap {
+            text-align: center;
+            min-width: 13.5rem;
+        }
+
+        .dr-date-label {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(1rem, 2.2vw, 1.28rem);
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: var(--text-primary);
+            line-height: 1.35;
+        }
+
+        .dr-today-wrap {
+            min-height: 1.35rem;
+            margin-top: 0.15rem;
+        }
+
+        .dr-mass-card,
+        .dr-plan-card {
+            padding: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .dr-mass-card {
+                padding: 2rem 2.25rem;
+            }
+
+            .dr-plan-card {
+                padding: 1.75rem;
+            }
+        }
+
+        .dr-mass-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem 1.25rem;
+        }
+
+        .dr-title {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: clamp(1.18rem, 2.5vw, 1.5rem);
+            line-height: 1.35;
+            color: var(--text-primary);
+            margin-top: 0.3rem;
+        }
+
+        .dr-title.rank-obligatory-memorial {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: clamp(1.08rem, 2vw, 1.28rem);
+        }
+
+        .dr-mass-switch {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.35rem 0.6rem;
+            margin-bottom: 1.15rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .dr-mass-switch-label {
+            font-family: 'Cinzel', serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            margin-right: 0.25rem;
+        }
+
+        .dr-mass-tab {
+            background: none;
+            border: 0;
+            padding: 0.15rem 0.1rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+            border-bottom: 1.5px solid transparent;
+            transition: color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .dr-mass-tab:hover {
+            color: var(--text-primary);
+        }
+
+        .dr-mass-tab.is-active {
+            color: var(--accent);
+            font-weight: 600;
+            border-bottom-color: var(--accent);
+        }
+
+        .dr-mass-tab:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .dr-mass-sep {
+            opacity: 0.45;
+            user-select: none;
+        }
+
+        .dr-list {
+            display: grid;
+            gap: 0.9rem;
+        }
+
+        .dr-row {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 0.15rem;
+            align-items: baseline;
+        }
+
+        @media (min-width: 640px) {
+            .dr-row {
+                grid-template-columns: 11rem minmax(0, 1fr);
+                gap: 1.25rem;
+            }
+        }
+
+        .dr-row-label {
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+        }
+
+        .dr-row-citation {
+            font-size: 1rem;
+            line-height: 1.55;
+            color: var(--text-primary);
+        }
+
+        .dr-row-citation a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .dr-row-citation a:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .dr-or {
+            font-style: italic;
+            color: var(--text-secondary);
+            font-size: 0.9em;
+            margin: 0 0.25rem;
+        }
+
+        .dr-ot-sep {
+            color: var(--text-secondary);
+            opacity: 0.55;
+            margin: 0 0.4rem;
+        }
+
+        .dr-foot {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1.5rem;
+        }
+
+        .dr-usccb-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .dr-usccb-link:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .dr-plan-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        .dr-plan-day {
+            font-size: 0.74rem;
+            font-variant-numeric: tabular-nums;
+            color: var(--text-secondary);
+        }
+
+        .dr-plan-title {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 1.02rem;
+            line-height: 1.4;
+            color: var(--text-primary);
+            margin-bottom: 0.55rem;
+        }
+
+        .dr-plan-body {
+            font-size: 0.94rem;
+            line-height: 1.7;
+            color: var(--text-secondary);
+        }
+
+        .lc-detail-foot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
     </style>
 </head>
 
@@ -1580,8 +1818,7 @@
 
                 <nav class="hidden lg:flex lg:space-x-2 xl:space-x-5 items-center">
                     <a href="#reading-plans"
-                        class="nav-link-theme hover:text-theme-secondary px-2 xl:px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap">Reading
-                        Plan</a>
+                        class="nav-link-theme hover:text-theme-secondary px-2 xl:px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap">Readings</a>
                     <a href="#rosary"
                         class="nav-link-theme hover:text-theme-secondary px-2 xl:px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap">Rosary</a>
                     <a href="#liturgical-calendar"
@@ -1656,8 +1893,7 @@
         <div class="lg:hidden hidden" id="mobile-menu">
             <div class="px-4 pt-3 pb-4 space-y-1">
                 <a href="#reading-plans"
-                    class="nav-link-theme block px-4 py-3 rounded-xl text-sm font-medium transition-colors duration-200 card-theme-hover-bg">Reading
-                    Plan</a>
+                    class="nav-link-theme block px-4 py-3 rounded-xl text-sm font-medium transition-colors duration-200 card-theme-hover-bg">Readings</a>
                 <a href="#rosary"
                     class="nav-link-theme block px-4 py-3 rounded-xl text-sm font-medium transition-colors duration-200 card-theme-hover-bg">Rosary</a>
                 <a href="#liturgical-calendar"
@@ -1699,58 +1935,58 @@
         </section>
 
         <section id="reading-plans" class="fade-in-element">
-            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="section-heading text-3xl">Reading Plan</h2>
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
+                <h2 class="section-heading text-3xl">Readings</h2>
                 <div class="section-ornament">
                     <div class="section-ornament-dot"></div>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
 
-                    <div id="daily-bible-reading-card" class="card card-theme-bg p-6">
-                        <div class="flex items-center mb-5">
-                            <div class="flex justify-between items-center w-full gap-3">
-                                <div>
-                                    <h3 class="font-cinzel text-xl font-bold text-theme-primary">Bible in a Year</h3>
-                                    <p id="bible-date" class="text-xs text-theme-secondary mt-0.5">Today's Scripture
-                                        Passages</p>
-                                </div>
-                                <div class="flex items-center gap-1">
-                                    <button id="prev-bible-day"
-                                        class="button-theme px-3 py-1 rounded-lg text-sm font-bold">‹</button>
-                                    <button id="next-bible-day"
-                                        class="button-theme px-3 py-1 rounded-lg text-sm font-bold">›</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="daily-bible-content" class="text-theme-secondary space-y-3">
-                            <div class="text-center p-8">
-                                <p class="text-lg italic">Loading today's reading...</p>
-                            </div>
+                <!-- Unified Date Navigation -->
+                <div class="dr-toolbar">
+                    <button id="readings-prev-day" type="button" class="lc-nav-btn" aria-label="Previous day">
+                        <i class="fas fa-chevron-left text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div class="dr-date-wrap">
+                        <p id="readings-date-label" class="dr-date-label"></p>
+                        <div class="dr-today-wrap">
+                            <button id="readings-today-btn" type="button" class="lc-text-btn invisible">Today</button>
                         </div>
                     </div>
-                    <div id="daily-catechism-reading-card" class="card card-theme-bg p-6">
-                        <div class="flex items-center mb-5">
-                            <div class="flex justify-between items-center w-full gap-3">
-                                <div>
-                                    <h3 class="font-cinzel text-xl font-bold text-theme-primary">Catechism in a Year
-                                    </h3>
-                                    <p id="catechism-date" class="text-xs text-theme-secondary mt-0.5">Today's
-                                        Paragraphs</p>
-                                </div>
-                                <div class="flex items-center gap-1">
-                                    <button id="prev-catechism-day"
-                                        class="button-theme px-3 py-1 rounded-lg text-sm font-bold">‹</button>
-                                    <button id="next-catechism-day"
-                                        class="button-theme px-3 py-1 rounded-lg text-sm font-bold">›</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="daily-catechism-content" class="text-theme-secondary space-y-3">
-                            <div class="text-center p-8">
-                                <p class="text-lg italic">Loading today's reading...</p>
-                            </div>
-                        </div>
+                    <button id="readings-next-day" type="button" class="lc-nav-btn" aria-label="Next day">
+                        <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <!-- Featured Daily Mass Readings Card -->
+                <article id="daily-mass-readings-card" class="card card-theme-bg dr-mass-card mb-6 lg:mb-8" aria-live="polite">
+                    <div id="daily-mass-content">
+                        <p class="text-sm italic text-theme-secondary text-center py-4">Loading daily Mass readings...</p>
                     </div>
+                </article>
+
+                <!-- Companion Plans: Bible in a Year & Catechism in a Year -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <article id="daily-bible-reading-card" class="card card-theme-bg dr-plan-card">
+                        <div class="dr-plan-head">
+                            <h3 class="lc-eyebrow">Bible in a Year</h3>
+                            <span id="bible-day-num" class="dr-plan-day"></span>
+                        </div>
+                        <div class="lc-divider"></div>
+                        <div id="daily-bible-content" class="dr-plan-body">
+                            <p class="italic">Loading today's reading...</p>
+                        </div>
+                    </article>
+
+                    <article id="daily-catechism-reading-card" class="card card-theme-bg dr-plan-card">
+                        <div class="dr-plan-head">
+                            <h3 class="lc-eyebrow">Catechism in a Year</h3>
+                            <span id="catechism-day-num" class="dr-plan-day"></span>
+                        </div>
+                        <div class="lc-divider"></div>
+                        <div id="daily-catechism-content" class="dr-plan-body">
+                            <p class="italic">Loading today's reading...</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -3351,66 +3587,7 @@
         });
 
 
-        let bibleDateOffset = 0;
-        let catechismDateOffset = 0;
-
-        function updateBibleReading() {
-            const now = new Date();
-            now.setDate(now.getDate() + bibleDateOffset);
-            const start = new Date(now.getFullYear(), 0, 0);
-            const diff = now - start;
-            const oneDay = 1000 * 60 * 60 * 24;
-            const dayOfYear = Math.floor(diff / oneDay);
-
-            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
-            document.getElementById('bible-date').textContent = now.toLocaleDateString('en-US', options);
-
-            const bibleContent = document.getElementById('daily-bible-content');
-            const todaysBibleReading = bibleInYearData.find(r => r.Day_Number === dayOfYear);
-
-            if (todaysBibleReading) {
-                bibleContent.innerHTML = `
-                    <p class="font-semibold text-lg text-theme-primary">${todaysBibleReading.Day_Title}</p>
-                    <p class="text-md">${todaysBibleReading.Bible_Passages}</p>
-                `;
-            } else {
-                bibleContent.innerHTML = `<p>No reading for this day.</p>`;
-            }
-        }
-
-        function updateCatechismReading() {
-            const now = new Date();
-            now.setDate(now.getDate() + catechismDateOffset);
-            const start = new Date(now.getFullYear(), 0, 0);
-            const diff = now - start;
-            const oneDay = 1000 * 60 * 60 * 24;
-            const dayOfYear = Math.floor(diff / oneDay);
-
-            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
-            document.getElementById('catechism-date').textContent = now.toLocaleDateString('en-US', options);
-
-            const catechismContent = document.getElementById('daily-catechism-content');
-            const todaysCatechismReading = catechismInYearData.find(r => r.Day_Number === dayOfYear);
-
-            if (todaysCatechismReading) {
-                catechismContent.innerHTML = `
-                    <p class="font-semibold text-lg text-theme-primary">${todaysCatechismReading.Day_Title}</p>
-                    <p class="text-md">${todaysCatechismReading.Catechism_Paragraphs}</p>
-                `;
-            } else {
-                catechismContent.innerHTML = `<p>No reading for this day.</p>`;
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            updateBibleReading();
-            updateCatechismReading();
-
-            document.getElementById('prev-bible-day').addEventListener('click', () => { bibleDateOffset--; updateBibleReading(); });
-            document.getElementById('next-bible-day').addEventListener('click', () => { bibleDateOffset++; updateBibleReading(); });
-            document.getElementById('prev-catechism-day').addEventListener('click', () => { catechismDateOffset--; updateCatechismReading(); });
-            document.getElementById('next-catechism-day').addEventListener('click', () => { catechismDateOffset++; updateCatechismReading(); });
-        });
+        // Unified Readings section is initialized together with the Liturgical Calendar engine below.
 
         const rosaryAlbumsContainer = document.getElementById('rosary-albums');
         const rosaryAlbums = [
@@ -3538,7 +3715,6 @@
 
         const usefulLinksList = document.getElementById('useful-links-list');
         const links = [
-            { text: "Daily Readings", url: "https://bible.usccb.org/daily-bible-reading" },
             { text: "Find Mass Times", url: "https://www.usccb.org/mass-times" },
         ];
 
@@ -4468,6 +4644,9 @@
             }
         };
 
+        // Canonical Roman / USCCB Lectionary for Mass (Years A/B/C, Weekdays I/II, Proper of Saints)
+        const dailyLectionaryData = {"advSun":{"1:A":["Is 2:1-5","Rom 13:11-14","Mt 24:37-44"],"2:A":["Is 11:1-10","Rom 15:4-9","Mt 3:1-12"],"3:A":["Is 35:1-6a, 10","Jas 5:7-10","Mt 11:2-11"],"4:A":["Is 7:10-14","Rom 1:1-7","Mt 1:18-24"],"1:B":["Is 63:16b-17, 19b; 64:2-7","1 Cor 1:3-9","Mk 13:33-37"],"2:B":["Is 40:1-5, 9-11","2 Pt 3:8-14","Mk 1:1-8"],"3:B":["Is 61:1-2a, 10-11","1 Thes 5:16-24","Jn 1:6-8, 19-28"],"4:B":["2 Sm 7:1-5, 8b-12, 14a, 16","Rom 16:25-27","Lk 1:26-38"],"1:C":["Jer 33:14-16","1 Thes 3:12—4:2","Lk 21:25-28, 34-36"],"2:C":["Bar 5:1-9","Phil 1:4-6, 8-11","Lk 3:1-6"],"3:C":["Zep 3:14-18a","Phil 4:4-7","Lk 3:10-18"],"4:C":["Mi 5:1-4a","Heb 10:5-10","Lk 1:39-45"]},"advWk":{"1:1:A":["Is 4:2-6","Mt 8:5-11"],"1:2":["Is 11:1-10","Lk 10:21-24"],"1:3":["Is 25:6-10a","Mt 15:29-37"],"1:4":["Is 26:1-6","Mt 7:21, 24-27"],"1:5":["Is 29:17-24","Mt 9:27-31"],"1:6":["Is 30:19-21, 23-26","Mt 9:35—10:1, 5a, 6-8"],"2:2":["Is 40:1-11","Mt 18:12-14"],"2:3":["Is 40:25-31","Mt 11:28-30"],"2:4":["Is 41:13-20","Mt 11:11-15"],"2:6":["Sir 48:1-4, 9-11","Mt 17:9a, 10-13"],"3:1":["Nm 24:2-7, 15-17a","Mt 21:23-27"],"3:2":["Zep 3:1-2, 9-13","Mt 21:28-32"],"2:1":["Is 35:1-10","Lk 5:17-26"],"2:5":["Is 48:17-19","Mt 11:16-19"],"3:3":["Is 45:6c-8, 18, 21c-25","Lk 7:18b-23"],"1:1:BC":["Is 2:1-5","Mt 8:5-11"],"3:4":["Is 54:1-10","Lk 7:24-30"],"3:5":["Is 56:1-3a, 6-8","Jn 5:33-36"]},"advLate":{"17":["Gn 49:2, 8-10","Mt 1:1-17"],"18":["Jer 23:5-8","Mt 1:18-25"],"19":["Jgs 13:2-7, 24-25a","Lk 1:5-25"],"20":["Is 7:10-14","Lk 1:26-38"],"22":["1 Sm 1:24-28","Lk 1:46-56"],"23":["Mal 3:1-4, 23-24","Lk 1:57-66"],"24":["2 Sm 7:1-5, 8b-12, 14a, 16","Lk 1:67-79"],"21":["Sg 2:8-14 or Zep 3:14-18a","Lk 1:39-45"]},"xmasPre":{"2":["1 Jn 2:22-28","Jn 1:19-28"],"3":["1 Jn 2:29—3:6","Jn 1:29-34"],"4":["1 Jn 3:7-10","Jn 1:35-42"],"5":["1 Jn 3:11-21","Jn 1:43-51"],"6":["1 Jn 5:5-13","Mk 1:7-11 or Lk 3:23-38 or Lk 3:23, 31-34, 36, 38"],"7":["1 Jn 5:14-21","Jn 2:1-11"]},"xmasPost":{"1":["1 Jn 3:22—4:6","Mt 4:12-17, 23-25"],"2":["1 Jn 4:7-10","Mk 6:34-44"],"3":["1 Jn 4:11-18","Mk 6:45-52"],"4":["1 Jn 4:19—5:4","Lk 4:14-22a"],"5":["1 Jn 5:5-13","Lk 5:12-16"],"6":["1 Jn 5:14-21","Jn 3:22-30"]},"xmasOct":{"29":["1 Jn 2:3-11","Lk 2:22-35"],"30":["1 Jn 2:12-17","Lk 2:36-40"],"31":["1 Jn 2:18-21","Jn 1:1-18"]},"lentSun":{"1:A":["Gn 2:7-9; 3:1-7","Rom 5:12-19 or 5:12, 17-19","Mt 4:1-11"],"2:A":["Gn 12:1-4a","2 Tm 1:8b-10","Mt 17:1-9"],"3:A":["Ex 17:3-7","Rom 5:1-2, 5-8","Jn 4:5-42 or 4:5-15, 19b-26, 39a, 40-42"],"4:A":["1 Sm 16:1b, 6-7, 10-13a","Eph 5:8-14","Jn 9:1-41 or 9:1, 6-9, 13-17, 34-38"],"5:A":["Ez 37:12-14","Rom 8:8-11","Jn 11:1-45 or 11:3-7, 17, 20-27, 33b-45"],"1:B":["Gn 9:8-15","1 Pt 3:18-22","Mk 1:12-15"],"2:B":["Gn 22:1-2, 9a, 10-13, 15-18","Rom 8:31b-34","Mk 9:2-10"],"3:B":["Ex 20:1-17 or 20:1-3, 7-8, 12-17","1 Cor 1:22-25","Jn 2:13-25"],"4:B":["2 Chr 36:14-16, 19-23","Eph 2:4-10","Jn 3:14-21"],"5:B":["Jer 31:31-34","Heb 5:7-9","Jn 12:20-33"],"1:C":["Dt 26:4-10","Rom 10:8-13","Lk 4:1-13"],"2:C":["Gn 15:5-12, 17-18","Phil 3:17—4:1 or 3:20—4:1","Lk 9:28b-36"],"3:C":["Ex 3:1-8a, 13-15","1 Cor 10:1-6, 10-12","Lk 13:1-9"],"4:C":["Jos 5:9a, 10-12","2 Cor 5:17-21","Lk 15:1-3, 11-32"],"5:C":["Is 43:16-21","Phil 3:8-14","Jn 8:1-11"]},"lentWk":{"0:3":["Jl 2:12-18","2 Cor 5:20—6:2","Mt 6:1-6, 16-18"],"0:4":["Dt 30:15-20","Lk 9:22-25"],"0:5":["Is 58:1-9a","Mt 9:14-15"],"0:6":["Is 58:9b-14","Lk 5:27-32"],"1:1":["Lv 19:1-2, 11-18","Mt 25:31-46"],"1:2":["Is 55:10-11","Mt 6:7-15"],"1:3":["Jon 3:1-10","Lk 11:29-32"],"1:4":["Est C:12, 14-16, 23-25","Mt 7:7-12"],"1:5":["Ez 18:21-28","Mt 5:20-26"],"1:6":["Dt 26:16-19","Mt 5:43-48"],"2:1":["Dn 9:4b-10","Lk 6:36-38"],"2:2":["Is 1:10, 16-20","Mt 23:1-12"],"2:3":["Jer 18:18-20","Mt 20:17-28"],"2:4":["Jer 17:5-10","Lk 16:19-31"],"2:5":["Gn 37:3-4, 12-13a, 17b-28a","Mt 21:33-43, 45-46"],"2:6":["Mi 7:14-15, 18-20","Lk 15:1-3, 11-32"],"3:1":["2 Kgs 5:1-15ab","Lk 4:24-30"],"3:2":["Dn 3:25, 34-43","Mt 18:21-35"],"3:3":["Dt 4:1, 5-9","Mt 5:17-19"],"3:4":["Jer 7:23-28","Lk 11:14-23"],"3:5":["Hos 14:2-10","Mk 12:28-34"],"3:6":["Hos 6:1-6","Lk 18:9-14"],"4:1":["Is 65:17-21","Jn 4:43-54"],"4:2":["Ez 47:1-9, 12","Jn 5:1-16"],"4:3":["Is 49:8-15","Jn 5:17-30"],"4:5":["Wis 2:1a, 12-22","Jn 7:1-2, 10, 25-30"],"4:6":["Jer 11:18-20","Jn 7:40-53"],"5:1:AB":["Dn 13:1-9, 15-17, 19-30, 33-62 or 13:41c-62","Jn 8:1-11"],"5:2":["Nm 21:4-9","Jn 8:21-30"],"5:4":["Gn 17:3-9","Jn 8:51-59"],"5:5":["Jer 20:10-13","Jn 10:31-42"],"5:6":["Ez 37:21-28","Jn 11:45-56"],"6:1":["Is 42:1-7","Jn 12:1-11"],"6:2":["Is 49:1-6","Jn 13:21-33, 36-38"],"6:3":["Is 50:4-9a","Mt 26:14-25"],"4:4":["Ex 32:7-14","Jn 5:31-47"],"5:3":["Dn 3:14-20, 91-92, 95","Jn 8:31-42"],"5:1:C":["Dn 13:1-9, 15-17, 19-30, 33-62 or 13:41c-62","Jn 8:12-20"]},"eastOct":{"1":["Acts 2:14, 22-33","Mt 28:8-15"],"2":["Acts 2:36-41","Jn 20:11-18"],"3":["Acts 3:1-10","Lk 24:13-35"],"4":["Acts 3:11-26","Lk 24:35-48"],"5":["Acts 4:1-12","Jn 21:1-14"],"6":["Acts 4:13-21","Mk 16:9-15"]},"eastSun":{"2:A":["Acts 2:42-47","1 Pt 1:3-9","Jn 20:19-31"],"3:A":["Acts 2:14, 22-33","1 Pt 1:17-21","Lk 24:13-35"],"4:A":["Acts 2:14a, 36-41","1 Pt 2:20b-25","Jn 10:1-10"],"5:A":["Acts 6:1-7","1 Pt 2:4-9","Jn 14:1-12"],"6:A":["Acts 8:5-8, 14-17","1 Pt 3:15-18","Jn 14:15-21"],"7:A":["Acts 1:12-14","1 Pt 4:13-16","Jn 17:1-11a"],"2:B":["Acts 4:32-35","1 Jn 5:1-6","Jn 20:19-31"],"3:B":["Acts 3:13-15, 17-19","1 Jn 2:1-5a","Lk 24:35-48"],"4:B":["Acts 4:8-12","1 Jn 3:1-2","Jn 10:11-18"],"5:B":["Acts 9:26-31","1 Jn 3:18-24","Jn 15:1-8"],"6:B":["Acts 10:25-26, 34-35, 44-48","1 Jn 4:7-10","Jn 15:9-17"],"7:B":["Acts 1:15-17, 20a, 20c-26","1 Jn 4:11-16","Jn 17:11b-19"],"2:C":["Acts 5:12-16","Rv 1:9-11a, 12-13, 17-19","Jn 20:19-31"],"3:C":["Acts 5:27-32, 40b-41","Rv 5:11-14","Jn 21:1-19 or 21:1-14"],"4:C":["Acts 13:14, 43-52","Rv 7:9, 14b-17","Jn 10:27-30"],"5:C":["Acts 14:21-27","Rv 21:1-5a","Jn 13:31-33a, 34-35"],"6:C":["Acts 15:1-2, 22-29","Rv 21:10-14, 22-23","Jn 14:23-29"],"7:C":["Acts 7:55-60","Rv 22:12-14, 16-17, 20","Jn 17:20-26"]},"eastWk":{"2:1":["Acts 4:23-31","Jn 3:1-8"],"2:2":["Acts 4:32-37","Jn 3:7b-15"],"2:3":["Acts 5:17-26","Jn 3:16-21"],"2:4":["Acts 5:27-33","Jn 3:31-36"],"2:5":["Acts 5:34-42","Jn 6:1-15"],"2:6":["Acts 6:1-7","Jn 6:16-21"],"3:1":["Acts 6:8-15","Jn 6:22-29"],"3:2":["Acts 7:51—8:1a","Jn 6:30-35"],"3:3":["Acts 8:1b-8","Jn 6:35-40"],"3:4":["Acts 8:26-40","Jn 6:44-51"],"3:5":["Acts 9:1-20","Jn 6:52-59"],"4:1:A":["Acts 11:1-18","Jn 10:11-18"],"4:2":["Acts 11:19-26","Jn 10:22-30"],"4:3":["Acts 12:24—13:5a","Jn 12:44-50"],"4:4":["Acts 13:13-25","Jn 13:16-20"],"4:5":["Acts 13:26-33","Jn 14:1-6"],"4:6":["Acts 13:44-52","Jn 14:7-14"],"5:1":["Acts 14:5-18","Jn 14:21-26"],"5:2":["Acts 14:19-28","Jn 14:27-31a"],"5:3":["Acts 15:1-6","Jn 15:1-8"],"5:4":["Acts 15:7-21","Jn 15:9-11"],"5:5":["Acts 15:22-31","Jn 15:12-17"],"5:6":["Acts 16:1-10","Jn 15:18-21"],"6:1":["Acts 16:11-15","Jn 15:26—16:4a"],"6:2":["Acts 16:22-34","Jn 16:5-11"],"6:3":["Acts 17:15, 22—18:1","Jn 16:12-15"],"6:5":["Acts 18:9-18","Jn 16:20-23"],"6:6":["Acts 18:23-28","Jn 16:23b-28"],"7:1":["Acts 19:1-8","Jn 16:29-33"],"7:2":["Acts 20:17-27","Jn 17:1-11a"],"7:3":["Acts 20:28-38","Jn 17:11b-19"],"7:4":["Acts 22:30; 23:6-11","Jn 17:20-26"],"7:5":["Acts 25:13b-21","Jn 21:15-19"],"7:6":["Acts 28:16-20, 30-31","Jn 21:20-25"],"3:6":["Acts 9:31-42","Jn 6:60-69"],"4:1:BC":["Acts 11:1-18","Jn 10:1-10"],"6:4":["Acts 18:1-8","Jn 16:16-20"]},"otSun":{"2:A":["Is 49:3, 5-6","1 Cor 1:1-3","Jn 1:29-34"],"3:A":["Is 8:23—9:3","1 Cor 1:10-13, 17","Mt 4:12-23 or 4:12-17"],"4:A":["Zep 2:3; 3:12-13","1 Cor 1:26-31","Mt 5:1-12a"],"5:A":["Is 58:7-10","1 Cor 2:1-5","Mt 5:13-16"],"6:A":["Sir 15:15-20","1 Cor 2:6-10","Mt 5:17-37 or 5:20-22a, 27-28, 33-34a, 37"],"11:A":["Ex 19:2-6a","Rom 5:6-11","Mt 9:36—10:8"],"12:A":["Jer 20:10-13","Rom 5:12-15","Mt 10:26-33"],"13:A":["2 Kgs 4:8-11, 14-16a","Rom 6:3-4, 8-11","Mt 10:37-42"],"14:A":["Zec 9:9-10","Rom 8:9, 11-13","Mt 11:25-30"],"15:A":["Is 55:10-11","Rom 8:18-23","Mt 13:1-23 or 13:1-9"],"16:A":["Wis 12:13, 16-19","Rom 8:26-27","Mt 13:24-43 or 13:24-30"],"17:A":["1 Kgs 3:5, 7-12","Rom 8:28-30","Mt 13:44-52 or 13:44-46"],"18:A":["Is 55:1-3","Rom 8:35, 37-39","Mt 14:13-21"],"19:A":["1 Kgs 19:9a, 11-13a","Rom 9:1-5","Mt 14:22-33"],"20:A":["Is 56:1, 6-7","Rom 11:13-15, 29-32","Mt 15:21-28"],"21:A":["Is 22:19-23","Rom 11:33-36","Mt 16:13-20"],"22:A":["Jer 20:7-9","Rom 12:1-2","Mt 16:21-27"],"23:A":["Ez 33:7-9","Rom 13:8-10","Mt 18:15-20"],"24:A":["Sir 27:30—28:7","Rom 14:7-9","Mt 18:21-35"],"25:A":["Is 55:6-9","Phil 1:20c-24, 27a","Mt 20:1-16a"],"26:A":["Ez 18:25-28","Phil 2:1-11 or 2:1-5","Mt 21:28-32"],"27:A":["Is 5:1-7","Phil 4:6-9","Mt 21:33-43"],"28:A":["Is 25:6-10a","Phil 4:12-14, 19-20","Mt 22:1-14 or 22:1-10"],"29:A":["Is 45:1, 4-6","1 Thes 1:1-5b","Mt 22:15-21"],"30:A":["Ex 22:20-26","1 Thes 1:5c-10","Mt 22:34-40"],"32:A":["Wis 6:12-16","1 Thes 4:13-18 or 4:13-14","Mt 25:1-13"],"33:A":["Prv 31:10-13, 19-20, 30-31","1 Thes 5:1-6","Mt 25:14-30 or 25:14-15, 19-21"],"2:B":["1 Sm 3:3b-10, 19","1 Cor 6:13c-15a, 17-20","Jn 1:35-42"],"3:B":["Jon 3:1-5, 10","1 Cor 7:29-31","Mk 1:14-20"],"4:B":["Dt 18:15-20","1 Cor 7:32-35","Mk 1:21-28"],"5:B":["Jb 7:1-4, 6-7","1 Cor 9:16-19, 22-23","Mk 1:29-39"],"10:B":["Gn 3:9-15","2 Cor 4:13—5:1","Mk 3:20-35"],"11:B":["Ez 17:22-24","2 Cor 5:6-10","Mk 4:26-34"],"12:B":["Jb 38:1, 8-11","2 Cor 5:14-17","Mk 4:35-41"],"13:B":["Wis 1:13-15; 2:23-24","2 Cor 8:7, 9, 13-15","Mk 5:21-43 or 5:21-24, 35b-43"],"14:B":["Ez 2:2-5","2 Cor 12:7-10","Mk 6:1-6a"],"15:B":["Am 7:12-15","Eph 1:3-14 or 1:3-10","Mk 6:7-13"],"16:B":["Jer 23:1-6","Eph 2:13-18","Mk 6:30-34"],"17:B":["2 Kgs 4:42-44","Eph 4:1-6","Jn 6:1-15"],"18:B":["Ex 16:2-4, 12-15","Eph 4:17, 20-24","Jn 6:24-35"],"19:B":["1 Kgs 19:4-8","Eph 4:30—5:2","Jn 6:41-51"],"21:B":["Jos 24:1-2a, 15-17, 18b","Eph 5:21-32 or 5:2a, 25-32","Jn 6:60-69"],"22:B":["Dt 4:1-2, 6-8","Jas 1:17-18, 21b-22, 27","Mk 7:1-8, 14-15, 21-23"],"23:B":["Is 35:4-7a","Jas 2:1-5","Mk 7:31-37"],"24:B":["Is 50:4c-9a","Jas 2:14-18","Mk 8:27-35"],"25:B":["Wis 2:12, 17-20","Jas 3:16—4:3","Mk 9:30-37"],"26:B":["Nm 11:25-29","Jas 5:1-6","Mk 9:38-43, 45, 47-48"],"27:B":["Gn 2:18-24","Heb 2:9-11","Mk 10:2-16 or 10:2-12"],"28:B":["Wis 7:7-11","Heb 4:12-13","Mk 10:17-30 or 10:17-27"],"29:B":["Is 53:10-11","Heb 4:14-16","Mk 10:35-45 or 10:42-45"],"30:B":["Jer 31:7-9","Heb 5:1-6","Mk 10:46-52"],"31:B":["Dt 6:2-6","Heb 7:23-28","Mk 12:28b-34"],"32:B":["1 Kgs 17:10-16","Heb 9:24-28","Mk 12:38-44 or 12:41-44"],"33:B":["Dn 12:1-3","Heb 10:11-14, 18","Mk 13:24-32"],"2:C":["Is 62:1-5","1 Cor 12:4-11","Jn 2:1-11"],"3:C":["Neh 8:2-4a, 5-6, 8-10","1 Cor 12:12-30 or 12:12-14, 27","Lk 1:1-4; 4:14-21"],"4:C":["Jer 1:4-5, 17-19","1 Cor 12:31—13:13 or 13:4-13","Lk 4:21-30"],"5:C":["Is 6:1-2a, 3-8","1 Cor 15:1-11 or 15:3-8, 11","Lk 5:1-11"],"6:C":["Jer 17:5-8","1 Cor 15:12, 16-20","Lk 6:17, 20-26"],"7:C":["1 Sm 26:2, 7-9, 12-13, 22-23","1 Cor 15:45-49","Lk 6:27-38"],"8:C":["Sir 27:4-7","1 Cor 15:54-58","Lk 6:39-45"],"12:C":["Zec 12:10-11; 13:1","Gal 3:26-29","Lk 9:18-24"],"13:C":["1 Kgs 19:16b, 19-21","Gal 5:1, 13-18","Lk 9:51-62"],"14:C":["Is 66:10-14c","Gal 6:14-18","Lk 10:1-12, 17-20 or 10:1-9"],"15:C":["Dt 30:10-14","Col 1:15-20","Lk 10:25-37"],"16:C":["Gn 18:1-10a","Col 1:24-28","Lk 10:38-42"],"17:C":["Gn 18:20-32","Col 2:12-14","Lk 11:1-13"],"19:C":["Wis 18:6-9","Heb 11:1-2, 8-19 or 11:1-2, 8-12","Lk 12:32-48 or 12:35-40"],"20:C":["Jer 38:4-6, 8-10","Heb 12:1-4","Lk 12:49-53"],"21:C":["Is 66:18-21","Heb 12:5-7, 11-13","Lk 13:22-30"],"22:C":["Sir 3:17-18, 20, 28-29","Heb 12:18-19, 22-24a","Lk 14:1, 7-14"],"23:C":["Wis 9:13-18b","Phlm 9-10, 12-17","Lk 14:25-33"],"24:C":["Ex 32:7-11, 13-14","1 Tm 1:12-17","Lk 15:1-32 or 15:1-10"],"25:C":["Am 8:4-7","1 Tm 2:1-8","Lk 16:1-13 or 16:10-13"],"26:C":["Am 6:1a, 4-7","1 Tm 6:11-16","Lk 16:19-31"],"27:C":["Hb 1:2-3; 2:2-4","2 Tm 1:6-8, 13-14","Lk 17:5-10"],"28:C":["2 Kgs 5:14-17","2 Tm 2:8-13","Lk 17:11-19"],"29:C":["Ex 17:8-13","2 Tm 3:14—4:2","Lk 18:1-8"],"30:C":["Sir 35:12-14, 16-18","2 Tm 4:6-8, 16-18","Lk 18:9-14"],"31:C":["Wis 11:22—12:2","2 Thes 1:11—2:2","Lk 19:1-10"],"32:C":["2 Mc 7:1-2, 9-14","2 Thes 2:16—3:5","Lk 20:27-38 or 20:27, 34-38"],"33:C":["Mal 3:19-20a","2 Thes 3:7-12","Lk 21:5-19"],"7:A":["Lv 19:1-2, 17-18","1 Cor 3:16-23","Mt 5:38-48"],"8:A":["Is 49:14-15","1 Cor 4:1-5","Mt 6:24-34"],"9:A":["Dt 11:18, 26-28, 32","Rom 3:21-25, 28","Mt 7:21-27"],"10:A":["Hos 6:3-6","Rom 4:18-25","Mt 9:9-13"],"31:A":["Mal 1:14b—2:2b, 8-10","1 Thes 2:7b-9, 13","Mt 23:1-12"],"6:B":["Lv 13:1-2, 44-46","1 Cor 10:31—11:1","Mk 1:40-45"],"7:B":["Is 43:18-19, 21-22, 24b-25","2 Cor 1:18-22","Mk 2:1-12"],"8:B":["Hos 2:16b, 17b, 21-22","2 Cor 3:1b-6","Mk 2:18-22"],"9:B":["Dt 5:12-15","2 Cor 4:6-11","Mk 2:23—3:6 or 2:23-28"],"20:B":["Prv 9:1-6","Eph 5:15-20","Jn 6:51-58"],"9:C":["1 Kgs 8:41-43","Gal 1:1-2, 6-10","Lk 7:1-10"],"10:C":["1 Kgs 17:17-24","Gal 1:11-19","Lk 7:11-17"],"11:C":["2 Sm 12:7-10, 13","Gal 2:16, 19-21","Lk 7:36—8:3 or 7:36-50"],"18:C":["Eccl 1:2; 2:21-23","Col 3:1-5, 9-11","Lk 12:13-21"]},"otWk":{"1:1":["Heb 1:1-6","1 Sm 1:1-8","Mk 1:14-20"],"1:2":["Heb 2:5-12","1 Sm 1:9-20","Mk 1:21-28"],"1:3":["Heb 2:14-18","1 Sm 3:1-10, 19-20","Mk 1:29-39"],"1:4":["Heb 3:7-14","1 Sm 4:1-11","Mk 1:40-45"],"1:5":["Heb 4:1-5, 11","1 Sm 8:4-7, 10-22a","Mk 2:1-12"],"1:6":["Heb 4:12-16","1 Sm 9:1-4, 17-19; 10:1a","Mk 2:13-17"],"2:1":["Heb 5:1-10","1 Sm 15:16-23","Mk 2:18-22"],"2:2":["Heb 6:10-20","1 Sm 16:1-13","Mk 2:23-28"],"2:3":["Heb 7:1-3, 15-17","1 Sm 17:32-33, 37, 40-51","Mk 3:1-6"],"2:4":["Heb 7:25—8:6","1 Sm 18:6-9; 19:1-7","Mk 3:7-12"],"2:5":["Heb 8:6-13","1 Sm 24:3-21","Mk 3:13-19"],"2:6":["Heb 9:2-3, 11-14","2 Sm 1:1-4, 11-12, 19, 23-27","Mk 3:20-21"],"3:1":["Heb 9:15, 24-28","2 Sm 5:1-7, 10","Mk 3:22-30"],"3:2":["Heb 10:1-10","2 Sm 6:12b-15, 17-19","Mk 3:31-35"],"3:3":["Heb 10:11-18","2 Sm 7:4-17","Mk 4:1-20"],"3:4":["Heb 10:19-25","2 Sm 7:18-19, 24-29","Mk 4:21-25"],"3:5":["Heb 10:32-39","2 Sm 11:1-4a, 5-10a, 13-17","Mk 4:26-34"],"3:6":["Heb 11:1-2, 8-19","2 Sm 12:1-7a, 10-17","Mk 4:35-41"],"4:1":["Heb 11:32-40","2 Sm 15:13-14, 30; 16:5-13","Mk 5:1-20"],"4:2":["Heb 12:1-4","2 Sm 18:9-10, 14b, 24-25a, 30—19:3","Mk 5:21-43"],"4:3":["Heb 12:4-7, 11-15","2 Sm 24:2, 9-17","Mk 6:1-6"],"4:4":["Heb 12:18-19, 21-24","1 Kgs 2:1-4, 10-12","Mk 6:7-13"],"4:5":["Heb 13:1-8","Sir 47:2-11","Mk 6:14-29"],"4:6":["Heb 13:15-17, 20-21","1 Kgs 3:4-13","Mk 6:30-34"],"5:1":["Gn 1:1-19","1 Kgs 8:1-7, 9-13","Mk 6:53-56"],"5:2":["Gn 1:20—2:4a","1 Kgs 8:22-23, 27-30","Mk 7:1-13"],"5:3":["Gn 2:4b-9, 15-17","1 Kgs 10:1-10","Mk 7:14-23"],"5:4":["Gn 2:18-25","1 Kgs 11:4-13","Mk 7:24-30"],"5:5":["Gn 3:1-8","1 Kgs 11:29-32; 12:19","Mk 7:31-37"],"5:6":["Gn 3:9-24","1 Kgs 12:26-32; 13:33-34","Mk 8:1-10"],"6:1":["Gn 4:1-15, 25","Jas 1:1-11","Mk 8:11-13"],"6:2":["Gn 6:5-8; 7:1-5, 10","Jas 1:12-18","Mk 8:14-21"],"6:3":["Gn 8:6-13, 20-22","Jas 1:19-27","Mk 8:22-26"],"6:4":["Gn 9:1-13","Jas 2:1-9","Mk 8:27-33"],"6:5":["Gn 11:1-9","Jas 2:14-24, 26","Mk 8:34—9:1"],"6:6":["Heb 11:1-7","Jas 3:1-10","Mk 9:2-13"],"7:1":["Sir 1:1-10","Jas 3:13-18","Mk 9:14-29"],"7:2":["Sir 2:1-11","Jas 4:1-10","Mk 9:30-37"],"7:3":["Sir 4:11-19","Jas 4:13-17","Mk 9:38-40"],"7:4":["Sir 5:1-8","Jas 5:1-6","Mk 9:41-50"],"7:5":["Sir 6:5-17","Jas 5:9-12","Mk 10:1-12"],"7:6":["Sir 17:1-15","Jas 5:13-20","Mk 10:13-16"],"8:1":["Sir 17:20-24","1 Pt 1:3-9","Mk 10:17-27"],"8:2":["Sir 35:1-12","1 Pt 1:10-16","Mk 10:28-31"],"8:3":["Sir 36:1, 4-5a, 10-17","1 Pt 1:18-25","Mk 10:32-45"],"8:4":["Sir 42:15-25","1 Pt 2:2-5, 9-12","Mk 10:46-52"],"8:5":["Sir 44:1, 9-13","1 Pt 4:7-13","Mk 11:11-26"],"8:6":["Sir 51:12cd-20","Jude 17, 20b-25","Mk 11:27-33"],"9:1":["Tb 1:3; 2:1a-8","2 Pt 1:2-7","Mk 12:1-12"],"9:2":["Tb 2:9-14","2 Pt 3:12-15a, 17-18","Mk 12:13-17"],"9:3":["Tb 3:1-11a, 16-17a","2 Tm 1:1-3, 6-12","Mk 12:18-27"],"9:4":["Tb 6:10-11; 7:1bcde, 9-17; 8:4-9a","2 Tm 2:8-15","Mk 12:28-34"],"9:5":["Tb 11:5-17","2 Tm 3:10-17","Mk 12:35-37"],"9:6":["Tb 12:1, 5-15, 20","2 Tm 4:1-8","Mk 12:38-44"],"10:1":["2 Cor 1:1-7","1 Kgs 17:1-6","Mt 5:1-12"],"10:2":["2 Cor 1:18-22","1 Kgs 17:7-16","Mt 5:13-16"],"10:3":["2 Cor 3:4-11","1 Kgs 18:20-39","Mt 5:17-19"],"10:4":["2 Cor 3:15—4:1, 3-6","1 Kgs 18:41-46","Mt 5:20-26"],"10:5":["2 Cor 4:7-15","1 Kgs 19:9a, 11-16","Mt 5:27-32"],"10:6":["2 Cor 5:14-21","1 Kgs 19:19-21","Mt 5:33-37"],"11:1":["2 Cor 6:1-10","1 Kgs 21:1-16","Mt 5:38-42"],"11:2":["2 Cor 8:1-9","1 Kgs 21:17-29","Mt 5:43-48"],"11:3":["2 Cor 9:6-11","2 Kgs 2:1, 6-14","Mt 6:1-6, 16-18"],"11:4":["2 Cor 11:1-11","Sir 48:1-14","Mt 6:7-15"],"11:5":["2 Cor 11:18, 21-30","2 Kgs 11:1-4, 9-18, 20","Mt 6:19-23"],"11:6":["2 Cor 12:1-10","2 Chr 24:17-25","Mt 6:24-34"],"12:1":["Gn 12:1-9","2 Kgs 17:5-8, 13-15a, 18","Mt 7:1-5"],"12:2":["Gn 13:2, 5-18","2 Kgs 19:9b-11, 14-21, 31-35a, 36","Mt 7:6, 12-14"],"12:3":["Gn 15:1-12, 17-18","2 Kgs 22:8-13; 23:1-3","Mt 7:15-20"],"12:4":["Gn 16:1-12, 15-16 or 16:6b-12, 15-16","2 Kgs 24:8-17","Mt 7:21-29"],"12:5":["Gn 17:1, 9-10, 15-22","2 Kgs 25:1-12","Mt 8:1-4"],"12:6":["Gn 18:1-15","Lam 2:2, 10-14, 18-19","Mt 8:5-17"],"13:1":["Gn 18:16-33","Am 2:6-10, 13-16","Mt 8:18-22"],"13:2":["Gn 19:15-29","Am 3:1-8; 4:11-12","Mt 8:23-27"],"13:3":["Gn 21:5, 8-20a","Am 5:14-15, 21-24","Mt 8:28-34"],"13:4":["Gn 22:1b-19","Am 7:10-17","Mt 9:1-8"],"13:5":["Gn 23:1-4, 19; 24:1-8, 62-67","Am 8:4-6, 9-12","Mt 9:9-13"],"13:6":["Gn 27:1-5, 15-29","Am 9:11-15","Mt 9:14-17"],"14:1":["Gn 28:10-22a","Hos 2:16, 17c-18, 21-22","Mt 9:18-26"],"14:2":["Gn 32:23-33","Hos 8:4-7, 11-13","Mt 9:32-38"],"14:3":["Gn 41:55-57; 42:5-7a, 17-24a","Hos 10:1-3, 7-8, 12","Mt 10:1-7"],"14:4":["Gn 44:18-21, 23b-29; 45:1-5","Hos 11:1-4, 8e-9","Mt 10:7-15"],"14:5":["Gn 46:1-7, 28-30","Hos 14:2-10","Mt 10:16-23"],"14:6":["Gn 49:29-32; 50:15-26a","Is 6:1-8","Mt 10:24-33"],"15:1":["Ex 1:8-14, 22","Is 1:10-17","Mt 10:34—11:1"],"15:2":["Ex 2:1-15a","Is 7:1-9","Mt 11:20-24"],"15:3":["Ex 3:1-6, 9-12","Is 10:5-7, 13b-16","Mt 11:25-27"],"15:4":["Ex 3:13-20","Is 26:7-9, 12, 16-19","Mt 11:28-30"],"15:5":["Ex 11:10—12:14","Is 38:1-6, 21-22, 7-8","Mt 12:1-8"],"15:6":["Ex 12:37-42","Mi 2:1-5","Mt 12:14-21"],"16:1":["Ex 14:5-18","Mi 6:1-4, 6-8","Mt 12:38-42"],"16:2":["Ex 14:21—15:1","Mi 7:14-15, 18-20","Mt 12:46-50"],"16:3":["Ex 16:1-5, 9-15","Jer 1:1, 4-10","Mt 13:1-9"],"16:4":["Ex 19:1-2, 9-11, 16-20b","Jer 2:1-3, 7-8, 12-13","Mt 13:10-17"],"16:5":["Ex 20:1-17","Jer 3:14-17","Mt 13:18-23"],"16:6":["Ex 24:3-8","Jer 7:1-11","Mt 13:24-30"],"17:1":["Ex 32:15-24, 30-34","Jer 13:1-11","Mt 13:31-35"],"17:2":["Ex 33:7-11; 34:5b-9, 28","Jer 14:17-22","Mt 13:36-43"],"17:3":["Ex 34:29-35","Jer 15:10, 16-21","Mt 13:44-46"],"17:4":["Ex 40:16-21, 34-38","Jer 18:1-6","Mt 13:47-53"],"17:5":["Lv 23:1, 4-11, 15-16, 27, 34b-37","Jer 26:1-9","Mt 13:54-58"],"17:6":["Lv 25:1, 8-17","Jer 26:11-16, 24","Mt 14:1-12"],"18:1":["Nm 11:4b-15","Jer 28:1-17","Mt 14:13-21"],"18:2":["Nm 12:1-13","Jer 30:1-2, 12-15, 18-22","Mt 14:22-36 or Mt 15:1-2, 10-14"],"18:3":["Nm 13:1-2, 25—14:1, 26-29a, 34-35","Jer 31:1-7","Mt 15:21-28"],"18:4":["Nm 20:1-13","Jer 31:31-34","Mt 16:13-23"],"18:5":["Dt 4:32-40","Na 2:1, 3; 3:1-3, 6-7","Mt 16:24-28"],"18:6":["Dt 6:4-13","Hb 1:12—2:4","Mt 17:14-20"],"19:1":["Dt 10:12-22","Ez 1:2-5, 24-28c","Mt 17:22-27"],"19:2":["Dt 31:1-8","Ez 2:8—3:4","Mt 18:1-5, 10, 12-14"],"19:3":["Dt 34:1-12","Ez 9:1-7; 10:18-22","Mt 18:15-20"],"19:4":["Jos 3:7-10a, 11, 13-17","Ez 12:1-12","Mt 18:21—19:1"],"19:5":["Jos 24:1-13","Ez 16:1-15, 60, 63 or 16:59-63","Mt 19:3-12"],"19:6":["Jos 24:14-29","Ez 18:1-10, 13b, 30-32","Mt 19:13-15"],"20:1":["Jgs 2:11-19","Ez 24:15-23","Mt 19:16-22"],"20:2":["Jgs 6:11-24a","Ez 28:1-10","Mt 19:23-30"],"20:3":["Jgs 9:6-15","Ez 34:1-11","Mt 20:1-16"],"20:4":["Jgs 11:29-39a","Ez 36:23-28","Mt 22:1-14"],"20:5":["Ru 1:1, 3-6, 14b-16, 22","Ez 37:1-14","Mt 22:34-40"],"20:6":["Ru 2:1-3, 8-11; 4:13-17","Ez 43:1-7ab","Mt 23:1-12"],"21:1":["1 Thes 1:1-5, 8b-10","2 Thes 1:1-5, 11-12","Mt 23:13-22"],"21:2":["1 Thes 2:1-8","2 Thes 2:1-3a, 14-17","Mt 23:23-26"],"21:3":["1 Thes 2:9-13","2 Thes 3:6-10, 16-18","Mt 23:27-32"],"21:4":["1 Thes 3:7-13","1 Cor 1:1-9","Mt 24:42-51"],"21:5":["1 Thes 4:1-8","1 Cor 1:17-25","Mt 25:1-13"],"21:6":["1 Thes 4:9-11","1 Cor 1:26-31","Mt 25:14-30"],"22:1":["1 Thes 4:13-18","1 Cor 2:1-5","Lk 4:16-30"],"22:2":["1 Thes 5:1-6, 9-11","1 Cor 2:10b-16","Lk 4:31-37"],"22:3":["Col 1:1-8","1 Cor 3:1-9","Lk 4:38-44"],"22:4":["Col 1:9-14","1 Cor 3:18-23","Lk 5:1-11"],"22:5":["Col 1:15-20","1 Cor 4:1-5","Lk 5:33-39"],"22:6":["Col 1:21-23","1 Cor 4:6b-15","Lk 6:1-5"],"23:1":["Col 1:24—2:3","1 Cor 5:1-8","Lk 6:6-11"],"23:2":["Col 2:6-15","1 Cor 6:1-11","Lk 6:12-19"],"23:3":["Col 3:1-11","1 Cor 7:25-31","Lk 6:20-26"],"23:4":["Col 3:12-17","1 Cor 8:1b-7, 11-13","Lk 6:27-38"],"23:5":["1 Tm 1:1-2, 12-14","1 Cor 9:16-19, 22b-27","Lk 6:39-42"],"23:6":["1 Tm 1:15-17","1 Cor 10:14-22","Lk 6:43-49"],"24:1":["1 Tm 2:1-8","1 Cor 11:17-26, 33","Lk 7:1-10"],"24:2":["1 Tm 3:1-13","1 Cor 12:12-14, 27-31a","Lk 7:11-17"],"24:3":["1 Tm 3:14-16","1 Cor 12:31—13:13","Lk 7:31-35"],"24:4":["1 Tm 4:12-16","1 Cor 15:1-11","Lk 7:36-50"],"24:5":["1 Tm 6:2c-12","1 Cor 15:12-20","Lk 8:1-3"],"24:6":["1 Tm 6:13-16","1 Cor 15:35-37, 42-49","Lk 8:4-15"],"25:1":["Ezr 1:1-6","Prv 3:27-34","Lk 8:16-18"],"25:2":["Ezr 6:7-8, 12b, 14-20","Prv 21:1-6, 10-13","Lk 8:19-21"],"25:3":["Ezr 9:5-9","Prv 30:5-9","Lk 9:1-6"],"25:4":["Hg 1:1-8","Eccl 1:2-11","Lk 9:7-9"],"25:5":["Hg 2:1-9","Eccl 3:1-11","Lk 9:18-22"],"25:6":["Zec 2:5-9, 14-15a","Eccl 11:9—12:8","Lk 9:43b-45"],"26:1":["Zec 8:1-8","Jb 1:6-22","Lk 9:46-50"],"26:2":["Zec 8:20-23","Jb 3:1-3, 11-17, 20-23","Lk 9:51-56"],"26:3":["Neh 2:1-8","Jb 9:1-12, 14-16","Lk 9:57-62"],"26:4":["Neh 8:1-4a, 5-6, 7b-12","Jb 19:21-27","Lk 10:1-12"],"26:5":["Bar 1:15-22","Jb 38:1, 12-21; 40:3-5","Lk 10:13-16"],"26:6":["Bar 4:5-12, 27-29","Jb 42:1-3, 5-6, 12-17","Lk 10:17-24"],"27:1":["Jon 1:1—2:2, 11","Gal 1:6-12","Lk 10:25-37"],"27:2":["Jon 3:1-10","Gal 1:13-24","Lk 10:38-42"],"27:3":["Jon 4:1-11","Gal 2:1-2, 7-14","Lk 11:1-4"],"27:4":["Mal 3:13-20b","Gal 3:1-5","Lk 11:5-13"],"27:5":["Jl 1:13-15; 2:1-2","Gal 3:7-14","Lk 11:15-26"],"27:6":["Jl 4:12-21","Gal 3:22-29","Lk 11:27-28"],"28:1":["Rom 1:1-7","Gal 4:22-24, 26-27, 31—5:1","Lk 11:29-32"],"28:2":["Rom 1:16-25","Gal 5:1-6","Lk 11:37-41"],"28:3":["Rom 2:1-11","Gal 5:18-25","Lk 11:42-46"],"28:4":["Rom 3:21-30","Eph 1:1-10","Lk 11:47-54"],"28:5":["Rom 4:1-8","Eph 1:11-14","Lk 12:1-7"],"28:6":["Rom 4:13, 16-18","Eph 1:15-23","Lk 12:8-12"],"29:1":["Rom 4:20-25","Eph 2:1-10","Lk 12:13-21"],"29:2":["Rom 5:12, 15b, 17-19, 20b-21","Eph 2:12-22","Lk 12:35-38"],"29:3":["Rom 6:12-18","Eph 3:2-12","Lk 12:39-48"],"29:4":["Rom 6:19-23","Eph 3:14-21","Lk 12:49-53"],"29:5":["Rom 7:18-25a","Eph 4:1-6","Lk 12:54-59"],"29:6":["Rom 8:1-11","Eph 4:7-16","Lk 13:1-9"],"30:1":["Rom 8:12-17","Eph 4:32—5:8","Lk 13:10-17"],"30:2":["Rom 8:18-25","Eph 5:21-33","Lk 13:18-21"],"30:3":["Rom 8:26-30","Eph 6:1-9","Lk 13:22-30"],"30:4":["Rom 8:31b-39","Eph 6:10-20","Lk 13:31-35"],"30:5":["Rom 9:1-5","Phil 1:1-11","Lk 14:1-6"],"30:6":["Rom 11:1-2a, 11-12, 25-29","Phil 1:18b-26","Lk 14:1, 7-11"],"31:1":["Rom 11:29-36","Phil 2:1-4","Lk 14:12-14"],"31:2":["Rom 12:5-16ab","Phil 2:5-11","Lk 14:15-24"],"31:3":["Rom 13:8-10","Phil 2:12-18","Lk 14:25-33"],"31:4":["Rom 14:7-12","Phil 3:3-8a","Lk 15:1-10"],"31:5":["Rom 15:14-21","Phil 3:17—4:1","Lk 16:1-8"],"31:6":["Rom 16:3-9, 16, 22-27","Phil 4:10-19","Lk 16:9-15"],"32:1":["Wis 1:1-7","Ti 1:1-9","Lk 17:1-6"],"32:2":["Wis 2:23—3:9","Ti 2:1-8, 11-14","Lk 17:7-10"],"32:3":["Wis 6:1-11","Ti 3:1-7","Lk 17:11-19"],"32:4":["Wis 7:22b—8:1","Phlm 7-20","Lk 17:20-25"],"32:5":["Wis 13:1-9","2 Jn 4-9","Lk 17:26-37"],"32:6":["Wis 18:14-16; 19:6-9","3 Jn 5-8","Lk 18:1-8"],"33:1":["1 Mc 1:10-15, 41-43, 54-57, 62-63","Rv 1:1-4; 2:1-5","Lk 18:35-43"],"33:2":["2 Mc 6:18-31","Rv 3:1-6, 14-22","Lk 19:1-10"],"33:3":["2 Mc 7:1, 20-31","Rv 4:1-11","Lk 19:11-28"],"33:4":["1 Mc 2:15-29","Rv 5:1-10","Lk 19:41-44"],"33:5":["1 Mc 4:36-37, 52-59","Rv 10:8-11","Lk 19:45-48"],"33:6":["1 Mc 6:1-13","Rv 11:4-12","Lk 20:27-40"],"34:1":["Dn 1:1-6, 8-20","Rv 14:1-3, 4b-5","Lk 21:1-4"],"34:2":["Dn 2:31-45","Rv 14:14-19","Lk 21:5-11"],"34:3":["Dn 5:1-6, 13-14, 16-17, 23-28","Rv 15:1-4","Lk 21:12-19"],"34:4":["Dn 6:12-28","Rv 18:1-2, 21-23; 19:1-3, 9a","Lk 21:20-28"],"34:5":["Dn 7:2-14","Rv 20:1-4, 11—21:2","Lk 21:29-33"],"34:6":["Dn 7:15-27","Rv 22:1-7","Lk 21:34-36"]},"movable":{"holy-family":{"A":["Sir 3:2-6, 12-14","Col 3:12-21 or 3:12-17","Mt 2:13-15, 19-23"],"B":["Sir 3:2-6, 12-14","Col 3:12-21 or 3:12-17","Lk 2:22-40 or 2:22, 39-40"],"C":["Sir 3:2-6, 12-14","Col 3:12-21 or 3:12-17","Lk 2:41-52"]},"epiphany":["Is 60:1-6","Eph 3:2-3a, 5-6","Mt 2:1-12"],"baptism":{"A":["Is 42:1-4, 6-7","Acts 10:34-38","Mt 3:13-17"],"B":["Is 42:1-4, 6-7","Acts 10:34-38","Mk 1:7-11"],"C":["Is 42:1-4, 6-7","Acts 10:34-38","Lk 3:15-16, 21-22"]},"palm-sunday":{"A":{"proc":"Mt 21:1-11","r":["Is 50:4-7","Phil 2:6-11","Mt 26:14—27:66 or 27:11-54"]},"B":{"proc":"Mk 11:1-10 or Jn 12:12-16","r":["Is 50:4-7","Phil 2:6-11","Mk 14:1—15:47 or 15:1-39"]},"C":{"proc":"Lk 19:28-40","r":["Is 50:4-7","Phil 2:6-11","Lk 22:14—23:56 or 23:1-49"]}},"ascension":{"A":["Acts 1:1-11","Eph 1:17-23","Mt 28:16-20"],"B":["Acts 1:1-11","Eph 1:17-23 or Eph 4:1-13 or 4:1-7, 11-13","Mk 16:15-20"],"C":["Acts 1:1-11","Eph 1:17-23 or Heb 9:24-28; 10:19-23","Lk 24:46-53"]},"trinity":{"A":["Ex 34:4b-6, 8-9","2 Cor 13:11-13","Jn 3:16-18"],"B":["Dt 4:32-34, 39-40","Rom 8:14-17","Mt 28:16-20"],"C":["Prv 8:22-31","Rom 5:1-5","Jn 16:12-15"]},"corpus-christi":{"A":["Dt 8:2-3, 14b-16a","1 Cor 10:16-17","Jn 6:51-58"],"B":["Ex 24:3-8","Heb 9:11-15","Mk 14:12-16, 22-26"],"C":["Gn 14:18-20","1 Cor 11:23-26","Lk 9:11b-17"]},"sacred-heart":{"A":["Dt 7:6-11","1 Jn 4:7-16","Mt 11:25-30"],"B":["Hos 11:1, 3-4, 8c-9","Eph 3:8-12, 14-19","Jn 19:31-37"],"C":["Ez 34:11-16","Rom 5:5b-11","Lk 15:3-7"]},"christ-the-king":{"A":["Ez 34:11-12, 15-17","1 Cor 15:20-26, 28","Mt 25:31-46"],"B":["Dn 7:13-14","Rv 1:5-8","Jn 18:33b-37"],"C":["2 Sm 5:1-3","Col 1:12-20","Lk 23:35-43"]},"holy-family_alt":{"B":["Gn 15:1-6; 21:1-3","Heb 11:8, 11-12, 17-19","Lk 2:22-40 or 2:22, 39-40"],"C":["1 Sm 1:20-22, 24-28","1 Jn 3:1-2, 21-24","Lk 2:41-52"]},"baptism_alt":{"B":["Is 55:1-11","1 Jn 5:1-9","Mk 1:7-11"],"C":["Is 40:1-5, 9-11","Ti 2:11-14; 3:4-7","Lk 3:15-16, 21-22"]},"holy-thursday":{"masses":[{"id":"supper","label":"Lord's Supper","r":["Ex 12:1-8, 11-14","1 Cor 11:23-26","Jn 13:1-15"]},{"id":"chrism","label":"Chrism Mass","r":["Is 61:1-3a, 6a, 8b-9","Rv 1:5-8","Lk 4:16-21"]}]},"good-friday":["Is 52:13—53:12","Heb 4:14-16; 5:7-9","Jn 18:1—19:42"],"easter-vigil":{"A":{"ot":["Gn 1:1—2:2 or 1:1, 26-31a","Gn 22:1-18 or 22:1-2, 9a, 10-13, 15-18","Ex 14:15—15:1","Is 54:5-14","Is 55:1-11","Bar 3:9-15, 32—4:4","Ez 36:16-17a, 18-28"],"ep":"Rom 6:3-11","g":"Mt 28:1-10"},"B":{"ot":["Gn 1:1—2:2 or 1:1, 26-31a","Gn 22:1-18 or 22:1-2, 9a, 10-13, 15-18","Ex 14:15—15:1","Is 54:5-14","Is 55:1-11","Bar 3:9-15, 32—4:4","Ez 36:16-17a, 18-28"],"ep":"Rom 6:3-11","g":"Mk 16:1-7"},"C":{"ot":["Gn 1:1—2:2 or 1:1, 26-31a","Gn 22:1-18 or 22:1-2, 9a, 10-13, 15-18","Ex 14:15—15:1","Is 54:5-14","Is 55:1-11","Bar 3:9-15, 32—4:4","Ez 36:16-17a, 18-28"],"ep":"Rom 6:3-11","g":"Lk 24:1-12"}},"easter-sunday":{"A":{"r":["Acts 10:34a, 37-43","Col 3:1-4 or 1 Cor 5:6b-8","Jn 20:1-9"],"note":"The Gospel of the Easter Vigil (Mt 28:1-10) may also be read; at an afternoon or evening Mass, Lk 24:13-35 may be read."},"B":{"r":["Acts 10:34a, 37-43","Col 3:1-4 or 1 Cor 5:6b-8","Jn 20:1-9"],"note":"The Gospel of the Easter Vigil (Mk 16:1-7) may also be read; at an afternoon or evening Mass, Lk 24:13-35 may be read."},"C":{"r":["Acts 10:34a, 37-43","Col 3:1-4 or 1 Cor 5:6b-8","Jn 20:1-9"],"note":"The Gospel of the Easter Vigil (Lk 24:1-12) may also be read; at an afternoon or evening Mass, Lk 24:13-35 may be read."}},"pentecost":{"masses":[{"id":"day","label":"Day","r":["Acts 2:1-11","1 Cor 12:3b-7, 12-13","Jn 20:19-23"]},{"id":"vigil","label":"Vigil","r":["Gn 11:1-9 or Ex 19:3-8a, 16-20b or Ez 37:1-14 or Jl 3:1-5","Rom 8:22-27","Jn 7:37-39"]}]}},"fixed":{"12-12":["Zec 2:14-17 or Rv 11:19a; 12:1-6a, 10ab","Lk 1:26-38 or Lk 1:39-47"],"12-26":["Acts 6:8-10; 7:54-59","Mt 10:17-22"],"12-27":["1 Jn 1:1-4","Jn 20:1a, 2-8"],"02-02":["Mal 3:1-4","Heb 2:14-18","Lk 2:22-40 or 2:22-32"],"04-25":["1 Pt 5:5b-14","Mk 16:15-20"],"05-14":["Acts 1:15-17, 20-26","Jn 15:9-17"],"07-03":["Eph 2:19-22","Jn 20:24-29"],"07-22":["Sg 3:1-4b or 2 Cor 5:14-17","Jn 20:1-2, 11-18"],"07-25":["2 Cor 4:7-15","Mt 20:20-28"],"08-10":["2 Cor 9:6-10","Jn 12:24-26"],"08-24":["Rv 21:9b-14","Jn 1:45-51"],"09-08":["Mi 5:1-4a or Rom 8:28-30","Mt 1:1-16, 18-23 or 1:18-23"],"09-14":["Nm 21:4b-9","Phil 2:6-11","Jn 3:13-17"],"09-21":["Eph 4:1-7, 11-13","Mt 9:9-13"],"09-29":["Dn 7:9-10, 13-14 or Rv 12:7-12ab","Jn 1:47-51"],"10-28":["Eph 2:19-22","Lk 6:12-16"],"11-01":["Rv 7:2-4, 9-14","1 Jn 3:1-3","Mt 5:1-12a"],"11-09":["Ez 47:1-2, 8-9, 12","1 Cor 3:9c-11, 16-17","Jn 2:13-22"],"11-30":["Rom 10:9-18","Mt 4:18-22"],"12-28":["1 Jn 1:5—2:2","Mt 2:13-18"],"01-25":["Acts 22:3-16 or Acts 9:1-22","Mk 16:15-18"],"02-22":["1 Pt 5:1-4","Mt 16:13-19"],"05-03":["1 Cor 15:1-8","Jn 14:6-14"],"05-31":["Zep 3:14-18a or Rom 12:9-16","Lk 1:39-56"],"10-18":["2 Tm 4:10-17b","Lk 10:1-9"]},"special":{"01-01":["Nm 6:22-27","Gal 4:4-7","Lk 2:16-21"],"st-joseph":["2 Sm 7:4-5a, 12-14a, 16","Rom 4:13, 16-18, 22","Mt 1:16, 18-21, 24a or Lk 2:41-51a"],"annunciation":["Is 7:10-14; 8:10","Heb 10:4-10","Lk 1:26-38"],"immaculate-conception":["Gn 3:9-15, 20","Eph 1:3-6, 11-12","Lk 1:26-38"],"mother-of-church":["Gn 3:9-15, 20 or Acts 1:12-14","Jn 19:25-34"],"08-06":{"A":["Dn 7:9-10, 13-14","2 Pt 1:16-19","Mt 17:1-9"],"B":["Dn 7:9-10, 13-14","2 Pt 1:16-19","Mk 9:2-10"],"C":["Dn 7:9-10, 13-14","2 Pt 1:16-19","Lk 9:28b-36"]},"06-24":{"masses":[{"id":"day","label":"Day","r":["Is 49:1-6","Acts 13:22-26","Lk 1:57-66, 80"]},{"id":"vigil","label":"Vigil","r":["Jer 1:4-10","1 Pt 1:8-12","Lk 1:5-17"]}]},"06-29":{"masses":[{"id":"day","label":"Day","r":["Acts 12:1-11","2 Tm 4:6-8, 17-18","Mt 16:13-19"]},{"id":"vigil","label":"Vigil","r":["Acts 3:1-10","Gal 1:11-20","Jn 21:15-19"]}]},"08-15":{"masses":[{"id":"day","label":"Day","r":["Rv 11:19a; 12:1-6a, 10ab","1 Cor 15:20-27","Lk 1:39-56"]},{"id":"vigil","label":"Vigil","r":["1 Chr 15:3-4, 15-16; 16:1-2","1 Cor 15:54b-57","Lk 11:27-28"]}]},"11-02":{"note":"Any readings from Lectionary no. 668 or from the Masses for the Dead (nos. 1011–1016). Common selections include Wis 3:1-9, Rom 5:5-11 (or 6:3-9), and Jn 6:37-40.","r":["Wis 3:1-9","Rom 5:5-11","Jn 6:37-40"]},"12-25":{"masses":[{"id":"day","label":"Day","r":["Is 52:7-10","Heb 1:1-6","Jn 1:1-18 or 1:1-5, 9-14"]},{"id":"dawn","label":"Dawn","r":["Is 62:11-12","Ti 3:4-7","Lk 2:15-20"]},{"id":"night","label":"Night","r":["Is 9:1-6","Ti 2:11-14","Lk 2:1-14"]},{"id":"vigil","label":"Vigil","r":["Is 62:1-5","Acts 13:16-17, 22-25","Mt 1:1-25 or 1:18-25"]}]}},"properMem":{"01-26":{"r1":"2 Tm 1:1-8 or Ti 1:1-5"},"06-11":{"r1":"Acts 11:21b-26; 13:1-3"},"07-29":{"g":"Jn 11:19-27 or Lk 10:38-42"},"08-29":{"g":"Mk 6:17-29"},"09-15":{"g":"Jn 19:25-27 or Lk 2:33-35"},"10-02":{"g":"Mt 18:1-5, 10"}},"optNotes":{"05-01":"For St. Joseph the Worker (Optional): Gn 1:26—2:3 or Col 3:14-15, 17, 23-24 / Mt 13:54-58.","11-18":"For the Dedication of the Basilicas of Sts. Peter and Paul (Optional): Acts 28:11-16, 30-31 / Mt 14:22-33.","07-04":"For Independence Day (Optional): readings from the Mass “For the Country or a City” or “For Peace and Justice.”","day-of-prayer-unborn":"For the Day of Prayer for the Legal Protection of Unborn Children: readings from the Mass “For Giving Thanks to God for the Gift of Human Life” or “For Peace and Justice.”","thanksgiving-day":"For Thanksgiving Day (Optional): readings from the Mass “In Thanksgiving to God.”","12-12":"Readings from the Common of the Blessed Virgin Mary may also be used."}};
+
         (function initLiturgicalCalendar() {
             const MONTH_NAMES = [
                 "January", "February", "March", "April", "May", "June",
@@ -4794,13 +4973,16 @@
                     }
                 });
 
-                // 4) Sunday / Holy Week / Easter Octave precedence note for non-Solemnity, non-Feast-of-the-Lord entries
+                // 4) Sunday / Holy Week / Easter Octave / Solemnity precedence note for non-Solemnity, non-Feast-of-the-Lord entries
+                const solemnityKeys = new Set([...properOfTime, ...fixedAndMovable].filter(e => e.rank === "solemnity").map(e => e.key));
                 fixedAndMovable.forEach(e => {
                     if (e.rank === "solemnity" || e.feastOfLord) return;
                     if (e.date >= anchors.palmSunday && e.date <= anchors.octaveEnd) {
                         e.conflictNote = e.conflictNote || "Superseded by Holy Week / Octave of Easter";
                     } else if (e.date.getDay() === 0) {
                         e.conflictNote = e.conflictNote || "Superseded by Sunday liturgy";
+                    } else if (solemnityKeys.has(e.key)) {
+                        e.conflictNote = e.conflictNote || "Superseded by coinciding Solemnity";
                     }
                 });
 
@@ -5138,7 +5320,13 @@
                     `).join("");
                 }
 
-                html += `<div class="lc-divider"></div><p class="text-[11px] text-theme-secondary tracking-wide">${escapeHtml(info.cycle)}</p>`;
+                html += `
+                    <div class="lc-divider"></div>
+                    <div class="lc-detail-foot">
+                        <p class="text-[11px] text-theme-secondary tracking-wide">${escapeHtml(info.cycle)}</p>
+                        <button type="button" class="lc-text-btn" id="lc-jump-readings">Daily Readings</button>
+                    </div>
+                `;
                 document.getElementById("lc-detail").innerHTML = html;
             }
 
@@ -5245,8 +5433,440 @@
                 `Based on the General Roman Calendar and the Proper Calendar for the Dioceses of the United States of America. ` +
                 `<a href="${escapeHtml(liturgicalCalendarConfig.sourceUrl)}" target="_blank" rel="noopener noreferrer">USCCB</a>`;
 
+            // ---------- Perpetual USCCB Daily Readings Engine & Unified Readings UI ----------
+            const USCCB_BOOK_SLUGS = {
+                "Gn":"genesis","Ex":"exodus","Lv":"leviticus","Nm":"numbers","Dt":"deuteronomy",
+                "Jos":"joshua","Jgs":"judges","Ru":"ruth","1 Sm":"1samuel","2 Sm":"2samuel",
+                "1 Kgs":"1kings","2 Kgs":"2kings","1 Chr":"1chronicles","2 Chr":"2chronicles",
+                "Ezr":"ezra","Neh":"nehemiah","Tb":"tobit","Jdt":"judith","Est":"esther",
+                "1 Mc":"1maccabees","2 Mc":"2maccabees","Jb":"job","Ps":"psalms","Prv":"proverbs",
+                "Eccl":"ecclesiastes","Sg":"songs","Wis":"wisdom","Sir":"sirach","Is":"isaiah",
+                "Jer":"jeremiah","Lam":"lamentations","Bar":"baruch","Ez":"ezekiel","Dn":"daniel",
+                "Hos":"hosea","Jl":"joel","Am":"amos","Ob":"obadiah","Jon":"jonah","Mi":"micah",
+                "Na":"nahum","Hb":"habakkuk","Zep":"zephaniah","Hg":"haggai","Zec":"zechariah","Mal":"malachi",
+                "Mt":"matthew","Mk":"mark","Lk":"luke","Jn":"john","Acts":"acts","Rom":"romans",
+                "1 Cor":"1corinthians","2 Cor":"2corinthians","Gal":"galatians","Eph":"ephesians",
+                "Phil":"philippians","Col":"colossians","1 Thes":"1thessalonians","2 Thes":"2thessalonians",
+                "1 Tm":"1timothy","2 Tm":"2timothy","Ti":"titus","Phlm":"philemon","Heb":"hebrews",
+                "Jas":"james","1 Pt":"1peter","2 Pt":"2peter","1 Jn":"1john","2 Jn":"2john",
+                "3 Jn":"3john","Jude":"jude","Rv":"revelation"
+            };
+            const SINGLE_CHAPTER_BOOKS = new Set(["Ob", "Phlm", "2 Jn", "3 Jn", "Jude"]);
+            const BOOK_KEYS_RE = Object.keys(USCCB_BOOK_SLUGS)
+                .sort((a, b) => b.length - a.length)
+                .map(k => k.replace(/\s+/g, "\\s+"))
+                .join("|");
+            const BOOK_MATCH_RE = new RegExp(`^(${BOOK_KEYS_RE})\\s+(.+)$`);
+
+            function getUsccbDailyUrl(date) {
+                const mm = String(date.getMonth() + 1).padStart(2, "0");
+                const dd = String(date.getDate()).padStart(2, "0");
+                const yy = String(date.getFullYear()).slice(-2);
+                return `https://bible.usccb.org/bible/readings/${mm}${dd}${yy}.cfm`;
+            }
+
+            function getBookChapterUrl(book, ref) {
+                const slug = USCCB_BOOK_SLUGS[book];
+                if (!slug) return null;
+                if (SINGLE_CHAPTER_BOOKS.has(book)) return `https://bible.usccb.org/bible/${slug}/1`;
+                const m = ref.match(/^(\d+)/);
+                if (m) return `https://bible.usccb.org/bible/${slug}/${m[1]}`;
+                if (book === "Est" && /^[A-F]/.test(ref)) return `https://bible.usccb.org/bible/esther/4`;
+                return `https://bible.usccb.org/bible/${slug}/1`;
+            }
+
+            function linkScriptureCitations(citationStr) {
+                if (!citationStr) return "";
+                const parts = citationStr.split(/\s+or\s+/);
+                let lastBook = null;
+                const out = [];
+                for (let i = 0; i < parts.length; i++) {
+                    const part = parts[i].trim();
+                    const m = part.match(BOOK_MATCH_RE);
+                    if (m) {
+                        lastBook = m[1].replace(/\s+/g, " ");
+                        const url = getBookChapterUrl(lastBook, m[2]);
+                        out.push(url
+                            ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${escapeHtml(part)}</a>`
+                            : escapeHtml(part));
+                    } else if (lastBook && /^(?:[A-F]|\d+)/.test(part)) {
+                        const url = getBookChapterUrl(lastBook, part);
+                        out.push(url
+                            ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${escapeHtml(part)}</a>`
+                            : escapeHtml(part));
+                    } else {
+                        out.push(escapeHtml(part));
+                    }
+                }
+                return out.join(' <span class="dr-or">or</span> ');
+            }
+
+            function mmddKey(date) {
+                return String(date.getMonth() + 1).padStart(2, "0") + "-" + String(date.getDate()).padStart(2, "0");
+            }
+
+            function resolveWeekdayFerial(date, anchors, sunCycle, wkCycle) {
+                const L = dailyLectionaryData;
+                const { easter, epiphany, advent1 } = anchors;
+                const season = getSeasonKey(date, anchors);
+                const dow = date.getDay();
+                const bap = epiphany.getDate() >= 7 ? addDays(epiphany, 1) : addDays(epiphany, 7);
+                const ash = addDays(easter, -46);
+                const palm = addDays(easter, -7);
+                const ctk = addDays(advent1, -7);
+
+                if (season === "advent") {
+                    if (dow === 0) {
+                        const w = Math.floor(daysBetween(advent1, date) / 7) + 1;
+                        return L.advSun[`${w}:${sunCycle}`];
+                    }
+                    if (date.getMonth() === 11 && date.getDate() >= 17) {
+                        return L.advLate[String(date.getDate())];
+                    }
+                    const w = Math.floor(daysBetween(advent1, date) / 7) + 1;
+                    if (w === 1 && dow === 1) return L.advWk[`1:1:${sunCycle === "A" ? "A" : "BC"}`];
+                    return L.advWk[`${w}:${dow}`];
+                }
+                if (season === "christmas") {
+                    if (date.getMonth() === 11 && date.getDate() >= 29) return L.xmasOct[String(date.getDate())];
+                    if (date.getMonth() === 0 && date > new Date(date.getFullYear(), 0, 1) && date < epiphany) return L.xmasPre[String(date.getDate())];
+                    if (date > epiphany && date < bap) return L.xmasPost[String(dow)];
+                    return null;
+                }
+                if (season === "lent") {
+                    if (sameDay(date, ash) || (date > ash && date < addDays(ash, 4))) return L.lentWk[`0:${dow}`];
+                    if (date > palm) return L.lentWk[`6:${dow}`];
+                    const w = Math.floor(daysBetween(addDays(ash, 4), date) / 7) + 1;
+                    if (dow === 0) return L.lentSun[`${w}:${sunCycle}`];
+                    if (w === 5 && dow === 1) return L.lentWk[`5:1:${sunCycle === "C" ? "C" : "AB"}`];
+                    return L.lentWk[`${w}:${dow}`];
+                }
+                if (season === "easter") {
+                    const diff = daysBetween(easter, date);
+                    if (diff >= 1 && diff <= 6) return L.eastOct[String(diff)];
+                    const w = Math.floor(diff / 7) + 1;
+                    if (dow === 0) return L.eastSun[`${w}:${sunCycle}`];
+                    if (w === 4 && dow === 1) return L.eastWk[`4:1:${sunCycle === "A" ? "A" : "BC"}`];
+                    return L.eastWk[`${w}:${dow}`];
+                }
+                const wkSun = addDays(date, -dow);
+                let w;
+                if (date < ash) {
+                    const bapSun = epiphany.getDate() >= 7 ? epiphany : addDays(epiphany, 7);
+                    w = 1 + Math.round(daysBetween(bapSun, wkSun) / 7);
+                } else {
+                    w = 34 - Math.round(daysBetween(wkSun, ctk) / 7);
+                }
+                if (dow === 0) return L.otSun[`${w}:${sunCycle}`];
+                const row = L.otWk[`${w}:${dow}`];
+                if (!row) return null;
+                const g = (w === 18 && dow === 1 && sunCycle === "A") ? "Mt 14:22-36" : row[2];
+                return [wkCycle === "I" ? row[0] : row[1], g];
+            }
+
+            function resolveDailyReadings(date, info) {
+                const L = dailyLectionaryData;
+                const year = date.getFullYear();
+                const { anchors } = getResolvedEventsForYear(year);
+                const { principal, optionals } = info;
+                const litYear = date >= anchors.advent1 ? year + 1 : year;
+                const sunCycle = ["C", "A", "B"][litYear % 3];
+                const wkCycle = litYear % 2 === 0 ? "II" : "I";
+                const md = mmddKey(date);
+                const notes = [];
+
+                if (sameDay(date, addDays(anchors.easter, -7))) {
+                    const p = L.movable["palm-sunday"][sunCycle];
+                    return { masses: [{ id: "day", label: "Mass", procession: p.proc, r: p.r }], notes };
+                }
+                if (sameDay(date, addDays(anchors.easter, -3))) return { masses: L.movable["holy-thursday"].masses, notes };
+                if (sameDay(date, addDays(anchors.easter, -2))) return { masses: [{ id: "day", label: "Passion", r: L.movable["good-friday"] }], notes };
+                if (sameDay(date, addDays(anchors.easter, -1))) {
+                    const v = L.movable["easter-vigil"][sunCycle];
+                    return {
+                        masses: [{ id: "vigil", label: "Easter Vigil", ot: v.ot, r: [v.ep, v.g] }],
+                        notes: ["At the Easter Vigil, at least three Old Testament readings (always including Exodus 14) precede the Epistle and Gospel."]
+                    };
+                }
+                if (sameDay(date, anchors.easter)) {
+                    const e = L.movable["easter-sunday"][sunCycle];
+                    return { masses: [{ id: "day", label: "Day", r: e.r }], notes: [e.note] };
+                }
+                if (sameDay(date, addDays(anchors.easter, 49))) return { masses: L.movable["pentecost"].masses, notes };
+                if (sameDay(date, addDays(anchors.easter, 50))) return { masses: [{ id: "day", label: "Day", r: L.special["mother-of-church"] }], notes };
+                if (sameDay(date, addDays(anchors.easter, 56))) return { masses: [{ id: "day", label: "Day", r: L.movable["trinity"][sunCycle] }], notes };
+                if (sameDay(date, addDays(anchors.easter, 63))) return { masses: [{ id: "day", label: "Day", r: L.movable["corpus-christi"][sunCycle] }], notes };
+                if (sameDay(date, addDays(anchors.easter, 68))) return { masses: [{ id: "day", label: "Day", r: L.movable["sacred-heart"][sunCycle] }], notes };
+                if (sameDay(date, addDays(anchors.advent1, -7))) return { masses: [{ id: "day", label: "Day", r: L.movable["christ-the-king"][sunCycle] }], notes };
+
+                if (sameDay(date, addDays(anchors.easter, 42))) {
+                    return {
+                        masses: [
+                            { id: "ascension", label: "Ascension (Most U.S. Dioceses)", r: L.movable["ascension"][sunCycle] },
+                            { id: "easter7", label: "7th Sunday of Easter", r: L.eastSun[`7:${sunCycle}`] }
+                        ],
+                        notes: ["Celebrated as the Ascension of the Lord in most U.S. provinces; provinces observing Ascension Thursday (Boston, Hartford, New York, Omaha, Philadelphia) celebrate the Seventh Sunday of Easter."]
+                    };
+                }
+                if (sameDay(date, addDays(anchors.easter, 39))) {
+                    const thuR = (principal && principal.rank === "feast" && L.fixed[md])
+                        ? L.fixed[md]
+                        : resolveWeekdayFerial(date, anchors, sunCycle, wkCycle);
+                    const thuLabel = (principal && principal.rank === "feast") ? "Feast of the Day" : "Easter Weekday";
+                    return {
+                        masses: [
+                            { id: "weekday", label: thuLabel, r: thuR },
+                            { id: "ascension", label: "Ascension Thursday", r: L.movable["ascension"][sunCycle] }
+                        ],
+                        notes: ["Observed as the Solemnity of the Ascension in the ecclesiastical provinces of Boston, Hartford, New York, Omaha, and Philadelphia."]
+                    };
+                }
+
+                if (sameDay(date, anchors.epiphany)) return { masses: [{ id: "day", label: "Day", r: L.movable["epiphany"] }], notes };
+                const bapDate = anchors.epiphany.getDate() >= 7 ? addDays(anchors.epiphany, 1) : addDays(anchors.epiphany, 7);
+                if (sameDay(date, bapDate)) {
+                    const alt = L.movable["baptism_alt"] && L.movable["baptism_alt"][sunCycle];
+                    if (alt) notes.push(`Alternative readings for Year ${sunCycle}: ${alt.join(" / ")}.`);
+                    return { masses: [{ id: "day", label: "Day", r: L.movable["baptism"][sunCycle] }], notes };
+                }
+                if (principal && principal.id === "holy-family") {
+                    const alt = L.movable["holy-family_alt"] && L.movable["holy-family_alt"][sunCycle];
+                    if (alt) notes.push(`Alternative readings for Year ${sunCycle}: ${alt.join(" / ")}.`);
+                    return { masses: [{ id: "day", label: "Day", r: L.movable["holy-family"][sunCycle] }], notes };
+                }
+
+                if (principal) {
+                    const spKey = L.special[principal.id] ? principal.id : (L.special[principal.rule] ? principal.rule : null);
+                    if (spKey) {
+                        const sp = L.special[spKey];
+                        return { masses: [{ id: "day", label: "Day", r: sp }], notes };
+                    }
+                    if (principal.rank === "solemnity" || principal.rank === "feast") {
+                        if (md === "08-06") return { masses: [{ id: "day", label: "Day", r: L.special["08-06"][sunCycle] }], notes };
+                        if (L.special[md]) {
+                            const sp = L.special[md];
+                            if (Array.isArray(sp)) return { masses: [{ id: "day", label: "Day", r: sp }], notes };
+                            if (sp.masses) return { masses: sp.masses, notes };
+                            if (sp.r) return { masses: [{ id: "day", label: "Day", r: sp.r }], notes: sp.note ? [sp.note] : notes };
+                        }
+                        if (L.fixed[md]) {
+                            if (L.optNotes[md]) notes.push(L.optNotes[md]);
+                            return { masses: [{ id: "day", label: "Day", r: L.fixed[md] }], notes };
+                        }
+                    }
+                }
+                if (md === "11-02") {
+                    const sp = L.special["11-02"];
+                    return { masses: [{ id: "day", label: "Day", r: sp.r }], notes: [sp.note] };
+                }
+
+                let base = resolveWeekdayFerial(date, anchors, sunCycle, wkCycle);
+                if (!base) return { masses: [], notes };
+                base = [...base];
+
+                if (principal && principal.rank === "obligatory-memorial") {
+                    if (principal.id === "immaculate-heart") {
+                        base[base.length - 1] = "Lk 2:41-51";
+                    } else if (L.properMem[md]) {
+                        if (L.properMem[md].r1) base[0] = L.properMem[md].r1;
+                        if (L.properMem[md].g) base[base.length - 1] = L.properMem[md].g;
+                    }
+                }
+
+                if (optionals.some(o => o.id === "immaculate-heart")) {
+                    notes.push("For the Optional Memorial of the Immaculate Heart of Mary: weekday First Reading with Gospel Lk 2:41-51.");
+                }
+                if (L.optNotes[md] && date.getDay() !== 0 && !(date >= anchors.palmSunday && date <= anchors.octaveEnd)) {
+                    notes.push(L.optNotes[md]);
+                }
+                optionals.forEach(o => { if (o.id && L.optNotes[o.id]) notes.push(L.optNotes[o.id]); });
+                if (principal && principal.id && L.optNotes[principal.id]) notes.push(L.optNotes[principal.id]);
+                if (md === "12-24" && date.getDay() !== 0) {
+                    notes.push("Morning Mass. For the Vigil Mass of Christmas in the evening, see December 25 (Vigil).");
+                }
+                return { masses: [{ id: "day", label: "Day", r: base }], notes };
+            }
+
+            // Unified Readings Section state
+            let readingDate = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+            let activeMassId = null;
+
+            function getPlanDayNumber(date) {
+                // DST-proof day-of-year aligned to 365-day plans (Feb 29 repeats Day 59 with a gentle Leap Day note)
+                const y = date.getFullYear(), m = date.getMonth(), d = date.getDate();
+                const isLeap = (y % 4 === 0 && y % 100 !== 0) || (y % 400 === 0);
+                const isLeapDay = isLeap && m === 1 && d === 29;
+                let doy = Math.round((Date.UTC(y, m, d) - Date.UTC(y, 0, 0)) / DAY_MS);
+                if (isLeap && (m > 1 || (m === 1 && d === 29))) doy -= 1;
+                return { dayNum: Math.max(1, Math.min(365, doy)), isLeapDay };
+            }
+
+            function stripDayPrefix(title) {
+                return String(title || "").replace(/^Day\s+\d+\s*[-–—:]\s*/i, "");
+            }
+
+            function renderDailyMassReadings() {
+                const container = document.getElementById("daily-mass-content");
+                if (!container) return;
+
+                const info = analyzeDay(readingDate);
+                const resolved = resolveDailyReadings(readingDate, info);
+                const masses = resolved.masses || [];
+                const activeMass = masses.find(m => m.id === activeMassId) || masses[0] || null;
+                if (activeMass) activeMassId = activeMass.id;
+
+                const rankLabel = info.principal ? RANK_LABELS[info.rank] : null;
+                const usccbUrl = getUsccbDailyUrl(readingDate);
+
+                let optLine = "";
+                if (!info.principal && info.optionals.length) {
+                    optLine = `<p class="lc-note italic">${info.optionals.length === 1 ? "Optional memorial: " : "Optional memorials: "}${info.optionals.map(ev => escapeHtml(displayTitle(ev.title))).join("; ")}</p>`;
+                }
+
+                let switcherHtml = "";
+                if (masses.length > 1) {
+                    switcherHtml = `
+                        <div class="dr-mass-switch" role="tablist" aria-label="Mass selection">
+                            <span class="dr-mass-switch-label">Mass</span>
+                            ${masses.map((m, idx) => `
+                                ${idx > 0 ? '<span class="dr-mass-sep" aria-hidden="true">·</span>' : ""}
+                                <button type="button" role="tab" class="dr-mass-tab ${m.id === activeMass.id ? "is-active" : ""}"
+                                    aria-selected="${m.id === activeMass.id}" data-mass-id="${escapeHtml(m.id)}">${escapeHtml(m.label)}</button>
+                            `).join("")}
+                        </div>
+                    `;
+                }
+
+                let rowsHtml = "";
+                if (activeMass) {
+                    const rows = [];
+                    if (activeMass.procession) {
+                        rows.push({ label: "At the Procession", html: linkScriptureCitations(activeMass.procession) });
+                    }
+                    if (activeMass.ot && activeMass.ot.length) {
+                        rows.push({
+                            label: "Old Testament",
+                            html: activeMass.ot.map(c => linkScriptureCitations(c)).join('<span class="dr-ot-sep" aria-hidden="true">·</span>')
+                        });
+                        rows.push({ label: "Epistle", html: linkScriptureCitations(activeMass.r[0]) });
+                        rows.push({ label: "Gospel", html: linkScriptureCitations(activeMass.r[1]) });
+                    } else if (activeMass.r && activeMass.r.length === 3) {
+                        rows.push({ label: "First Reading", html: linkScriptureCitations(activeMass.r[0]) });
+                        rows.push({ label: "Second Reading", html: linkScriptureCitations(activeMass.r[1]) });
+                        rows.push({ label: "Gospel", html: linkScriptureCitations(activeMass.r[2]) });
+                    } else if (activeMass.r && activeMass.r.length === 2) {
+                        rows.push({ label: "First Reading", html: linkScriptureCitations(activeMass.r[0]) });
+                        rows.push({ label: "Gospel", html: linkScriptureCitations(activeMass.r[1]) });
+                    }
+                    rowsHtml = `
+                        <dl class="dr-list">
+                            ${rows.map(row => `
+                                <div class="dr-row">
+                                    <dt class="dr-row-label">${escapeHtml(row.label)}</dt>
+                                    <dd class="dr-row-citation">${row.html}</dd>
+                                </div>
+                            `).join("")}
+                        </dl>
+                    `;
+                }
+
+                const notesHtml = resolved.notes && resolved.notes.length
+                    ? resolved.notes.map(n => `<p class="lc-note italic mt-4">${escapeHtml(n)}</p>`).join("")
+                    : "";
+
+                container.innerHTML = `
+                    <div class="dr-mass-head">
+                        <span class="lc-eyebrow">Daily Mass Readings</span>
+                        ${seasonLine(info)}
+                    </div>
+                    <div class="mt-3">
+                        ${rankLabel ? `<p class="lc-rank lc-t rank-${info.rank}">${escapeHtml(rankLabel)}</p>` : ""}
+                        <h3 class="dr-title lc-t rank-${info.rank}">${escapeHtml(info.name)}</h3>
+                        ${optLine}
+                    </div>
+                    <div class="lc-divider"></div>
+                    ${switcherHtml}
+                    ${rowsHtml}
+                    ${notesHtml}
+                    <div class="lc-divider"></div>
+                    <div class="dr-foot">
+                        <a href="${usccbUrl}" target="_blank" rel="noopener noreferrer" class="dr-usccb-link">
+                            <span>Read full text &amp; Psalm on USCCB</span>
+                            <i class="fas fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+                        </a>
+                        <button type="button" id="dr-view-calendar" class="lc-text-btn">View in Calendar</button>
+                    </div>
+                `;
+            }
+
+            function renderCompanionPlans() {
+                const { dayNum, isLeapDay } = getPlanDayNumber(readingDate);
+                const leapNote = isLeapDay ? `<p class="lc-note italic mt-3">Leap Day — review or catch up with Day ${dayNum}.</p>` : "";
+
+                const bibleDayEl = document.getElementById("bible-day-num");
+                const bibleContent = document.getElementById("daily-bible-content");
+                const todaysBible = bibleInYearData.find(r => r.Day_Number === dayNum);
+                if (bibleDayEl) bibleDayEl.textContent = `Day ${dayNum} of 365`;
+                if (bibleContent) {
+                    bibleContent.innerHTML = todaysBible
+                        ? `<p class="dr-plan-title">${escapeHtml(stripDayPrefix(todaysBible.Day_Title))}</p><div>${todaysBible.Bible_Passages}</div>${leapNote}`
+                        : `<p class="italic">No reading for this day.</p>`;
+                }
+
+                const catDayEl = document.getElementById("catechism-day-num");
+                const catContent = document.getElementById("daily-catechism-content");
+                const todaysCat = catechismInYearData.find(r => r.Day_Number === dayNum);
+                if (catDayEl) catDayEl.textContent = `Day ${dayNum} of 365`;
+                if (catContent) {
+                    catContent.innerHTML = todaysCat
+                        ? `<p class="dr-plan-title">${escapeHtml(stripDayPrefix(todaysCat.Day_Title))}</p><div>${todaysCat.Catechism_Paragraphs}</div>${leapNote}`
+                        : `<p class="italic">No reading for this day.</p>`;
+                }
+            }
+
+            function renderReadingsSection() {
+                const dateEl = document.getElementById("readings-date-label");
+                if (dateEl) dateEl.textContent = formatLongDate(readingDate);
+                const todayBtn = document.getElementById("readings-today-btn");
+                if (todayBtn) todayBtn.classList.toggle("invisible", sameDay(readingDate, today));
+                renderDailyMassReadings();
+                renderCompanionPlans();
+            }
+
+            function setReadingDate(date) {
+                readingDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+                activeMassId = null;
+                renderReadingsSection();
+            }
+
+            // Unified Readings Section events
+            document.getElementById("readings-prev-day").addEventListener("click", () => setReadingDate(addDays(readingDate, -1)));
+            document.getElementById("readings-next-day").addEventListener("click", () => setReadingDate(addDays(readingDate, 1)));
+            document.getElementById("readings-today-btn").addEventListener("click", () => setReadingDate(today));
+
+            document.getElementById("daily-mass-content").addEventListener("click", e => {
+                const tab = e.target.closest(".dr-mass-tab[data-mass-id]");
+                if (tab) {
+                    activeMassId = tab.dataset.massId;
+                    renderDailyMassReadings();
+                    return;
+                }
+                if (e.target.closest("#dr-view-calendar")) {
+                    selectDate(readingDate);
+                    document.getElementById("liturgical-calendar").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+                }
+            });
+
+            document.getElementById("lc-detail").addEventListener("click", e => {
+                if (e.target.closest("#lc-jump-readings")) {
+                    setReadingDate(selectedDate);
+                    document.getElementById("reading-plans").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+                }
+            });
+
             renderToday();
             renderAll();
+            renderReadingsSection();
         })();
     </script>
 </body>
